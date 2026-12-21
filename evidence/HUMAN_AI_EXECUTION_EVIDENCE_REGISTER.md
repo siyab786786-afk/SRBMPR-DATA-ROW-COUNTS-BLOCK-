@@ -1,5 +1,7 @@
 # SRBMPR | Human–AI Behaviour & Execution Evidence Register
 
+[AI Intelligence Origin & Boundary Challenge](AI_INTELLIGENCE_BOUNDARY_CHALLENGE.md) · a proposed controlled test of inference, uncertainty, and correction.
+
 [Founder dedication and research credits](RESEARCH_DEDICATION_AND_CREDITS.md).
 
 > [Read before review](READ_BEFORE_REVIEW.md) · [System validation](SYSTEM_VALIDATION.md) · [Separate Market Behaviour Evidence Register](MARKET_BEHAVIOUR_EVIDENCE_REGISTER.md)

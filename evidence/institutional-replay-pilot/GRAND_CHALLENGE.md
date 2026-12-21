@@ -58,6 +58,6 @@ The clock starts after scope, paid assessment terms, authorized data, and scorin
 
 Provide the evaluator name, one non-confidential research question, the instruments/feeds and intervals available, and preferred assessment dates. Scope and fee are agreed separately from any later role. Existing SRBMPR code, archive, and brand ownership are not transferred by the assessment; evaluate or negotiate licensing separately.
 
-[Public technical review thread](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/2) · [Download the earlier one-page pilot brief and reference kit](https://doi.org/10.5281/zenodo.25486247) · [Boundary and restart rules](BOUNDARY_RULE.md) · [Benchmark ladder](BENCHMARKS.md)
+[Public technical review thread](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/2) · Earlier pilot brief and synthetic reference kit: [GitHub PDF and ZIP downloads](DOWNLOADS.md) · [Zenodo archive](https://doi.org/10.5281/zenodo.25486247) · [Boundary and restart rules](BOUNDARY_RULE.md) · [Benchmark ladder](BENCHMARKS.md)
 
 The earlier Docker example is a synthetic reference demonstration, not a successful run of this five-market assessment.

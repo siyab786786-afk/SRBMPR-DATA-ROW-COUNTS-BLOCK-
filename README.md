@@ -2,6 +2,8 @@
 
 **You bring the question. I bring the evidence.**
 
+**Start here: [Choose a public sample or propose a company research task](evidence/GLOBAL_SAMPLE_CATALOG.md).** SRBMPR is one independent framework open to review by any team, not a service built for just one company.
+
 Source-linked market data, reproducible checks, and explicit limits. Open a sample, run the verifier, and report **Matched**, **Mismatch**, or **Could not verify**.
 
 - [Zenodo archival record and DOI](https://doi.org/10.5281/zenodo.25481873) · [Seven-day BTCUSDT CSV](evidence/daily-audit/weekly/2026-12-15_to_2026-12-21/SRBMPR_BTCUSDT_Seven_Day_Audit.csv) · [Sample method and outcomes](evidence/daily-audit/weekly/2026-12-15_to_2026-12-21/README.md).

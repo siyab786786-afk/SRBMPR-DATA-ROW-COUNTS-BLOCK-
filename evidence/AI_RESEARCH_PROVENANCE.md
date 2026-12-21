@@ -4,6 +4,10 @@
 
 **Proposed professional identity:** Siyab Raheman Gulwadi Abbushet, **Market Behaviour Researcher and AI-Assisted Research Workflow Architect**, founder of SRBMPR. This describes the work to evaluate, not an independent certification, nor a claim that SRBMPR trained or owns an underlying AI model. The published SRBMPR book credits Razia Rahman as co-founder and time researcher. Contributions to a specific AI artifact should be credited from its records.
 
+## Human–AI Behavioural Intelligence Researcher & Research Systems Architect
+
+This is a **proposed umbrella designation for assessment**, not a certification. Evaluate market behaviour, behavioural data and time measurement separately from AI response behaviour, AI execution methodology, and design of research workflows. To evaluate the combined role, trace a real project from the human brief to source records, AI actions, human corrections, and independent verification. A fluent or confident AI answer is not evidence of factual accuracy. Record incorrect confident answers, false abstentions, scope errors, and whether re-execution under controlled instructions fixes them.
+
 ## The research starts before the download
 
 1. Define the question and pick the source, venue, product, and exact data location.
@@ -32,6 +36,10 @@ They are not interchangeable. Passing a market audit does not establish model be
 | Human correction | Original output, specific error, source witness, correction and rationale | How oversight changed the result. Preserve failures and unknowns. |
 | Reproduction | Independent rerun, version, output comparison and limitations | What someone else can repeat under the tested conditions. |
 | Manual comparator | A dated manual workflow or example, if available | Which research steps existed before AI assistance. |
+
+## Internal and independent validation
+
+Repeated trials and corrections by the founders are **internal research evidence**. Independent validation requires another evaluator to receive a defined task and authorized inputs, rerun it, and independently inspect the output and error cases. To compare AI systems, freeze the task, source scope, acceptance rules, and output format, record each system/version and its access limits, and report consistent results and disagreements without discarding failures. Where permitted, use dated manual records as a comparator rather than assuming the AI-assisted workflow began the research.
 
 ## Publication status
 

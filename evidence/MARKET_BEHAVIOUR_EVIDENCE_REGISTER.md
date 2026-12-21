@@ -2,6 +2,8 @@
 
 > [Read before review](READ_BEFORE_REVIEW.md) · [System validation](SYSTEM_VALIDATION.md) · [Separate Human–AI Evidence Register](HUMAN_AI_EXECUTION_EVIDENCE_REGISTER.md)
 
+**[Outcome Evidence Ledger](outcome-evidence/README.md): stops, targets, misses, and unverified cases.**
+
 This register records what the market research claims, which market records bear on the claim, and how it was checked. A research sample, reported outcome, and independent validation remain different statuses.
 
 | ID | Scope and evidence | Status and limit |

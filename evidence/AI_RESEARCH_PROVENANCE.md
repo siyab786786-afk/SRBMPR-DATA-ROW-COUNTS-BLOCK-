@@ -1,5 +1,7 @@
 # SRBMPR | Human-Directed AI Research and Workflow Design
 
+**[Founders’ Declaration and Global Research Challenge](FOUNDERS_DECLARATION.md).**
+
 **Market research and AI research are two distinct parts of SRBMPR.** Market work asks what the source events show. AI workflow research asks whether an AI can follow a clearly specified procedure, preserve data boundaries, report uncertainty, and be corrected and audited when it gets something wrong.
 
 **Proposed professional identity:** Siyab Raheman Gulwadi Abbushet, **Market Behaviour Researcher and AI-Assisted Research Workflow Architect**, founder of SRBMPR. This describes the work to evaluate, not an independent certification, nor a claim that SRBMPR trained or owns an underlying AI model. The published SRBMPR book credits Razia Rahman as co-founder and time researcher. Contributions to a specific AI artifact should be credited from its records.

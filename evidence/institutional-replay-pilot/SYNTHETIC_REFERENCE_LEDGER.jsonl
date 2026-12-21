@@ -1,0 +1,5 @@
+{"engine":"adjacent-closed-bar-reference-v0.1","row":1,"source_id":"synthetic-1","status":"WARMUP","structural_state":null,"timestamp":"2000-01-01T00:00:00+00:00","witness_ids":["synthetic-1"]}
+{"engine":"adjacent-closed-bar-reference-v0.1","row":2,"source_id":"synthetic-2","status":"TAGGED","structural_state":"HH/HL","timestamp":"2000-01-01T00:01:00+00:00","witness_ids":["synthetic-1","synthetic-2"]}
+{"engine":"adjacent-closed-bar-reference-v0.1","row":3,"source_id":"synthetic-3","status":"TAGGED","structural_state":"LH/LL","timestamp":"2000-01-01T00:02:00+00:00","witness_ids":["synthetic-2","synthetic-3"]}
+{"engine":"adjacent-closed-bar-reference-v0.1","row":4,"source_id":"synthetic-4","status":"TAGGED","structural_state":"HH/LL","timestamp":"2000-01-01T00:03:00+00:00","witness_ids":["synthetic-3","synthetic-4"]}
+{"engine":"adjacent-closed-bar-reference-v0.1","row":5,"source_id":"synthetic-5","status":"TAGGED","structural_state":"LH/HL","timestamp":"2000-01-01T00:04:00+00:00","witness_ids":["synthetic-4","synthetic-5"]}

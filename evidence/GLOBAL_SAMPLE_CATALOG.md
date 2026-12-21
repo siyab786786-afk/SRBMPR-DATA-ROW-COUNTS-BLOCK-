@@ -2,6 +2,8 @@
 
 **[G27 — SRBMPR | Build the Next Generation](G27.md):** the founders’ 2027 implementation and collaboration invitation.
 
+**[Public Publication Index](PUBLICATION_INDEX.md):** Zenodo research editions, GitHub evidence, and LinkedIn announcements.
+
 **[Founders’ Declaration and Global Research Challenge](FOUNDERS_DECLARATION.md).**
 
 [Founder dedication and research credits](RESEARCH_DEDICATION_AND_CREDITS.md).

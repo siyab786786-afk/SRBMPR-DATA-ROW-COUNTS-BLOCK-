@@ -1,5 +1,7 @@
 ## SRBMPR public research
 
+[Run the SRBMPR BTC and ETH verification sample from December 21, 2026](evidence/2026-12-21-market-audit/README.md).
+
 [Read the current evidence and reproducibility release](evidence/2026-12-17/README.md). Open the free book’s tables and six source-backed asset diagrams in your browser.
 
 <div align="center">

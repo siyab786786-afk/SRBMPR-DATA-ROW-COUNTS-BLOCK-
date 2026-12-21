@@ -1,5 +1,7 @@
 # SRBMPR | Human-Directed AI Research and Workflow Design
 
+[AI Intelligence Origin & Boundary Challenge](AI_INTELLIGENCE_BOUNDARY_CHALLENGE.md) · a proposed controlled test of inference, uncertainty, and correction.
+
 **[Founders’ Declaration and Global Research Challenge](FOUNDERS_DECLARATION.md).**
 
 **Market research and AI research are two distinct parts of SRBMPR.** Market work asks what the source events show. AI workflow research asks whether an AI can follow a clearly specified procedure, preserve data boundaries, report uncertainty, and be corrected and audited when it gets something wrong.

@@ -1,0 +1,32 @@
+name: SRBMPR Offline Book Container
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/srbmpr-book-container.yml'
+      - 'evidence/book-container/**'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build and verify the archived files
+        run: docker build -t srbmpr-book evidence/book-container
+      - name: Verify every bundled file without networking
+        run: docker run --rm --network none --entrypoint /bin/sh srbmpr-book -c 'cd /archive && sha256sum -c SHA256SUMS.txt'
+      - name: Open the local reader and book
+        run: |
+          container=$(docker run -d -p 127.0.0.1:8080:8080 srbmpr-book)
+          trap 'docker rm -f "$container" >/dev/null' EXIT
+          curl --fail --retry 5 --retry-connrefused http://127.0.0.1:8080/ -o index.html
+          grep -q 'SRBMPR Evidence Library' index.html
+          curl --fail http://127.0.0.1:8080/SRBMPR-Who-Validates-the-Validator.pdf -o book.pdf
+          echo 'e34215ef4ee70583e6f69056d64fda6f6baeed28b3b7fe18eb82212716e0dd3c  book.pdf' | sha256sum -c -

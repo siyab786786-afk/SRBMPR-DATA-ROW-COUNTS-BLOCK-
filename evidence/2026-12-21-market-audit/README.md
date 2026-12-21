@@ -5,6 +5,8 @@
 **Evidence date:** 21 December 2026  
 **Status:** Reproducible sample; not a certification, forecast, trade signal, fill, or profit claim.
 
+[Read the stamped public report (PDF)](SRBMPR_2026-12-21_Market_Data_Audit_Public.pdf) · [PDF checksum](SRBMPR_2026-12-21_Market_Data_Audit_Public.sha256.txt)
+
 ## What was measured
 
 Binance Spot BTCUSDT and ETHUSDT, 00:00–07:45 UTC (04:00–11:45 Dubai), ending at the last fully closed 5-minute bar. The audit checks 93 candles per symbol (186 total), continuity, duplicates, OHLC, and each closing trade against the candle close.

@@ -1,6 +1,9 @@
 # SRBMPR Institutional Grand Challenge
 
 > **[Read before reviewing: rules for human and AI reviewers](../READ_BEFORE_REVIEW.md)**. State what you opened and reran. If you did not find or could not access something, report those limits; do not claim it is absent or false.
+
+[System validation checklist](../SYSTEM_VALIDATION.md): a successful sample check is not an end-to-end native-engine verdict.
+
 ## Test whether market-behavior measurements transfer across five markets
 
 **Status:** Public invitation to commission a seven-working-day paid research assessment. Proposed by Siyab Raheman Gulwadi Abbushet, founder of SRBMPR. No sponsor, appointment, compensation agreement, performance result, or endorsement is implied.

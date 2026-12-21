@@ -6,6 +6,7 @@ from urllib.request import urlopen
 import sys
 
 FILES = [
+  ["25484275", "SRBMPR_11_Proof_Field_Guide.pdf", "b9ee0fee96d5cd9722ca29e03fa37f01a84a7804d3619cd7ab33fb8fa1ba2a22"],
   [
     "25483913",
     "SRBMPR-Who-Validates-the-Validator.pdf",

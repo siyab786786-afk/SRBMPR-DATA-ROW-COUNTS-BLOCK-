@@ -1,5 +1,7 @@
 # SRBMPR Global Research Sample Library
 
+[Founder dedication and research credits](RESEARCH_DEDICATION_AND_CREDITS.md).
+
 Use the [Market Behaviour Evidence Register](MARKET_BEHAVIOUR_EVIDENCE_REGISTER.md) and [Human–AI Behaviour & Execution Evidence Register](HUMAN_AI_EXECUTION_EVIDENCE_REGISTER.md) to assess the two contributions separately.
 
 > **[Read before reviewing: rules for human and AI reviewers](READ_BEFORE_REVIEW.md)**. State what you opened and reran. If you did not find or could not access something, report those limits; do not claim it is absent or false.

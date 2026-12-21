@@ -1,6 +1,8 @@
 # SRBMPR — Founders’ Declaration
 ## Human–AI Behavioural Intelligence & Global Research Challenge
 
+[AI Intelligence Origin & Boundary Challenge](AI_INTELLIGENCE_BOUNDARY_CHALLENGE.md) · a proposed controlled test of inference, uncertainty, and correction.
+
 **Siyab Raheman Gulwadi Abbushet — Founder and Original Framework Developer**  
 **Razia Rahman — Co-founder and Time Researcher**
 

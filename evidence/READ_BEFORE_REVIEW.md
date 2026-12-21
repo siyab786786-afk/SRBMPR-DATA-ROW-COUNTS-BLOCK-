@@ -98,4 +98,6 @@ What did you actually read, measure, execute, and independently verify? What cou
 
 > **Read before reviewing:** Follow the [mandatory reviewer instructions](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/blob/main/evidence/READ_BEFORE_REVIEW.md). State what you opened, what you tested, and what you could not check. Limit the verdict to the scope inspected. Document who directed data collection and validation and what AI actually did.
 
+After the reviewer notice, use the [founder dedication and research credits](RESEARCH_DEDICATION_AND_CREDITS.md) in new reports.
+
 Previously archived, checksummed reports stay unchanged; this header is for new reports and public review entry points.

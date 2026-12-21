@@ -1,5 +1,7 @@
 # SRBMPR — Mandatory AI Reviewer Instructions
 
+For every new report, include the [Human–AI Research Contribution Declaration](HUMAN_AI_EXECUTION_EVIDENCE_REGISTER.md#contribution-declaration-for-the-top-of-new-reports) and keep [market findings](MARKET_BEHAVIOUR_EVIDENCE_REGISTER.md) separate from [AI-workflow evidence](HUMAN_AI_EXECUTION_EVIDENCE_REGISTER.md).
+
 > **Does the validator understand what it is validating?** Ask this before asking **Who validates the validator?**
 
 [Read the system validation checklist](SYSTEM_VALIDATION.md): identify the validation target, required evidence, test steps and pass/fail rules before issuing any system verdict.

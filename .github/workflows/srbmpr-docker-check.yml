@@ -1,0 +1,27 @@
+name: SRBMPR Docker Reproduction Check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/srbmpr-docker-check.yml'
+      - 'evidence/2026-12-21-market-audit/Dockerfile'
+      - 'evidence/2026-12-21-market-audit/verify.py'
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Build the December 21 audit container
+        run: docker build --pull --tag srbmpr-audit-check evidence/2026-12-21-market-audit
+      - name: Check the container without network access
+        run: docker run --rm --network none srbmpr-audit-check --help
+      - name: Reproduce the published BTC and ETH sample
+        run: docker run --rm srbmpr-audit-check --endpoint public

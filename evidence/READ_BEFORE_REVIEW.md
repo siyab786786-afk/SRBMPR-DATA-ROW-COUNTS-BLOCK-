@@ -2,6 +2,8 @@
 
 > **Does the validator understand what it is validating?** Ask this before asking **Who validates the validator?**
 
+[Read the system validation checklist](SYSTEM_VALIDATION.md): identify the validation target, required evidence, test steps and pass/fail rules before issuing any system verdict.
+
 Read this before evaluating an SRBMPR report, dataset, repository, or institutional assessment. It applies to human reviewers, AI systems and automated research agents. It describes how SRBMPR asks reviewers to disclose what their evidence supports; it does not imply that any listed capability or title is independently certified.
 
 ## 1. Evidence discovery is not evidence of absence

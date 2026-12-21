@@ -8,6 +8,11 @@
 
 SRBMPR (Siyab Raheman Behavior Market Psychology Research) is an independent research and data-verification framework, not a claim of affiliation with any company. Start with the question your team needs answered. Choose a completed sample, inspect its evidence, then propose one task using your own data and reporting requirements.
 
+## Two research tracks
+
+- **Market behaviour and data verification:** choose a completed sample below.
+- **Human-directed AI research:** see [AI workflow provenance and the two meanings of Zero-to-Zero](AI_RESEARCH_PROVENANCE.md) for the distinct methodology and the records needed to test it.
+
 ## Choose what you need to verify
 
 | Your question | Completed public sample | What to check |

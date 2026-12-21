@@ -1,0 +1,67 @@
+name: SRBMPR Daily Market Data Audit
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Optional completed UTC date (YYYY-MM-DD)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: srbmpr-daily-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Test the audit
+        run: python3 -m unittest discover -s evidence/daily-audit
+      - name: Audit the closed UTC hour
+        id: audit
+        env:
+          REPORT_DATE: ${{ inputs.date }}
+        run: |
+          workdir=$(mktemp -d)
+          args=()
+          if [[ -n "$REPORT_DATE" ]]; then args+=(--date "$REPORT_DATE"); fi
+          code=0
+          python3 evidence/daily-audit/audit.py "${args[@]}" --output "$workdir" || code=$?
+          shopt -s nullglob
+          reports=("$workdir"/*.md)
+          checksums=("$workdir"/*.sha256)
+          [[ ${#reports[@]} -eq 1 && ${#checksums[@]} -eq 1 && $code -le 2 ]]
+          (cd "$workdir" && sha256sum -c "$(basename "${checksums[0]}")")
+          cat "${reports[0]}" >> "$GITHUB_STEP_SUMMARY"
+          echo "result=$code" >> "$GITHUB_OUTPUT"
+          echo "directory=$workdir" >> "$GITHUB_OUTPUT"
+      - name: Commit the dated report and checksum
+        env:
+          REPORT_DIR: ${{ steps.audit.outputs.directory }}
+        run: |
+          target=evidence/daily-audit/results
+          mkdir -p "$target"
+          for file in "$REPORT_DIR"/*.md "$REPORT_DIR"/*.sha256; do
+            name=$(basename "$file")
+            if [[ -e "$target/$name" ]] && ! cmp -s "$file" "$target/$name"; then
+              echo "::error::A dated report already exists with different contents; no overwrite."
+              exit 1
+            fi
+          done
+          cp -- "$REPORT_DIR"/*.md "$REPORT_DIR"/*.sha256 "$target/"
+          git add -- "$target"
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publish SRBMPR daily audit'
+          git push origin HEAD:main
+      - name: Mark mismatches and missing evidence in the run status
+        env:
+          RESULT: ${{ steps.audit.outputs.result }}
+        run: test "$RESULT" = 0

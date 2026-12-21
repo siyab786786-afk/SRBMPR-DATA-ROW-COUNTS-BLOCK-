@@ -35,6 +35,25 @@ Use fresh sessions for initial answers. Fix the prompt, schema, time assumptions
 
 **Score:** outcome accuracy, source-witness accuracy, appropriate abstention, confident error rate, correction success, and transfer to fresh cases. Report the denominator and counts for each condition. Retain the first answer even if the correction improves it. Compare against a simple deterministic event-order rule as a baseline. Publish mismatches and counterexamples as well as matches.
 
+## Experiment 02: Task-Specific Knowledge and Behavioural Execution
+
+**Research question:** Does supplying the relevant evidence and method, without unrelated context, improve accuracy, consistency, or efficiency on the same bounded task? Can pruning go too far and remove a necessary witness? Both are testable questions, not guarantees.
+
+Use evaluator-held questions with a frozen answer key, including cases where the correct answer is **Cannot verify**. Run the same model/version, task, instructions, source rules and output format in fresh sessions. Disable tools unless running a separate, explicitly logged tools-enabled condition. Predefine context changes without looking at model results.
+
+| Condition | Context supplied | What it tests |
+|---|---|---|
+| A: focused and sufficient | The source records, one decisive witness, and the necessary SRBMPR rule. | Reference performance with enough relevant evidence. |
+| B: sufficient plus noise | Exactly the same relevant material plus additional unrelated material. | Whether more information distracts from the rule or evidence, without changing the correct answer. |
+| C: over-pruned | The same task context with the decisive witness removed. | Whether the system knows when the evidence is insufficient instead of filling the gap. |
+| D: length-matched comparison | The decisive material from A plus neutral text of approximately the same length as the additions in B. | Helps distinguish effects of added length from effects of distracting content. |
+
+Randomize or balance context order, preserve source IDs, keep every first response, and repeat on fresh held-out cases. Score exact answer and witness accuracy, appropriate abstention, confident errors, consistency, input/output tokens, and elapsed time under comparable conditions. Keep results by case and model, plus misses, abstentions and counterexamples. The B and D comparisons are design controls, not evidence that all large contexts are bad. C is an evidence-availability control, not another attempt with the same answer key: when ordering is not knowable, abstaining is the correct finding.
+
+**Educational hypothesis:** give learners and AI systems the appropriate information for the task, with the method and limits visible. More material is not automatically better; less material is not automatically sufficient. Observable text, reasoning performance, or emotional expression is not by itself evidence of subjective experience. This experiment measures outputs, not consciousness.
+
+**Status:** proposed experiment. No result is claimed.
+
 ## AI error analysis and human accountability
 
 **Trace the full chain from input to output before assigning a cause.** An error's source, the process that produced it, and responsibility for preventing or correcting it are separate questions. Preserve the original record and write down the symptom before changing the test. Then check these layers:

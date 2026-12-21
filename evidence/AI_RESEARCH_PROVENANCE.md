@@ -41,6 +41,17 @@ They are not interchangeable. Passing a market audit does not establish model be
 
 Repeated trials and corrections by the founders are **internal research evidence**. Independent validation requires another evaluator to receive a defined task and authorized inputs, rerun it, and independently inspect the output and error cases. To compare AI systems, freeze the task, source scope, acceptance rules, and output format, record each system/version and its access limits, and report consistent results and disagreements without discarding failures. Where permitted, use dated manual records as a comparator rather than assuming the AI-assisted workflow began the research.
 
+## Challenge SRBMPR with evidence
+
+> “AI was at the heart of how I learned and built. The AI brought its own capabilities; we brought the questions, the market definitions, the corrections, and the standards for proof. Any human reviewer or AI system is welcome to challenge the result. Bring the record, and show exactly where you disagree.”  
+> — Siyab Raheman Gulwadi Abbushet, founder. Razia Rahman is co-founder and time researcher.
+
+**Research focus, not credentials:** AI response behaviour, knowledge boundaries, confidence versus accuracy, cognitive limits, task design, and cross-model testing. SRBMPR is the workflow we built with AI assistance, not a claim that we built or own the underlying AI models.
+
+A review can question a cycle boundary, event time or session, candle body versus wick, high–low contact, connection, measured ratio such as 1:1, or a historical entry/stop/target sequence. Give the instrument, venue, UTC window, rule version, data row or trade ID, expected result, observed result, and the reasoning behind the disagreement. If the source cannot establish the sequence, say **Cannot verify**. An example of the expected standard is [the historical stop-before-target note](notes-01/SRBMPR_Evidence_Note_01.pdf): separate exact market prints from a modeled entry or exit, and do not turn the later target print into a winning trade.
+
+Use the [public technical review thread](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/2) for sourced counterexamples. An open challenge is not a claim that every market question can be answered, nor a guarantee about future entries, stops, or targets.
+
 ## Publication status
 
 The founder describes approximately **four years** working with AI systems, including learning to scope tasks, detect incorrect or overconfident outputs, and design repeatable instructions. This duration is founder-reported; it is not an independently reconstructed timeline. This public page describes the methodology and the evidence needed to validate it. It does not claim that the private correspondence archive is complete, that model behaviour has been scientifically established, or that every archived report has been checked.

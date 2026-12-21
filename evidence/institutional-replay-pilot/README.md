@@ -6,6 +6,7 @@
 - [SRBMPR data-quality audit and seven sampled hours](https://zenodo.org/records/25481873). This is a separate source-verification sample, not a result from this replay harness.
 - [Test protocol and limits](PROTOCOL.md)
 - [Three-stage benchmark ladder and the first log to lock](BENCHMARKS.md)
+- [Boundary, anchor, and restart rules](BOUNDARY_RULE.md)
 - [Structural state output contract](output.schema.json)
 
 ## Run the reference demonstration

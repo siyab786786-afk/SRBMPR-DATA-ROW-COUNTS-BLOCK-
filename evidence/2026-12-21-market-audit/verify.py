@@ -10,7 +10,7 @@ from urllib.error import URLError
 from http.client import HTTPException
 
 START, END = 1797811200000, 1797839100000
-BASE = "https://api.binance.com/api/v3/"
+BASES = {"public": "https://data-api.binance.vision/api/v3/", "spot": "https://api.binance.com/api/v3/"}
 EXPECTED = {
     "BTCUSDT": ("46442.97", "46442.96", "46472.66", "45391.25", "45963.79", "-1.03", "1.26",
                 0, 250, 145, 4176337260, 1797839099369),
@@ -18,19 +18,19 @@ EXPECTED = {
                 5, 175, 38, 2155046166, 1797839099525),
 }
 
-def get(route, **params):
-    with urlopen(BASE + route + "?" + urlencode(params), timeout=20) as resp:
+def get(base, route, **params):
+    with urlopen(base + route + "?" + urlencode(params), timeout=20) as resp:
         payload = json.load(resp)
     if not isinstance(payload, list):
         raise ValueError("Unexpected exchange response")
     return payload
 
-def online():
+def online(base):
     return {
         s: dict(
-            klines=get("klines", symbol=s, interval="5m", startTime=START, endTime=END - 1, limit=100),
-            prior_daily=get("klines", symbol=s, interval="1d", startTime=START - 86400000, endTime=START - 1, limit=1),
-            trades=get("aggTrades", symbol=s, startTime=END - 5000, endTime=END - 1, limit=1000),
+            klines=get(base, "klines", symbol=s, interval="5m", startTime=START, endTime=END - 1, limit=100),
+            prior_daily=get(base, "klines", symbol=s, interval="1d", startTime=START - 86400000, endTime=START - 1, limit=1),
+            trades=get(base, "aggTrades", symbol=s, startTime=END - 5000, endTime=END - 1, limit=1000),
         )
         for s in EXPECTED
     }
@@ -68,14 +68,17 @@ def validate(data, s):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--snapshot", type=Path, help="Use a reviewer-supplied JSON capture instead of the exchange API.")
+    ap.add_argument("--endpoint", choices=BASES, default="public",
+                    help="Official Binance market-data base; public is recommended. No retries around access restrictions.")
     ap.add_argument("--save-snapshot", type=Path, help="Save an optional local copy of the source responses.")
     args = ap.parse_args()
     try:
-        data = json.loads(args.snapshot.read_text()) if args.snapshot else online()
+        data = json.loads(args.snapshot.read_text()) if args.snapshot else online(BASES[args.endpoint])
     except (URLError, OSError, HTTPException, ValueError) as e:
-        print(f"CANNOT VERIFY: {e}", file=sys.stderr)
+        source = str(args.snapshot) if args.snapshot else BASES[args.endpoint]
+        print(f"CANNOT VERIFY [{source}]: {e}", file=sys.stderr)
         return 2
-    print("Mode:", "offline snapshot (source authenticity not checked)" if args.snapshot else "direct exchange API")
+    print("Mode:", "offline snapshot (source authenticity not checked)" if args.snapshot else "direct exchange API (" + BASES[args.endpoint] + ")")
     failed = False
     for s in EXPECTED:
         try:

@@ -1,17 +1,9 @@
-## SRBMPR public research
+# SRBMPR | Public Research Evidence
 
-[Run the SRBMPR BTC and ETH verification sample from December 21, 2026](evidence/2026-12-21-market-audit/README.md).
+Source-linked market data, reproducible checks, and explicit limits. Open a sample, run the verifier, and report **Matched**, **Mismatch**, or **Could not verify**.
 
-[Read the current evidence and reproducibility release](evidence/2026-12-17/README.md). Open the free book’s tables and six source-backed asset diagrams in your browser.
+- [21 December 2026: BTC and ETH Market Data Audit](evidence/2026-12-21-market-audit/README.md) · [Stamped PDF](evidence/2026-12-21-market-audit/SRBMPR_2026-12-21_Market_Data_Audit_Public.pdf). Includes the Python checker, source links, expected results, and checksums.
+- [17 December 2026: Evidence and reproducibility release](evidence/2026-12-17/README.md). Includes book tables and six source-backed asset diagrams.
+- [The Market School](https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/). Free educational book and public research archive.
 
-<div align="center">
-
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-
-  <h1>Built with AI Studio</h2>
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+The SRBMPR mark identifies the publication. It is not a certification, guarantee, or trading claim.

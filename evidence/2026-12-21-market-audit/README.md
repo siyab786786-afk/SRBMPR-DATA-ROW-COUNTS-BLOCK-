@@ -33,7 +33,7 @@ From this directory, run:
 python3 verify.py
 ```
 
-The default run reads public Binance Spot data; no account, API key, packages, or Docker required. It returns exit code 0 for a match, 1 for a discrepancy or malformed data, and 2 if it cannot retrieve or parse the source. It never substitutes a different exchange or reports blocked requests as matches.
+The default run uses Binance’s [documented public market-data endpoint](https://developers.binance.com/en/docs/products/spot/rest-api), `data-api.binance.vision`. No account, API key, extra Python packages, or Docker required. Reviewers who already have access to the standard Spot API may select it with `--endpoint spot`. The script never retries another host to get around an exchange access restriction. It returns exit code 0 for a match, 1 for a discrepancy or malformed data, and 2 if it cannot retrieve or parse the source. It never substitutes a different exchange or reports blocked requests as matches.
 
 A reviewer who already has a lawful copy of the captured response can run `python3 verify.py --snapshot binance-data.json`. Offline replay checks the supplied data, not their origin. An online reviewer can retain a local copy with `python3 verify.py --save-snapshot binance-data.json`. Raw exchange data and the private employer PDF are not distributed in this repository.
 
@@ -52,7 +52,7 @@ Official endpoints: [Binance Spot API market data](https://developers.binance.co
 
 ## Verification boundaries
 
-- An external reviewer reported API access restrictions and could not independently retrieve the exact Binance candle and trade records. Their secondary checks are not a substitute for exchange verification.
+- If your network cannot resolve or access the exchange endpoint, record **Could not verify**. The optional offline snapshot can reproduce the calculations without network access, but it cannot establish independent exchange provenance.
 - A distinct venue reports its own market, not an independent copy of a Binance trade. Do not mix instruments, venues, or calendars.
 - Run `sha256sum -c SHA256SUMS.txt` to detect changes to these files. A checksum is not an exchange signature, an originality judgment, or a blockchain timestamp.
 - No DOI, ORCID, or Bitcoin anchor is claimed in this release.

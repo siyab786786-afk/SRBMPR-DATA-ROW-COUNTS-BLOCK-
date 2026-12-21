@@ -1,5 +1,7 @@
 # SRBMPR | Public Research Evidence
 
+> **[Read before reviewing: rules for human and AI reviewers](evidence/READ_BEFORE_REVIEW.md)**. State what you opened and reran. If you did not find or could not access something, report those limits; do not claim it is absent or false.
+
 **You bring the question. I bring the evidence.**
 
 **Start here: [Choose a public sample or propose a company research task](evidence/GLOBAL_SAMPLE_CATALOG.md).** SRBMPR is one independent framework open to review by any team, not a service built for just one company.

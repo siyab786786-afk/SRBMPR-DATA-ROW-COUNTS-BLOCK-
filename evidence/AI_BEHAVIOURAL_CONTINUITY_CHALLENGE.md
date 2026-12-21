@@ -6,6 +6,22 @@ A user can experience a difference in working behaviour, retrieval, rule-followi
 
 > [Read before reviewing](READ_BEFORE_REVIEW.md) · [Human–AI Evidence Register](HUMAN_AI_EXECUTION_EVIDENCE_REGISTER.md) · [AI Intelligence Boundary Challenge](AI_INTELLIGENCE_BOUNDARY_CHALLENGE.md)
 
+## A researcher’s questions to AI builders
+
+For about four years, I have used AI as part of my daily research. One task at a time, I explained SRBMPR’s rules, corrected misunderstandings, and published the work we could show. After a recent update, I noticed changes in how the AI spoke, retrieved context, and followed the method. I did not ask to change that method. This is not anger at an engineer. It is a researcher asking what happened when a familiar way of working suddenly felt different.
+
+1. **Why did the working behaviour feel different so suddenly after an app update, even though I hadn’t changed my research instructions?**
+2. **Was the observed change in the app, the model, memory retrieval, active context, settings, or the voice system? What evidence would let us distinguish them?**
+3. **Which of my earlier instructions and research materials are still available, and which of them could the current AI actually retrieve when it ran a task?**
+4. **If records remain stored but the AI no longer uses the right rules, where does that difference arise and how can it be tested?**
+5. **Before the change, did anyone test whether the same research brief still produced the same rule-following and evidence trail afterward? If so, what did the tests show?**
+6. **Can I reproduce or migrate the old workflow without assuming access to the earlier model or re-explaining years of work from scratch?**
+7. **Can you give users a way to compare the old and new behaviour without exposing their private conversations?**
+8. **How many other long-term users report this, and how was that counted? What do we still not know?**
+9. **If a continuity failure is confirmed, who can investigate it, and what recovery options can users actually try?**
+
+I know the value of my work, my data, and the AI tools that helped me build it. That is why I want the change measured, not guessed at. These are first-person observations. They do not establish deletion, a particular model change, or anyone’s intent.
+
 ## Questions for developers, researchers and long-term users
 
 1. What user-controlled rules, instructions and artifacts are preserved across app, model, or configuration transitions?

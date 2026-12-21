@@ -12,6 +12,8 @@
 | [SRBMPR illustrated field guide](https://doi.org/10.5281/zenodo.25484275) | Educational companion to the research. |
 | [Institutional Replay Pilot](https://doi.org/10.5281/zenodo.25486247) | Evaluation protocol and synthetic reference exercise, not validation of the native engine. |
 
+[G27 — Our Value Is Not Our Price](G27-OUR-VALUE-IS-NOT-OUR-PRICE.md): the founders’ access, integrity and commercial principles.
+
 ## GitHub and LinkedIn
 
 - [Global Research Sample Library](GLOBAL_SAMPLE_CATALOG.md) · [System validation checklist](SYSTEM_VALIDATION.md).

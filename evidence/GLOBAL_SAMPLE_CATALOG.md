@@ -1,5 +1,7 @@
 # SRBMPR Global Research Sample Library
 
+> **[Read before reviewing: rules for human and AI reviewers](READ_BEFORE_REVIEW.md)**. State what you opened and reran. If you did not find or could not access something, report those limits; do not claim it is absent or false.
+
 **One independent research framework. Public samples for any company to review.**
 
 SRBMPR (Siyab Raheman Behavior Market Psychology Research) is an independent research and data-verification framework, not a claim of affiliation with any company. Start with the question your team needs answered. Choose a completed sample, inspect its evidence, then propose one task using your own data and reporting requirements.

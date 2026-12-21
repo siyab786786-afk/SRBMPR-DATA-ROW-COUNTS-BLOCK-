@@ -1,5 +1,7 @@
 # SRBMPR Global Research Sample Library
 
+**[G27 — SRBMPR | Build the Next Generation](G27.md):** the founders’ 2027 implementation and collaboration invitation.
+
 **[Founders’ Declaration and Global Research Challenge](FOUNDERS_DECLARATION.md).**
 
 [Founder dedication and research credits](RESEARCH_DEDICATION_AND_CREDITS.md).

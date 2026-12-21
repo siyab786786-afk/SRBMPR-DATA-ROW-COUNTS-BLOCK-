@@ -35,6 +35,20 @@ Use fresh sessions for initial answers. Fix the prompt, schema, time assumptions
 
 **Score:** outcome accuracy, source-witness accuracy, appropriate abstention, confident error rate, correction success, and transfer to fresh cases. Report the denominator and counts for each condition. Retain the first answer even if the correction improves it. Compare against a simple deterministic event-order rule as a baseline. Publish mismatches and counterexamples as well as matches.
 
+## AI error analysis and human accountability
+
+**Trace the full chain from input to output before assigning a cause.** An error's source, the process that produced it, and responsibility for preventing or correcting it are separate questions. Preserve the original record and write down the symptom before changing the test. Then check these layers:
+
+| Layer | What to inspect | What would help distinguish the cause |
+|---|---|---|
+| Data | Original input, sources, timestamps, integrity, missing or inconsistent records | Compare to an authorized source or known fixture. Repeat with only the suspect input changed. |
+| Architecture and configuration | Documented model and version, enabled tools, routing, instructions, access limits and settings | Hold the input fixed and compare known configurations where permitted. Do not infer undocumented internals from output alone. |
+| Context | Prior messages, retrieved material and memory actually available to the session | Reproduce in a fresh context, then reintroduce the relevant context in a recorded order. |
+| Inference | Applied rules, observable intermediate outputs where available, and discrepancies against a baseline | Repeat with identical controls and score against a verified answer key. If the logs cannot isolate how the model reached a conclusion, mark the mechanism **Unknown**. |
+| Output and delivery | Generated text vs. what was shown, an audio transcript vs. rendered audio, or a requested action vs. its actual receipt | Compare the original generation and delivery records when available. An unexpected output does not, on its own, identify its source. |
+
+Keep alternative explanations and negative results. Change one variable at a time where possible. Do not blame a developer, operator, source dataset, or model before evidence supports attribution. Record who can correct each confirmed issue: source owner, developer, operator, researcher or reviewer. This is an incident-review method, not a conclusion about any specific product or incident.
+
 ## Evidence record
 
 For each run include: original instructions and inputs; evaluator-held answer key and its release timing; model identity/version and execution environment; tools and actually available information; original response; correction, if any; rerun output; source witnesses; scoring method; successful, failed and unresolved cases; reproducibility notes; and limits. Separate failures due to source data, acquisition, unclear instructions, output interpretation and model behaviour; leave cause **Unknown** when attribution cannot be established.

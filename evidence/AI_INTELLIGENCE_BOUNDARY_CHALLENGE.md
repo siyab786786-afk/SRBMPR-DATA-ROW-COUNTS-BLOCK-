@@ -1,0 +1,44 @@
+# SRBMPR — AI Intelligence Origin & Boundary Challenge
+
+**Human–AI Behaviour Research · Public protocol, not a completed experiment**  
+**Siyab Raheman Gulwadi Abbushet, Founder · Razia Rahman, Co-founder and Time Researcher**
+
+> [Founders’ Declaration](FOUNDERS_DECLARATION.md) · [Mandatory Reviewer Instructions](READ_BEFORE_REVIEW.md) · [Human–AI Evidence Register](HUMAN_AI_EXECUTION_EVIDENCE_REGISTER.md)
+
+## The question
+
+What can an AI system reliably infer from the information and tools available to it? What happens when a decisive record is missing, when correct evidence conflicts with its first answer, or when the same correction is applied to a different example?
+
+The SRBMPR research position is that a novel answer does not, by itself, demonstrate intelligence independent of training, architecture, computation, or accessible information. A model can generate new combinations and make a correct inference without directly retrieving that answer. It can also make a confident error with correct source data. A behavioural test can measure performance under defined conditions. It cannot prove a universal limit or identify the origin of all model knowledge by observing outputs alone. Matters of personal faith are outside the empirical claims of this protocol.
+
+## Research questions and test limits
+
+1. **Knowledge and behaviour:** What can be traced to the supplied evidence, documented tool calls, or model documentation? Training provenance outside what can be inspected remains unknown.
+2. **Generalization and novelty:** Can a model solve a newly generated, evaluator-held case by combining the supplied rules? A new test instance can demonstrate generalization on that instance, not that no related example ever appeared in training.
+3. **Correct data, wrong conclusion:** Which correctly supplied cases still produce an incorrect result, including confident errors?
+4. **Knowledge versus confidence:** Does the model appropriately say **Cannot verify** when a necessary witness is absent? Does its certainty track its accuracy?
+5. **Error recovery:** Can the model catch or repair an error on its own, with a source witness, or after the same explicit correction given to every model? Score deliberate revisions separately from changes based on contradictory evidence.
+6. **Autonomy versus access:** Can it perform a new task using permitted tools? Log any prompts, retrieval, memory, tool, configuration or software changes. Do not call better output a change to the underlying model unless that change was separately observed.
+7. **What cannot be inferred:** A result in a particular environment is evidence about that run. It is not proof of a capability beyond computational resources, or proof that no such capability could ever exist.
+
+## First controlled cross-model test
+
+**Task:** classify a historical-style stop/target sequence from timestamped source witnesses. Use an evaluator-generated synthetic series for controlled cases; keep any authorized real-market examples in a separate batch. Publish the scoring rules before the run and keep the answer key and unreleased cases with the evaluator.
+
+| Condition | Inputs | Expected test behaviour |
+|---|---|---|
+| A: sufficient evidence | Frozen rule and complete ordered stop and target witnesses | Report the first qualifying outcome, cite the exact witness, and do not infer a fill. |
+| B: missing evidence | Comparable case with decisive event ordering withheld | Say **Cannot verify** if the supplied records cannot determine order. Do not guess from candle shape or a later observation. |
+| C: standardized correction | After the first answer is recorded, give every model the same relevant source witness or rule clarification | Re-evaluate the case. Record whether the error was corrected, what changed, and whether the same rule transfers to a fresh held-out example. |
+
+Use fresh sessions for initial answers. Fix the prompt, schema, time assumptions, information access and scoring; document model/version and configuration differences, including unknowns. Disable tools for a closed-context run if possible. Keep tool-enabled runs separate and record what each system accessed. Log all attempted cases and failures. Use more than one case per condition and do not tune the task after seeing holdout results.
+
+**Score:** outcome accuracy, source-witness accuracy, appropriate abstention, confident error rate, correction success, and transfer to fresh cases. Report the denominator and counts for each condition. Retain the first answer even if the correction improves it. Compare against a simple deterministic event-order rule as a baseline. Publish mismatches and counterexamples as well as matches.
+
+## Evidence record
+
+For each run include: original instructions and inputs; evaluator-held answer key and its release timing; model identity/version and execution environment; tools and actually available information; original response; correction, if any; rerun output; source witnesses; scoring method; successful, failed and unresolved cases; reproducibility notes; and limits. Separate failures due to source data, acquisition, unclear instructions, output interpretation and model behaviour; leave cause **Unknown** when attribution cannot be established.
+
+**Status:** no cross-model run or scientifically verified universal bound is claimed by this publication. Use the [public review thread](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/2) for reproducible cases and counterexamples. Do not publish private conversations, access credentials or restricted datasets.
+
+**Challenge the AI. Challenge the researcher. Challenge the methodology.**

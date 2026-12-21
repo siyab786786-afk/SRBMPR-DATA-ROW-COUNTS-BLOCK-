@@ -10,7 +10,9 @@
 | [Historical Market Research: Evidence Notes 01–04](https://doi.org/10.5281/zenodo.25483503) | Four notes reporting examples and counterexamples. |
 | [Who Validates the Validator? The Time Research](https://doi.org/10.5281/zenodo.25483913) | The 52-page research book. |
 | [SRBMPR illustrated field guide](https://doi.org/10.5281/zenodo.25484275) | Educational companion to the research. |
-| [Institutional Replay Pilot](https://doi.org/10.5281/zenodo.25486247) | Evaluation protocol and synthetic reference exercise, not validation of the native engine. |
+| [Institutional Replay Pilot](https://doi.org/10.5281/zenodo.25486247) · [GitHub PDF and ZIP](institutional-replay-pilot/DOWNLOADS.md) | Evaluation protocol and synthetic reference exercise, not validation of the native engine. |
+
+**BTC/ETH audit scope (21 December 2026):** The [verifier](2026-12-21-market-audit/verify.py) checks timestamp continuity and internal OHLC consistency for 93 candles per symbol. It compares only each symbol's final candle close with its last returned aggregate trade in the final five seconds, not every candle close against a trade. The archived files remain unchanged.
 
 [G27 — Our Value Is Not Our Price](G27-OUR-VALUE-IS-NOT-OUR-PRICE.md): the founders’ access, integrity and commercial principles.
 

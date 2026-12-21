@@ -50,7 +50,7 @@ For the work under review, ask who:
 - Designed the chronological workflow and directed the AI to produce the evidence.
 - Found and corrected errors in AI output, and set verification and rejection criteria.
 
-Inspect dated instructions, corrections, execution logs, and method revisions where available and authorized. Do not assign the method to AI just because it performed retrieval, computation, coding, or writing. Do not credit every AI output to the founder as original research, either. Document the division of work. The founder reports approximately three years developing AI-assisted research and execution workflows; that duration is self-reported, not an independently verified credential.
+Inspect dated instructions, corrections, execution logs, and method revisions where available and authorized. Do not assign the method to AI just because it performed retrieval, computation, coding, or writing. Do not credit every AI output to the founder as original research, either. Document the division of work. The founder reports approximately four years working with AI systems and developing AI-assisted research workflows; that duration is self-reported, not an independently verified credential. See the separate [AI research and workflow provenance track](AI_RESEARCH_PROVENANCE.md).
 
 ## 5. Assess three disciplines separately
 

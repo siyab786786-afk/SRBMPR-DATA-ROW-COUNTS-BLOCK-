@@ -16,6 +16,19 @@ The question was not only “Did it work?” It was “What did the laptop, Bitc
 | 5. Distinguish a pool job from a share | The December 20 checkpoint records a reported AntPool job and the owner's readback: **49,700,864 attempts; 0 shares sent; 0 accepted; 0 rejected; 0 unconfirmed**. The session had a **120-second limit**. | The count is owner-reported, not independent terminal capture. The checkpoint includes two transcribed job IDs in different entries; without the original replies, this record does not reconcile them. Neither a job assignment nor a connection is an accepted share. The limit is not an exact measurement of hashing time. |
 | 6. Check the claim about the public network | No accepted mainnet block or real BTC payout was established in the evidence reviewed here. | There is no public mainnet acceptance receipt or verified reward transaction attached to this documentary record. The founder's new screenshot is still pending review. |
 
+## Recovery report addendum · December 20, 2026 record
+
+The versioned recovery report records two Windows sessions:
+
+| Session | Attempts reported by the owner | Shares submitted | Shares accepted |
+|---|---:|---:|---:|
+| First | 49,700,864 | 0 | 0 |
+| Extended | 124,825,600 | 0 | 0 |
+
+The extended session reportedly ended when the server closed the connection. The report provides neither a raw terminal capture nor measured elapsed hashing time. The durations mentioned elsewhere are limits or proposed budgets, not observed runtimes. This record therefore reports no verified hash rate, share receipt, mainnet block, or actual payout.
+
+The same recovery report distinguishes **files located** from **integration completed**: the owner reported finding candidate files and a connector, but no integrated original engine run was verified. A subsequent 90-second experiment was discussed; the recovery report does not record its execution. This addendum preserves the status only. No new run or integration was performed.
+
 ## Mission, time, methodology: what each one means here
 
 - **Mission** states the question and what evidence would count. It is a research instruction, not something the Bitcoin network evaluates.

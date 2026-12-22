@@ -14,6 +14,8 @@
 
 “Go back” means historical replay from source records. It does not mean predicting the next price. “1 to 10 Zero” is the founder's wording for the research question: it is not yet an implementation rule. This release does not decide where a Zero starts, whether “10” is a count or a level, or where an exit boundary is confirmed.
 
+**Meeting-close update:** Options for time, Spot for quantity, and Futures only if needed for a mid-zone volume question. Each layer stays separate. [Read the decision and archive register](CLOSE-AND-ARCHIVE.md).
+
 ## What the public will be able to follow
 
 | Day | Research step | What gets recorded |
@@ -24,7 +26,7 @@
 | 4 · Dec 25 | Check what came back. | First and last record, duplicate IDs, gaps, and missing intervals. Missing stays missing. |
 | 5 · Dec 26 | Rebuild one-second, one-minute and one-hour candles from the returned records. | Side-by-side comparisons against source candles; list any mismatch or uncheckable interval. |
 | 6 · Dec 27 | Review a founder-marked example, if available. Compare the AI interpretations with the founder's marks. | Separate original marks, AI hypotheses, and unresolved fields. If no mark is available, write UNKNOWN. |
-| 7 · Dec 28 | Prepare the repeatability test. Keep Spot and any available Options reference separate; Futures is outside this pilot. | Proposed time anchor, first and comparison windows, and what counts as a match, miss, or unknown. |
+| 7 · Dec 28 | Prepare the repeatability test. Keep Spot and Options separate. Consult Futures only if a documented mid-zone volume question requires it. | Proposed time anchor, first and comparison windows, and what counts as a match, miss, or unknown. |
 | 8 · Dec 29 | Freeze only the definitions the founder has actually confirmed, before inspecting the held-out results. | Versioned rule and test card. Unconfirmed notation remains open, with no substitute rule. |
 | 9 · Dec 30 | Prepare the replay and check that a second person can retrace it from the same input records. | Reproduction steps and a clear list of what can and cannot be tested. |
 | 10 · Dec 31 | Close out the preparation record and publish what is ready for the first 2027 data run. | Sources, verified facts, mismatches, missing inputs and execution readiness. |

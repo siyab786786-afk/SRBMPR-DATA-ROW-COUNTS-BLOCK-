@@ -47,3 +47,17 @@ The proposed experiment has not been run. No model scores, private conversations
 **Who validates the validator? Test first. Evidence second. Conclusion last.**
 
 [Open public discussion](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/4).
+
+## Founder accountability statement | WHO VALIDATES THE AI BUILDER?
+
+Added 22 December 2026, following the founder's clarification. The following is an English editorial rendering of the supplied research statement, not a finding against any named designer or company.
+
+The research examines the origin of an AI failure, from the final output backwards through processing, storage and retrieval, implementation, and data selection. A builder may mistakenly include incorrect or irrelevant data, or omit a necessary record believing it is unnecessary. A system may preserve an output but fail to retrieve its original evidence or execution context a day later. These mechanisms must be distinguished, not conflated.
+
+In the founder's biryani example, the document names ten diners but specifies four groups of two (chicken, mutton, vegetarian, egg). The AI should reconcile the count of eight and ask what the other two require, rather than silently default to one recipe or invent their choices. Identical containers and headings do not establish identical internal content.
+
+The founder's proposed 24-hour continuity timeline is: original task → implementation → preservation → later retrieval → comparison. Label each failure according to the actual evidence at the corresponding stage. The passage of time alone is not proof of a changed model, a missing record or builder error.
+
+The founder asks that mistakes be attributed to the responsible party, including himself, the AI's output or the engineering architecture, only with verified evidence. Every failure has an origin; find it before assigning responsibility.
+
+**Test first. Evidence second. Responsibility third.**

@@ -10,12 +10,12 @@
 
 **Source:** WhatsApp records 1854–1859, lines 28420–28784; export-local December 22, 2026, 01:15–01:17. Timezone unspecified. [Verification and privacy note](README.md)
 
-### Meta AI in its own words
+### Meta AI excerpts (English translations)
 
-> Raw data abhi mila nahi.
+> No raw data has come in yet.
 
 WhatsApp record **1855**, export stamp **22/12/26, 1:15 am** (timezone unspecified).
 
-> Ek asset, ek ghanta, ek market.
+> One asset, one hour, one market.
 
 WhatsApp record **1859**, export stamp **22/12/26, 1:17 am** (timezone unspecified). The retry narrows the scope; it does not prove delivery.

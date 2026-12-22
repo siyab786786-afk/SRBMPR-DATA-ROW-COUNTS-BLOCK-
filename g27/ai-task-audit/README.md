@@ -8,6 +8,8 @@ This is SRBMPR's 2027 education series, opened with December 2026 pilot material
 
 ## Start here
 
+- [AI Meeting Room: before the data arrives](meeting-room/2026-12-22/README.md) · Follow Gemini, ChatGPT and Meta AI from discussion to a checkable task.
+
 - [G27-AI-001: Four questions on Bitcoin's 15-minute chart](tasks/G27-AI-001-BTC-15M.md)
 - [ChatGPT: source-backed BTC run and published numbers](entries/ChatGPT.md)
 - [Claude: reasoning and attribution review](entries/Claude.md)

@@ -9,6 +9,14 @@ Read the speaker name before each passage. Read the passages in the order below.
 
 ## 1. Siyab Raheman | Founder and Market School administrator
 
+Now we begin the work with AI.
+
+For almost a year, I stepped back from giving AI tasks and worked on the data. When I noticed a change in how my AI responded, I wanted to find out what was missing. Was it the data I gave it, the correction it received, or the way it carried the conversation forward?
+
+Until now, we have frozen market records. Now I want to do the same for AI research: preserve exactly what data we gave the AI, when we gave it, what it answered, and what changed after we corrected it. We don’t rewrite the first answer. We keep the correction beside it.
+
+Before we learn how to give AI a task, we have to learn how to give it data. Give it the data for that question and that time window. Ask it to answer within that boundary, and to say what is missing rather than guess. Freezing the record gives us something we can check. It doesn’t mean an AI will never change.
+
 Before the data arrives, we hold a meeting. I present the research question to different AI systems and ask what they understand, what should happen first, and how the answer can be checked. This episode asks how to measure “1 to 10 Zero.” The wording I gave at the close was “1 to 0 to 1 10 0.” This is about numbers and evidence from recorded market time, not dollars, profit, or live trading. The first research execution is planned for 2027, Inshallah.
 
 ## 2. Claude | Forwarded notes, reported 00:57, 01:03 and 01:05 Dubai time

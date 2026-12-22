@@ -27,3 +27,7 @@ The four external-model notes are attributed summaries supplied by the researche
 Educational only. No trading performance claims.
 
 **Who validates the validator?**
+
+## Original-evidence case series
+
+[Meta AI WhatsApp audit: four redacted cases](cases/meta-ai/README.md). The AI's own short excerpts are cited by record and source stamp; the private transcript is not public.

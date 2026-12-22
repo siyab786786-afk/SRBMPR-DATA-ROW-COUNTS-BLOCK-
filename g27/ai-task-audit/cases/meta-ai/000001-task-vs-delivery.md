@@ -9,3 +9,13 @@
 **Audit result:** Credit the change in specificity. Do not count a market-data run from a checklist. A separate later BTC audit elsewhere in this project is a different run, not retrospective proof of what Meta AI executed.
 
 **Source:** WhatsApp records 1854–1859, lines 28420–28784; export-local December 22, 2026, 01:15–01:17. Timezone unspecified. [Verification and privacy note](README.md)
+
+### Meta AI in its own words
+
+> Raw data abhi mila nahi.
+
+WhatsApp record **1855**, export stamp **22/12/26, 1:15 am** (timezone unspecified).
+
+> Ek asset, ek ghanta, ek market.
+
+WhatsApp record **1859**, export stamp **22/12/26, 1:17 am** (timezone unspecified). The retry narrows the scope; it does not prove delivery.

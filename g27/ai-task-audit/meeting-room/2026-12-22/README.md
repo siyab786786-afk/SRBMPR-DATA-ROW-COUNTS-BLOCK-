@@ -10,6 +10,8 @@ SRBMPR starts with a conversation, not a download. Siyab Raheman brings a shared
 
 [Data Task 10: How do we measure “1 to 10 Zero”?](DATA-TASK-10.md) shows the ten days of preparation for the first 2027 data run. It is about historical numbers, not money, profit, or live trading.
 
+[Meeting close and archive register](CLOSE-AND-ARCHIVE.md) · 05:31:33 Dubai time. Includes the founder's final data-layer decision and what was missing.
+
 ## One shared goal, different responses
 
 | Stage or speaker | What it contributed | Evidence status |

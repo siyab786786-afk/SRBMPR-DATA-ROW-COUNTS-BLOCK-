@@ -18,6 +18,8 @@ The Market School is an education and research community. This chapter opens on 
 >
 > Before we learn how to give AI a task, we have to learn how to give it data. Give it the data for that question and that time window. Ask it to answer within that boundary, and to say what is missing rather than guess. Freezing the record gives us something we can check. It doesn’t mean an AI will never change.
 
+[Founder’s invitation and early research conversation](meeting-room/2026-12-22/FOUNDER-INVITATION.md)
+
 ### Task 01 | How does a measurement grow through time?
 
 The open question is how a starting observation connects through the founder's sequence `1 to 0 to 1 10 0`. This is about historical numbers, not a monetary target. The next part will ask how each data observation contributes to the next stage, using the founder's terms **one-to-one, one-to-two and one-to-three**. Those labels are not interchangeable with risk-to-reward ratios, and their exact connection is not yet tested or frozen.

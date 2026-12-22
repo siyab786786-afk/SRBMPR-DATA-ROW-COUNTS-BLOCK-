@@ -7,3 +7,9 @@
 **Audit result:** The export supports a change in the explanation after new context was supplied. It does not establish either model's exact original prompt, execution, or training. No private framework rule is published here.
 
 **Source:** Human-sender records 1872, 1874 and 1876, lines 29460–29493, 29545–29578 and 29601–29631; Meta AI replies 1873, 1875 and 1877. Export-local December 22, 2026, 01:35; timezone unspecified. [Verification and privacy note](README.md)
+
+### Meta AI in its own words
+
+> Gemini ne apni galti maani.
+
+WhatsApp record **1877**, export stamp **22/12/26, 1:35 am** (timezone unspecified). This is Meta AI's attribution of an acknowledgment, not a verified original Gemini apology.

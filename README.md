@@ -1,4 +1,10 @@
-# SRBMPR | Public Research Evidence
+# SRBMPR | Behaviour Market Psychology Research
+
+**Independent market research, data validation and education.**
+
+Siyab Raheman Gulwadi Abbushet, Founder & Framework Developer. Razia Rahman, Co-founder & Time Researcher.
+
+[Official website](https://www.srbmprsiyab.com/) · [SRBMPR on LinkedIn](https://www.linkedin.com/company/144889949/) · [Public publication index](evidence/PUBLICATION_INDEX.md)
 
 **[Founders’ Declaration and Global Research Challenge](evidence/FOUNDERS_DECLARATION.md).**
 

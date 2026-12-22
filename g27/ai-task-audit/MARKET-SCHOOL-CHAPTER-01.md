@@ -16,12 +16,14 @@ The December 22 meeting, closed at **05:31:33 Dubai time (01:31:33 UTC)**, recor
 
 ### Review in public
 
+[Join the public review and leave a comment](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/4). [Read the complete published English meeting copy](CHAPTER-01-ENGLISH-READOUT.md).
+
 Comment with the task number, what you think should change, and the source or timestamp that supports it. Counterexamples count. If you have a better dataset, tell us the venue, instrument, date range, field or measurement it improves. Please do not post private chat exports, account details, credentials, or personal data.
 
 - [Meeting 001: discussion and contributions by AI](meeting-room/2026-12-22/README.md)
 - [Data Task 10: ten-day preparation for the 2027 research run](meeting-room/2026-12-22/DATA-TASK-10.md)
 - [Confirmed meeting cutoff and archive register](meeting-room/2026-12-22/CLOSE-AND-ARCHIVE.md)
-- [BTC Spot pilot: what was independently reproducible from the named venue](entries/ChatGPT.md)
+- [BTC Spot pilot: what was reproducible against the named venue’s records](entries/ChatGPT.md)
 - [Editorial corrections](EDITORIAL-CORRECTIONS.md)
 
 Open for public review. A right to review or comment is not a license to reuse private material or a third party’s market dataset. Education only; no trading or performance claim.

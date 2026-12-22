@@ -8,6 +8,16 @@ The Market School is an education and research community. This chapter opens on 
 
 **Before the data arrives, we hold a meeting.** We ask different AIs to examine the research question, keep their contributions under their own names, record where they misunderstood it, and then turn the discussion into a test another person can repeat. Each task is published separately with the question, source, time window, model attribution, result, and corrections. Public conversation excerpts are in English; translations are labelled and private originals are not edited.
 
+### Founder’s opening
+
+> Now we begin the work with AI.
+>
+> For almost a year, I stepped back from giving AI tasks and worked on the data. When I noticed a change in how my AI responded, I wanted to find out what was missing. Was it the data I gave it, the correction it received, or the way it carried the conversation forward?
+>
+> Until now, we have frozen market records. Now I want to do the same for AI research: preserve exactly what data we gave the AI, when we gave it, what it answered, and what changed after we corrected it. We don’t rewrite the first answer. We keep the correction beside it.
+>
+> Before we learn how to give AI a task, we have to learn how to give it data. Give it the data for that question and that time window. Ask it to answer within that boundary, and to say what is missing rather than guess. Freezing the record gives us something we can check. It doesn’t mean an AI will never change.
+
 ### Task 01 | How does a measurement grow through time?
 
 The open question is how a starting observation connects through the founder's sequence `1 to 0 to 1 10 0`. This is about historical numbers, not a monetary target. The next part will ask how each data observation contributes to the next stage, using the founder's terms **one-to-one, one-to-two and one-to-three**. Those labels are not interchangeable with risk-to-reward ratios, and their exact connection is not yet tested or frozen.

@@ -2,7 +2,7 @@
 
 **Independent market research, data validation and education.**
 
-Siyab Raheman Gulwadi Abbushet, Founder & Framework Developer. Razia Rahman, Co-founder & Time Researcher.
+Siyab Rahman, Founder & Framework Developer. Razia Umarabba, Co-founder & Time Researcher.
 
 [Official website](https://www.srbmprsiyab.com/) · [SRBMPR on LinkedIn](https://www.linkedin.com/company/144889949/) · [Public publication index](evidence/PUBLICATION_INDEX.md)
 

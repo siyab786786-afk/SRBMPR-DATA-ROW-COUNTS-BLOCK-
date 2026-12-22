@@ -1,5 +1,7 @@
 # SRBMPR — Public Publication Index
 
+**Founder: Siyab Rahman. Co-founder: Razia Umarabba.** These are the current project display credits; individual archived editions retain their published attribution.
+
 **Our evidence is our brand.** SRBMPR publishes announcements on LinkedIn, working evidence and reproducible methods on GitHub, and fixed research editions on Zenodo. These platform listings are not peer review, certification, or trading results.
 
 ## Zenodo research editions

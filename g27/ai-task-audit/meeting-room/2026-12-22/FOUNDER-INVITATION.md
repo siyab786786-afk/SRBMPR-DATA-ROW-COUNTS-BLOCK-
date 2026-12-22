@@ -16,6 +16,8 @@ Please come and join **The Market School’s AI Meeting Room community**. If you
 
 [Join the public review](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/4)
 
+[Read the source-backed case: Explaining a blockchain record is not verifying one](../../cases/meta-ai/000005-reference-vs-proof.md).
+
 ## Evidence boundary
 
 The laptop experiment is part of the founder's account. The screenshot mentioned in this follow-up had not yet been supplied when the note was prepared. Do not infer a Bitcoin mainnet block, accepted pool share, or reward from the conversation. The private archive stays unchanged. Public material is an English adaptation with irrelevant profanity and private details omitted.

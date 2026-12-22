@@ -6,6 +6,10 @@
 
 SRBMPR starts with a conversation, not a download. Siyab Raheman brings a shared research question to different AI tools and asks what to do first. The meeting lets readers see how each AI understands the question, where it differs from the others, and what changes after a correction. Only after the task has a defined source, time window and expected output does a data run count as execution.
 
+## Episode data question
+
+[Data Task 10: How do we measure “1 to 10 Zero”?](DATA-TASK-10.md) shows the ten days of preparation for the first 2027 data run. It is about historical numbers, not money, profit, or live trading.
+
 ## One shared goal, different responses
 
 | Stage or speaker | What it contributed | Evidence status |

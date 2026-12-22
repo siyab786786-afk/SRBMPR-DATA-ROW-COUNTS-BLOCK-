@@ -8,6 +8,8 @@ This is SRBMPR's 2027 education series, opened with December 2026 pilot material
 
 ## Start here
 
+- [The Market School · Chapter 01](MARKET-SCHOOL-CHAPTER-01.md) · [Comment or contribute](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/4).
+
 - [AI Meeting Room: before the data arrives](meeting-room/2026-12-22/README.md) · Follow Gemini, ChatGPT and Meta AI from discussion to a checkable task.
 
 - [G27-AI-001: Four questions on Bitcoin's 15-minute chart](tasks/G27-AI-001-BTC-15M.md)

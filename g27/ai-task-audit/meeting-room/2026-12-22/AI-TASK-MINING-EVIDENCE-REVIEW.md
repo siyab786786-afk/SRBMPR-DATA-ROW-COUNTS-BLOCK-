@@ -26,6 +26,12 @@ Show how the AI went from the WhatsApp discussion about Bitcoin to the historica
 - **Unverified:** A candidate or valid share from the old session, a real BTC payout, and public Bitcoin network acceptance. Finding a connector file is not proof it ran in either session. “Unverified” is not “rejected.”
 - **Not performed:** No new execution or resubmission. No Mission Database, wallet or payout setting change.
 
+## Separate archive note · 05:53:39 Dubai time
+
+A report supplied after the public-review request describes an archive with **18 SRBMPR research blocks, numbered #001–#018**, and **90 calculated cycle boundaries**. According to that report, 18 stored digest values matched the ledger entries and the 17 recorded links were checked. The report says no new Zero was added.
+
+The original candle file was unavailable. Matching saved values to a ledger does **not** show that the values were independently regenerated from the candle records, or that Zero-to-Zero was complete. The archive was reported separately; the underlying package was not supplied with this message and was not independently audited for this publication. These are research blocks, not Bitcoin network blocks or shares.
+
 Private transcripts, account details, code and execution instructions are not part of this public evidence case. The strongest result here is knowing how far the receipts actually take us.
 
 [Evidence timeline](BLOCKCHAIN-EVIDENCE-TIMELINE.md) · [WhatsApp source case](../../cases/meta-ai/000005-reference-vs-proof.md) · [Community review](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/4)

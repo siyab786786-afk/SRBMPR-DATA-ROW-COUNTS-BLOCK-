@@ -9,6 +9,8 @@ This release contributes to the 2027 AI Behavior Research Dataset. Its source is
 3. [Generated time is not the message timestamp](000003-two-clocks.md)
 4. [A forwarded response is not a native model log](000004-forwarded-attribution.md)
 
+5. [Explaining a blockchain record is not verifying one](000005-reference-vs-proof.md)
+
 ## Source verification and scope
 
 - ZIP: 472,376 bytes; SHA-256 `b9ca4717a21e1e4fc621d8e2454c0667d5fba2592f9518782020a1563ecb1207`.

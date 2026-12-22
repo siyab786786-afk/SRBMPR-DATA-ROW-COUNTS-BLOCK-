@@ -28,3 +28,7 @@
 ## Publication rules
 
 Use one entry per research output. Link records across platforms instead of uploading the same version twice. Before depositing new files, check attribution, duplicate content, data provenance and redistribution rights. Do not deposit private repositories, account records or raw vendor data without the appropriate permission. Each Zenodo record states its own reuse terms; a DOI identifies a deposited work, not its validity or ownership. This is a curated starting index, not a complete historical LinkedIn inventory or a journal submission list.
+
+## G27 AI Task & Data Audit
+
+[Open the 2027 education project](../g27/ai-task-audit/README.md): one named AI entry per file, a reproducible BTC task, and a clear distinction between executed checks and unverified model notes.

@@ -1,6 +1,6 @@
 # SRBMPR | AI Behavior Task #5: Meta AI WhatsApp audit
 
-This release contributes to the 2027 AI Behavior Research Dataset. Its source is a private WhatsApp export. The public cases are limited, paraphrased findings, not a copy of the conversation.
+This release contributes to the 2027 AI Behavior Research Dataset. Its source is a private WhatsApp export. The public cases are limited, paraphrased findings, not a copy of the conversation. Published conversation excerpts are English translations, with original stamps retained. [Editorial corrections](../../EDITORIAL-CORRECTIONS.md).
 
 ## Cases
 

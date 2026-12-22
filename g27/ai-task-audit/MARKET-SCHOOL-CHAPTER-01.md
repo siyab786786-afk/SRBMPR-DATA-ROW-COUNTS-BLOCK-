@@ -22,6 +22,8 @@ The Market School is an education and research community. This chapter opens on 
 
 - [Blockchain and laptop evidence timeline: what was actually accepted](meeting-room/2026-12-22/BLOCKCHAIN-EVIDENCE-TIMELINE.md)
 
+- [AI evidence-recovery task: conversation, receipts and missing evidence](meeting-room/2026-12-22/AI-TASK-MINING-EVIDENCE-REVIEW.md)
+
 ### Task 01 | How does a measurement grow through time?
 
 The open question is how a starting observation connects through the founder's sequence `1 to 0 to 1 10 0`. This is about historical numbers, not a monetary target. The next part will ask how each data observation contributes to the next stage, using the founder's terms **one-to-one, one-to-two and one-to-three**. Those labels are not interchangeable with risk-to-reward ratios, and their exact connection is not yet tested or frozen.

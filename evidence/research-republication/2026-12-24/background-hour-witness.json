@@ -1,0 +1,28 @@
+{
+  "source_url": "https://srbmpr-news.bloomyflora2.chatgpt.site/part-one/June-15-16-raw-1m.csv",
+  "source_sha256": "7b5657f943b34326040ba0124bc8c1d0894232de91949e90c8a7eedf2c8d5a12",
+  "scope": "Two archived 60-minute BTCUSDT windows. Recomputed from the existing published CSV, not independently re-fetched. Candle opening timestamps, not exact execution times. No monthly/weekly/full daily completeness or predictive validation.",
+  "aggregation": "first open; max high; min low; last close; last matching source-minute open timestamp",
+  "results": [
+    {
+      "hour_utc": "2026-06-15T11:00:00+00:00",
+      "rows": 60,
+      "open": "65917.37000000",
+      "high": "66385.12000000",
+      "low": "65832.78000000",
+      "close": "66233.90000000",
+      "last_high_minute": "2026-06-15T11:26:00+00:00",
+      "last_low_minute": "2026-06-15T11:00:00+00:00"
+    },
+    {
+      "hour_utc": "2026-06-16T16:00:00+00:00",
+      "rows": 60,
+      "open": "65859.76000000",
+      "high": "65953.97000000",
+      "low": "65706.00000000",
+      "close": "65758.07000000",
+      "last_high_minute": "2026-06-16T16:01:00+00:00",
+      "last_low_minute": "2026-06-16T16:54:00+00:00"
+    }
+  ]
+}

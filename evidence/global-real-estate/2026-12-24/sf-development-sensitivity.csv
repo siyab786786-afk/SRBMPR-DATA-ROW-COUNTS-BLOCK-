@@ -1,0 +1,4 @@
+scenario,assumed_exit_usd_per_net_sqft,assumed_hard_cost,assumed_other_cost,assumed_sellable_sqft,gross_exit_revenue,residual_land_budget_after_6_pct_selling_15_pct_profit
+Stress,850,2300000,500000,3833.1,3258135.0,-226073.3500000001
+Base,1100,1900000,350000,3833.1,4216410.0,1080963.9000000004
+Favourable,1250,1650000,300000,3833.1,4791375.0,1835186.25

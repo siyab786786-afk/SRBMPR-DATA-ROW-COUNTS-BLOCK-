@@ -1,0 +1,202 @@
+[
+  {
+    "name": "San Francisco",
+    "scope": "San Francisco-San Mateo-Redwood City, CA (MSAD)",
+    "kind": "series",
+    "note": "All-transactions index includes sale and appraisal data, not parcel prices. Latest quarter 2026 Q3.",
+    "source": "FHFA",
+    "series": "FHFA MSAD 41884"
+  },
+  {
+    "name": "London",
+    "scope": "Greater London (UK HPI area code E12000007)",
+    "kind": "series",
+    "note": "Monthly modelled average house prices, subject to revision; not individual sale prices or land values.",
+    "source": "UK HPI",
+    "series": "UK HPI London"
+  },
+  {
+    "name": "Dubai",
+    "scope": "Dubai emirate, DLD administrative reporting",
+    "kind": "metrics",
+    "note": "Annual 2025 and Q1 2026 measures differ in period and universe. Not annualized or treated as same-period price changes. Current 2026 Q4 conclusion remains pending.",
+    "source": "DLD annual",
+    "series": ""
+  },
+  {
+    "name": "Abu Dhabi",
+    "scope": "Abu Dhabi emirate, ADREC registered data",
+    "kind": "metrics",
+    "note": "23 reported measures and 2 expressly labelled forward supply projections. Transaction growth, rents and prices are separate.",
+    "source": "ADREC",
+    "series": ""
+  },
+  {
+    "name": "Saudi Arabia",
+    "scope": "Whole-country BIS detailed all-property series; Riyadh cross-check separately",
+    "kind": "saudi",
+    "note": "BIS unit metadata says pure price; base and current series mapping not independently reconciled to SAMA. The 1.2% and Riyadh 4.6% are separate official reported YoY rates, not derived from the BIS level.",
+    "source": "BIS detail",
+    "series": "Q:SA:0:0:0:1:6:0"
+  },
+  {
+    "name": "Doha / Qatar",
+    "scope": "Doha municipality; 25 latest returned full-share empty-land sales",
+    "kind": "sales",
+    "note": "Selected transaction evidence, not a city price index or unique-property time series. Different lot sizes, uses and districts prevent direct comparisons. Dataset date coverage is not assumed complete through today.",
+    "source": "Qatar",
+    "series": ""
+  },
+  {
+    "name": "United States",
+    "scope": "BIS selected national/jurisdiction indicator (US)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.US.N.628"
+  },
+  {
+    "name": "United Kingdom",
+    "scope": "BIS selected national/jurisdiction indicator (GB)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.GB.N.628"
+  },
+  {
+    "name": "Canada",
+    "scope": "BIS selected national/jurisdiction indicator (CA)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.CA.N.628"
+  },
+  {
+    "name": "Australia",
+    "scope": "BIS selected national/jurisdiction indicator (AU)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.AU.N.628"
+  },
+  {
+    "name": "New Zealand",
+    "scope": "BIS selected national/jurisdiction indicator (NZ)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.NZ.N.628"
+  },
+  {
+    "name": "Germany",
+    "scope": "BIS selected national/jurisdiction indicator (DE)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.DE.N.628"
+  },
+  {
+    "name": "France",
+    "scope": "BIS selected national/jurisdiction indicator (FR)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.FR.N.628"
+  },
+  {
+    "name": "Spain",
+    "scope": "BIS selected national/jurisdiction indicator (ES)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.ES.N.628"
+  },
+  {
+    "name": "Netherlands",
+    "scope": "BIS selected national/jurisdiction indicator (NL)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.NL.N.628"
+  },
+  {
+    "name": "Ireland",
+    "scope": "BIS selected national/jurisdiction indicator (IE)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.IE.N.628"
+  },
+  {
+    "name": "Switzerland",
+    "scope": "BIS selected national/jurisdiction indicator (CH)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.CH.N.628"
+  },
+  {
+    "name": "Singapore",
+    "scope": "BIS selected national/jurisdiction indicator (SG)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.SG.N.628"
+  },
+  {
+    "name": "Hong Kong SAR",
+    "scope": "BIS selected national/jurisdiction indicator (HK)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.HK.N.628"
+  },
+  {
+    "name": "Japan",
+    "scope": "BIS selected national/jurisdiction indicator (JP)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.JP.N.628"
+  },
+  {
+    "name": "India",
+    "scope": "BIS selected national/jurisdiction indicator (IN)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.IN.N.628"
+  },
+  {
+    "name": "China",
+    "scope": "BIS selected national/jurisdiction indicator (CN)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.CN.N.628"
+  },
+  {
+    "name": "Korea",
+    "scope": "BIS selected national/jurisdiction indicator (KR)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.KR.N.628"
+  },
+  {
+    "name": "Malaysia",
+    "scope": "BIS selected national/jurisdiction indicator (MY)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.MY.N.628"
+  },
+  {
+    "name": "Türkiye",
+    "scope": "BIS selected national/jurisdiction indicator (TR)",
+    "kind": "series",
+    "note": "Nominal quarterly housing price index. Geography and property coverage follow BIS source metadata. Index levels are not currency prices or land valuations.",
+    "source": "BIS",
+    "series": "Q.TR.N.628"
+  }
+]

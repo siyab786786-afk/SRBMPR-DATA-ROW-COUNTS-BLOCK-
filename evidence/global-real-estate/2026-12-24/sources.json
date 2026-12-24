@@ -1,0 +1,19 @@
+{
+  "BIS": "https://data.bis.org/static/bulk/WS_SPP_csv_col.zip",
+  "BIS detail": "https://data.bis.org/static/bulk/WS_DPP_csv_col.zip",
+  "BIS definitions": "https://data.bis.org/topics/RPP",
+  "UK HPI": "https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/UK-HPI-full-file-2026-10.csv",
+  "UK release": "https://www.gov.uk/government/statistical-data-sets/uk-house-price-index-data-downloads-october-2026",
+  "FHFA": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_metro.csv",
+  "FHFA scope": "https://fred.stlouisfed.org/series/ATNHPIUS41884Q",
+  "Qatar": "https://www.data.gov.qa/api/explore/v2.1/catalog/datasets/weekly-real-estates-sales-bulletin/records?where=property_type+%3D+%27Empty+Land%27+AND+municipality_name+%3D+%27Doha+Municipality%27+AND+number_of_shares_2400+%3D+2400&order_by=registration_date+desc%2C+encrypted_transaction_number+asc&limit=100",
+  "Qatar catalogue": "https://www.data.gov.qa/explore/dataset/weekly-real-estates-sales-bulletin/",
+  "DLD annual": "https://dubailand.gov.ae/en/open-data/research/dubai-real-estate-market-annual-data-review-2025/",
+  "DLD Q1": "https://dubailand.gov.ae/en/news-media/dubai-s-real-estate-transactions-surge-31-to-reach-aed-252-billion-in-q1-2026/",
+  "ADREC": "https://adrec.gov.ae/en/news/press-29---adrec-releases-the-abu-dhabi-real-estate-market-report-for-h1-2026",
+  "SAMA": "https://sama.gov.sa/en-US/Publications/EconomicReports/InflationReports/Inflation_Q3_2026_en.pdf",
+  "parcel": "https://data.sfgov.org/resource/i98e-djp9.json?permit_number=202305228274",
+  "listing": "https://www.coldwellbankerhomes.com/ca/san-francisco/1068-florida-st/pid_73295725/",
+  "funding": "https://silverback-capital.com/loans/ground-up-construction",
+  "archive": "https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/tree/7e5a394e59531ebd63b4207641454ddcf23d3d90/evidence/market-touch/2026-12-24"
+}

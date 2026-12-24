@@ -1,0 +1,9 @@
+filename,bytes,sha256,source_url,included_in_zip
+bis.zip,136260,bfeb3b903451f6100c9155b8c4d807603788adb41c187d7eb1515eafce38eff9,https://data.bis.org/static/bulk/WS_SPP_csv_col.zip,True
+bis_detailed.zip,149977,f357afdd87d421e101df263860cfd78debabb30fb43ec547330780e15b37ac79,https://data.bis.org/static/bulk/WS_DPP_csv_col.zip,True
+uk.csv,35350468,5e8af0b316c6a7ab2495d85f36445b86b758f826f2dac272a5d37fc44d573e35,https://publicdata.landregistry.gov.uk/market-trend-data/house-price-index-data/UK-HPI-full-file-2026-10.csv,False
+us.csv,4208063,2423ac15038f05a59621da26f2d66e42849a00e9df179771beb1478598f5a210,https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_metro.csv,False
+dld_2025.html,104496,90294d5c5472729d63543516ae992033cbb6fa8d0e684a61390cca48daae215f,https://dubailand.gov.ae/en/open-data/research/dubai-real-estate-market-annual-data-review-2025/,True
+dld_q1.html,102902,e4c3fe549de2990066c03f518d987283f50e108692843554df4c7849bc206683,https://dubailand.gov.ae/en/news-media/dubai-s-real-estate-transactions-surge-31-to-reach-aed-252-billion-in-q1-2026/,True
+adrec.html,131021,d01e2529f395a49111d4783dfa40bdd79483548fc906122124e67ae4c4e084a3,https://adrec.gov.ae/en/news/press-29---adrec-releases-the-abu-dhabi-real-estate-market-report-for-h1-2026,True
+doha_land.json,77265,d95a869dc5e9811c46bced384395fcff26b9606f5c6daa22eaff0edcae47165a,https://www.data.gov.qa/api/explore/v2.1/catalog/datasets/weekly-real-estates-sales-bulletin/records?where=property_type+%3D+%27Empty+Land%27+AND+municipality_name+%3D+%27Doha+Municipality%27+AND+number_of_shares_2400+%3D+2400&order_by=registration_date+desc%2C+encrypted_transaction_number+asc&limit=100,True

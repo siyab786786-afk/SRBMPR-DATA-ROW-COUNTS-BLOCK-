@@ -1,0 +1,626 @@
+market,row,period,metric,value,unit,source,status,details
+San Francisco,1,2020-Q3,Price index,423.80,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,2,2020-Q4,Price index,423.65,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,3,2021-Q1,Price index,420.89,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,4,2021-Q2,Price index,423.86,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,5,2021-Q3,Price index,433.34,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,6,2021-Q4,Price index,450.41,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,7,2022-Q1,Price index,462.27,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,8,2022-Q2,Price index,608.43,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,9,2022-Q3,Price index,490.69,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,10,2022-Q4,Price index,489.09,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,11,2023-Q1,Price index,475.78,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,12,2023-Q2,Price index,490.61,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,13,2023-Q3,Price index,494.65,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,14,2023-Q4,Price index,500.51,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,15,2024-Q1,Price index,507.37,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,16,2024-Q2,Price index,523.45,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,17,2024-Q3,Price index,511.28,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,18,2024-Q4,Price index,510.38,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,19,2025-Q1,Price index,514.64,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,20,2025-Q2,Price index,509.85,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,21,2025-Q3,Price index,513.07,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,22,2025-Q4,Price index,517.25,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,23,2026-Q1,Price index,513.47,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,24,2026-Q2,Price index,510.73,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+San Francisco,25,2026-Q3,Price index,504.02,Index 1995 Q1=100,FHFA,Historical observation,FHFA MSAD 41884
+London,1,2024-10,Average home price,560909,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,2,2024-11,Average home price,559925,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,3,2024-12,Average home price,556882,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,4,2025-01,Average home price,563861,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,5,2025-02,Average home price,561072,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,6,2025-03,Average home price,553812,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,7,2025-04,Average home price,564530,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,8,2025-05,Average home price,565507,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,9,2025-06,Average home price,568050,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,10,2025-07,Average home price,568795,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,11,2025-08,Average home price,567115,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,12,2025-09,Average home price,565527,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,13,2025-10,Average home price,557322,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,14,2025-11,Average home price,562224,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,15,2025-12,Average home price,552159,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,16,2026-01,Average home price,555087,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,17,2026-02,Average home price,545323,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,18,2026-03,Average home price,545843,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,19,2026-04,Average home price,552164,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,20,2026-05,Average home price,549606,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,21,2026-06,Average home price,553980,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,22,2026-07,Average home price,552902,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,23,2026-08,Average home price,553650,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,24,2026-09,Average home price,545815,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+London,25,2026-10,Average home price,536220,GBP / estimated average home,UK HPI,Historical observation,UK HPI London
+Dubai,1,2025,Transaction count,270328,transactions,DLD annual,Reported observation,
+Dubai,2,2025,Transaction value,917,AED billion,DLD annual,Reported observation,
+Dubai,3,2025,Sale count,217889,transactions,DLD annual,Reported observation,
+Dubai,4,2025,Sale value,680,AED billion,DLD annual,Reported observation,
+Dubai,5,2025,Mortgage registrations,180,AED billion,DLD annual,Reported observation,
+Dubai,6,2025,Gifts,57,AED billion,DLD annual,Reported observation,
+Dubai,7,2025,Unique investors,193100,investors,DLD annual,Reported observation,
+Dubai,8,2025,New investor value,348,AED billion,DLD annual,Reported observation,
+Dubai,9,2025,Repeat investor value,332,AED billion,DLD annual,Reported observation,
+Dubai,10,2025,Vacant land transaction value,309.7,AED billion,DLD annual,Reported observation,
+Dubai,11,2025,Residential unit average,20666,AED/m2,DLD annual,Reported observation,
+Dubai,12,2025,Villa average,16791,AED/m2,DLD annual,Reported observation,
+Dubai,13,2025,Annual rent value,98.9,AED billion,DLD annual,Reported observation,
+Dubai,14,2026-Q1,Transaction value,252,AED billion,DLD Q1,Reported observation,
+Dubai,15,2026-Q1,Transaction value YoY,31,%,DLD Q1,Reported observation,
+Dubai,16,2026-Q1,Transaction count,60303,transactions,DLD Q1,Reported observation,
+Dubai,17,2026-Q1,Transaction count YoY,6,%,DLD Q1,Reported observation,
+Dubai,18,2026-Q1,Investment value,173,AED billion,DLD Q1,Reported observation,
+Dubai,19,2026-Q1,Investment count,57744,investments,DLD Q1,Reported observation,
+Dubai,20,2026-Q1,Women investment value,32,AED billion,DLD Q1,Reported observation,
+Dubai,21,2026-Q1,Investor count,48448,investors,DLD Q1,Reported observation,
+Dubai,22,2026-Q1,New investors,29312,investors,DLD Q1,Reported observation,
+Dubai,23,2026-Q1,Luxury investment value,87.71,AED billion,DLD Q1,Reported observation,
+Dubai,24,2026-Q1,Foreign investment value,148.35,AED billion,DLD Q1,Reported observation,
+Dubai,25,2026-Q1,GCC national investment value,12.23,AED billion,DLD Q1,Reported observation,
+Abu Dhabi,1,2026-H1,Active residential leases,233000,contracts,ADREC,Reported observation,
+Abu Dhabi,2,2026-H1,Lease value,9.3,AED billion,ADREC,Reported observation,
+Abu Dhabi,3,2026-H1,Lease value YoY,8,%,ADREC,Reported observation,
+Abu Dhabi,4,2026-H1,Lease contract volume YoY,2,%,ADREC,Reported observation,
+Abu Dhabi,5,2026-H1,Apartment new lease price growth,17,%,ADREC,Reported observation,
+Abu Dhabi,6,2026-H1,Villa new lease price growth,9,%,ADREC,Reported observation,
+Abu Dhabi,7,2026-H1,Residential sales value,70.4,AED billion,ADREC,Reported observation,
+Abu Dhabi,8,2025-H1,Residential sales value H1 2025,25.3,AED billion,ADREC,Reported observation,
+Abu Dhabi,9,2026-H1,Off-plan share sales value,89,%,ADREC,Reported observation,
+Abu Dhabi,10,2026-H1,Off-plan share deal count,82,%,ADREC,Reported observation,
+Abu Dhabi,11,2026-H1,Residential supply,409000,units,ADREC,Reported observation,
+Abu Dhabi,12,2026-H1,Annual supply growth since 2022,2.9,%,ADREC,Reported observation,
+Abu Dhabi,13,2026-H1,Apartment repeat sale prices YoY,20,%,ADREC,Reported observation,
+Abu Dhabi,14,2026-H1,Villa repeat sale prices YoY,12,%,ADREC,Reported observation,
+Abu Dhabi,15,2026-H1,Ready purchases cash share,61,%,ADREC,Reported observation,
+Abu Dhabi,16,2026-H1,Emirati buyer sales value,21,AED billion,ADREC,Reported observation,
+Abu Dhabi,17,2026-H1,Expat/foreign buyer value share,70,%,ADREC,Reported observation,
+Abu Dhabi,18,2026-H1,Hudayriyat sales value,19,AED billion,ADREC,Reported observation,
+Abu Dhabi,19,2026-H1,Saadiyat sales value,13.3,AED billion,ADREC,Reported observation,
+Abu Dhabi,20,2026-H1,Yas Island sales value,7.3,AED billion,ADREC,Reported observation,
+Abu Dhabi,21,2026-H1,Retail gross leasable area,3.85,million m2,ADREC,Reported observation,
+Abu Dhabi,22,2026-H1,Office occupancy,95,%,ADREC,Reported observation,
+Abu Dhabi,23,2026-H1,Office new lease growth,13,%,ADREC,Reported observation,
+Abu Dhabi,24,2030,Additional residential units,71000,units,ADREC,"Official projection, not delivered",
+Abu Dhabi,25,2028,Projected annual deliveries peak,21800,units,ADREC,"Official projection, not delivered",
+Saudi Arabia,1,2021-Q1,BIS detailed all-property series,80.78,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,2,2021-Q2,BIS detailed all-property series,82.36,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,3,2021-Q3,BIS detailed all-property series,86.25,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,4,2021-Q4,BIS detailed all-property series,89.51,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,5,2022-Q1,BIS detailed all-property series,91.34,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,6,2022-Q2,BIS detailed all-property series,95.65,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,7,2022-Q3,BIS detailed all-property series,98.58,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,8,2022-Q4,BIS detailed all-property series,98.18,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,9,2023-Q1,BIS detailed all-property series,100.24,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,10,2023-Q2,BIS detailed all-property series,100.71,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,11,2023-Q3,BIS detailed all-property series,99.77,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,12,2023-Q4,BIS detailed all-property series,99.28,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,13,2024-Q1,BIS detailed all-property series,99.18,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,14,2024-Q2,BIS detailed all-property series,101.13,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,15,2024-Q3,BIS detailed all-property series,101.35,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,16,2024-Q4,BIS detailed all-property series,102.35,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,17,2025-Q1,BIS detailed all-property series,104.26,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,18,2025-Q2,BIS detailed all-property series,101.57,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,19,2025-Q3,BIS detailed all-property series,100.44,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,20,2025-Q4,BIS detailed all-property series,100.05,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,21,2026-Q1,BIS detailed all-property series,100.55,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,22,2026-Q2,BIS detailed all-property series,104.25,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,23,2026-Q3,BIS detailed all-property series,102.71,Published series value,BIS detail,Historical observation,Q:SA:0:0:0:1:6:0
+Saudi Arabia,24,2026-Q3,Official real estate price change YoY,1.2,%,SAMA,Official reported growth,
+Saudi Arabia,25,2026-Q3,Riyadh region real estate price growth YoY,4.6,%,SAMA,Official reported growth,
+Doha / Qatar,1,2026-11-24,Registered empty land sale,2600000,QAR,Qatar,Registered sale record,Fereej Bin Derhem | 307 m2 | QAR/m2 8469.06 | TN29CD0153CD873F20
+Doha / Qatar,2,2026-11-24,Registered empty land sale,1844863,QAR,Qatar,Registered sale record,Al Thumama 46 | 450 m2 | QAR/m2 4099.70 | TN29CDB21B2E68C3E0
+Doha / Qatar,3,2026-11-23,Registered empty land sale,1840644,QAR,Qatar,Registered sale record,Al Thumama 46 | 450 m2 | QAR/m2 4090.32 | TN29CBF1B10CF485E0
+Doha / Qatar,4,2026-11-22,Registered empty land sale,5000000,QAR,Qatar,Registered sale record,Al Doha Al Jadeeda | 528 m2 | QAR/m2 9469.70 | TN29C9CE1BC1A41CA0
+Doha / Qatar,5,2026-11-18,Registered empty land sale,2846862,QAR,Qatar,Registered sale record,Al Thumama 47 | 696 m2 | QAR/m2 4090.32 | TN29C74983318D0380
+Doha / Qatar,6,2026-11-16,Registered empty land sale,1809000,QAR,Qatar,Registered sale record,Al Thumama 50 | 467 m2 | QAR/m2 3873.66 | TN29C2B6E448FC52E0
+Doha / Qatar,7,2026-11-16,Registered empty land sale,1809000,QAR,Qatar,Registered sale record,Al Thumama 50 | 467 m2 | QAR/m2 3873.66 | TN29C2CA4B56BDA940
+Doha / Qatar,8,2026-11-12,Registered empty land sale,3000000,QAR,Qatar,Registered sale record,Umm Lekhba | 1225 m2 | QAR/m2 2448.98 | TN29BF2F9856D364C0
+Doha / Qatar,9,2026-11-11,Registered empty land sale,2045160,QAR,Qatar,Registered sale record,Al Thumama 46 | 500 m2 | QAR/m2 4090.32 | TN29BD982435F74EE0
+Doha / Qatar,10,2026-11-10,Registered empty land sale,2040907,QAR,Qatar,Registered sale record,Al Thumama 46 | 474 m2 | QAR/m2 4305.71 | TN29BBA1D4B56A0480
+Doha / Qatar,11,2026-11-10,Registered empty land sale,6093193,QAR,Qatar,Registered sale record,Old Airport | 1116 m2 | QAR/m2 5459.85 | TN29BC5B3BAAA176C0
+Doha / Qatar,12,2026-11-10,Registered empty land sale,5037034,QAR,Qatar,Registered sale record,Al Thumama 50 | 1418 m2 | QAR/m2 3552.21 | TN29BC63DB3EF76440
+Doha / Qatar,13,2026-11-09,Registered empty land sale,18186217,QAR,Qatar,Registered sale record,Leqtaifiya | 3379 m2 | QAR/m2 5382.13 | TN29B8A6A9EDB569C0
+Doha / Qatar,14,2026-10-19,Registered empty land sale,4615603,QAR,Qatar,Registered sale record,Al Thumama 50 | 1280 m2 | QAR/m2 3605.94 | TN299E446B55CE83E0
+Doha / Qatar,15,2026-10-18,Registered empty land sale,1250000,QAR,Qatar,Registered sale record,Fereej Bin Omran | 207 m2 | QAR/m2 6038.65 | TN299BB73331617D40
+Doha / Qatar,16,2026-10-15,Registered empty land sale,9500000,QAR,Qatar,Registered sale record,Hazm Al Markhiya | 2402 m2 | QAR/m2 3955.04 | TN2998E94E34700160
+Doha / Qatar,17,2026-10-14,Registered empty land sale,10967193,QAR,Qatar,Registered sale record,Hazm Al Markhiya | 2401 m2 | QAR/m2 4567.76 | TN2997D9AB73DD4820
+Doha / Qatar,18,2026-10-13,Registered empty land sale,1800000,QAR,Qatar,Registered sale record,Al Thumama 50 | 491 m2 | QAR/m2 3665.99 | TN29952C1CE32E06E0
+Doha / Qatar,19,2026-10-13,Registered empty land sale,2160000,QAR,Qatar,Registered sale record,Al Thumama 46 | 490 m2 | QAR/m2 4408.16 | TN29953F83F0EF5D40
+Doha / Qatar,20,2026-10-13,Registered empty land sale,950000,QAR,Qatar,Registered sale record,Old Al Ghanim 16 | 127 m2 | QAR/m2 7480.31 | TN29958AF842DF3B60
+Doha / Qatar,21,2026-10-13,Registered empty land sale,2600000,QAR,Qatar,Registered sale record,Al Maamoura 43 | 755 m2 | QAR/m2 3443.71 | TN299527CD19031020
+Doha / Qatar,22,2026-10-13,Registered empty land sale,2400000,QAR,Qatar,Registered sale record,Al Thumama 50 | 728 m2 | QAR/m2 3296.70 | TN299657C645D80400
+Doha / Qatar,23,2026-10-13,Registered empty land sale,3300000,QAR,Qatar,Registered sale record,Al Thumama 50 | 1000 m2 | QAR/m2 3300.00 | TN299659EE2AED7F60
+Doha / Qatar,24,2026-10-01,Registered empty land sale,2830000,QAR,Qatar,Registered sale record,Umm Lekhba | 597 m2 | QAR/m2 4740.37 | TN29872AF3BCA19240
+Doha / Qatar,25,2026-09-30,Registered empty land sale,2945000,QAR,Qatar,Registered sale record,Umm Lekhba | 608 m2 | QAR/m2 4843.75 | TN298509865666A460
+United States,1,2020-Q3,Price index,164.8451,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,2,2020-Q4,Price index,170.9108,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,3,2021-Q1,Price index,176.3546,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,4,2021-Q2,Price index,184.638,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,5,2021-Q3,Price index,192.3453,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,6,2021-Q4,Price index,199.6865,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,7,2022-Q1,Price index,208.0417,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,8,2022-Q2,Price index,213.7327,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,9,2022-Q3,Price index,212.6303,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,10,2022-Q4,Price index,213.2464,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,11,2023-Q1,Price index,215.5772,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,12,2023-Q2,Price index,218.3872,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,13,2023-Q3,Price index,222.2662,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,14,2023-Q4,Price index,224.521,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,15,2024-Q1,Price index,226.8113,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,16,2024-Q2,Price index,228.5319,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,17,2024-Q3,Price index,230.4424,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,18,2024-Q4,Price index,232.2485,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,19,2025-Q1,Price index,233.1096,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,20,2025-Q2,Price index,233.2915,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,21,2025-Q3,Price index,233.9604,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,22,2025-Q4,Price index,234.8766,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,23,2026-Q1,Price index,234.9628,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,24,2026-Q2,Price index,236.595,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United States,25,2026-Q3,Price index,238.1707,Index 2010=100,BIS,Historical observation,Q.US.N.628
+United Kingdom,1,2020-Q3,Price index,140.3159,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,2,2020-Q4,Price index,144.3059,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,3,2021-Q1,Price index,146.4672,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,4,2021-Q2,Price index,149.1272,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,5,2021-Q3,Price index,151.9534,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,6,2021-Q4,Price index,154.7797,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,7,2022-Q1,Price index,158.4372,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,8,2022-Q2,Price index,162.4273,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,9,2022-Q3,Price index,168.5786,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,10,2022-Q4,Price index,168.7448,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,11,2023-Q1,Price index,164.7548,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,12,2023-Q2,Price index,163.9235,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,13,2023-Q3,Price index,166.7498,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,14,2023-Q4,Price index,164.5885,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,15,2024-Q1,Price index,162.5935,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,16,2024-Q2,Price index,164.5885,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,17,2024-Q3,Price index,168.2461,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,18,2024-Q4,Price index,168.5786,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,19,2025-Q1,Price index,169.4098,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,20,2025-Q2,Price index,167.9135,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,21,2025-Q3,Price index,171.7373,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,22,2025-Q4,Price index,171.5711,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,23,2026-Q1,Price index,170.7398,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,24,2026-Q2,Price index,172.7348,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+United Kingdom,25,2026-Q3,Price index,174.5636,Index 2010=100,BIS,Historical observation,Q.GB.N.628
+Canada,1,2020-Q3,Price index,190.2255,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,2,2020-Q4,Price index,194.836,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,3,2021-Q1,Price index,199.6173,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,4,2021-Q2,Price index,212.9365,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,5,2021-Q3,Price index,217.547,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,6,2021-Q4,Price index,221.9867,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,7,2022-Q1,Price index,250.4374,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,8,2022-Q2,Price index,244.036,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,9,2022-Q3,Price index,221.9867,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,10,2022-Q4,Price index,211.7445,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,11,2023-Q1,Price index,211.8867,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,12,2023-Q2,Price index,222.4135,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,13,2023-Q3,Price index,221.2755,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,14,2023-Q4,Price index,212.8114,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,15,2024-Q1,Price index,213.4515,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,16,2024-Q2,Price index,216.4388,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,17,2024-Q3,Price index,212.598,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,18,2024-Q4,Price index,209.0416,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,19,2025-Q1,Price index,210.4642,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,20,2025-Q2,Price index,210.3219,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,21,2025-Q3,Price index,205.8409,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,22,2025-Q4,Price index,202.0001,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,23,2026-Q1,Price index,200.7198,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,24,2026-Q2,Price index,202.3557,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Canada,25,2026-Q3,Price index,199.6529,Index 2010=100,BIS,Historical observation,Q.CA.N.628
+Australia,1,2020-Q3,Price index,139.6902,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,2,2020-Q4,Price index,143.9497,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,3,2021-Q1,Price index,151.6941,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,4,2021-Q2,Price index,161.8587,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,5,2021-Q3,Price index,169.9903,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,6,2021-Q4,Price index,178.0252,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,7,2022-Q1,Price index,182.9175,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,8,2022-Q2,Price index,183.4788,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,9,2022-Q3,Price index,177.1329,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,10,2022-Q4,Price index,172.5522,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,11,2023-Q1,Price index,171.7021,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,12,2023-Q2,Price index,176.5027,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,13,2023-Q3,Price index,181.3528,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,14,2023-Q4,Price index,185.0522,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,15,2024-Q1,Price index,188.104,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,16,2024-Q2,Price index,192.1255,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,17,2024-Q3,Price index,194.8374,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,18,2024-Q4,Price index,195.7362,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,19,2025-Q1,Price index,196.5064,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,20,2025-Q2,Price index,199.929,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,21,2025-Q3,Price index,204.7158,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,22,2025-Q4,Price index,211.7052,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,23,2026-Q1,Price index,216.8678,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,24,2026-Q2,Price index,217.0049,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+Australia,25,2026-Q3,Price index,209.196,Index 2010=100,BIS,Historical observation,Q.AU.N.628
+New Zealand,1,2020-Q2,Price index,187.0465,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,2,2020-Q3,Price index,196.5346,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,3,2020-Q4,Price index,212.6486,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,4,2021-Q1,Price index,232.0061,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,5,2021-Q2,Price index,240.3853,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,6,2021-Q3,Price index,252.8815,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,7,2021-Q4,Price index,267.7825,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,8,2022-Q1,Price index,263.5409,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,9,2022-Q2,Price index,252.6666,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,10,2022-Q3,Price index,243.6636,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,11,2022-Q4,Price index,238.8952,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,12,2023-Q1,Price index,232.7754,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,13,2023-Q2,Price index,230.1902,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,14,2023-Q3,Price index,233.7665,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,15,2023-Q4,Price index,237.4259,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,16,2024-Q1,Price index,237.62,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,17,2024-Q2,Price index,232.9556,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,18,2024-Q3,Price index,231.4447,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,19,2024-Q4,Price index,233.6487,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,20,2025-Q1,Price index,233.0942,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,21,2025-Q2,Price index,230.3843,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,22,2025-Q3,Price index,230.218,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,23,2025-Q4,Price index,230.8625,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,24,2026-Q1,Price index,231.6457,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+New Zealand,25,2026-Q2,Price index,228.7833,Index 2010=100,BIS,Historical observation,Q.NZ.N.628
+Germany,1,2020-Q2,Price index,159.7135,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,2,2020-Q3,Price index,164.5479,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,3,2020-Q4,Price index,169.2032,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,4,2021-Q1,Price index,171.5309,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,5,2021-Q2,Price index,178.1558,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,6,2021-Q3,Price index,185.4969,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,7,2021-Q4,Price index,190.6893,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,8,2022-Q1,Price index,192.4799,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,9,2022-Q2,Price index,196.2399,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,10,2022-Q3,Price index,194.9866,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,11,2022-Q4,Price index,185.855,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,12,2023-Q1,Price index,180.3044,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,13,2023-Q2,Price index,177.7977,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,14,2023-Q3,Price index,175.1119,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,15,2023-Q4,Price index,171.7099,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,16,2024-Q1,Price index,170.9937,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,17,2024-Q2,Price index,173.3214,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,18,2024-Q3,Price index,174.7538,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,19,2024-Q4,Price index,174.9329,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,20,2025-Q1,Price index,177.4396,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,21,2025-Q2,Price index,179.051,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,22,2025-Q3,Price index,180.3044,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,23,2025-Q4,Price index,179.4091,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,24,2026-Q1,Price index,179.5882,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+Germany,25,2026-Q2,Price index,180.1253,Index 2010=100,BIS,Historical observation,Q.DE.N.628
+France,1,2020-Q2,Price index,115.7605,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,2,2020-Q3,Price index,118.0656,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,3,2020-Q4,Price index,119.569,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,4,2021-Q1,Price index,120.4711,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,5,2021-Q2,Price index,122.7762,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,6,2021-Q3,Price index,126.4846,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,7,2021-Q4,Price index,127.7875,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,8,2022-Q1,Price index,128.89,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,9,2022-Q2,Price index,131.095,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,10,2022-Q3,Price index,134.6029,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,11,2022-Q4,Price index,133.8011,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,12,2023-Q1,Price index,132.5983,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,13,2023-Q2,Price index,131.997,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,14,2023-Q3,Price index,132.4981,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,15,2023-Q4,Price index,128.9902,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,16,2024-Q1,Price index,126.2841,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,17,2024-Q2,Price index,125.9835,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,18,2024-Q3,Price index,127.8877,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,19,2024-Q4,Price index,126.5848,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,20,2025-Q1,Price index,126.7853,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,21,2025-Q2,Price index,126.7853,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,22,2025-Q3,Price index,128.7898,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,23,2025-Q4,Price index,127.7875,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,24,2026-Q1,Price index,126.8855,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+France,25,2026-Q2,Price index,125.783,Index 2010=100,BIS,Historical observation,Q.FR.N.628
+Spain,1,2020-Q2,Price index,94.3727,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,2,2020-Q3,Price index,95.5404,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,3,2020-Q4,Price index,94.7888,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,4,2021-Q1,Price index,95.2183,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,5,2021-Q2,Price index,97.4732,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,6,2021-Q3,Price index,99.5269,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,7,2021-Q4,Price index,100.7617,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,8,2022-Q1,Price index,103.3388,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,9,2022-Q2,Price index,105.3253,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,10,2022-Q3,Price index,107.1373,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,11,2022-Q4,Price index,106.2783,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,12,2023-Q1,Price index,107.0031,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,13,2023-Q2,Price index,109.2312,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,14,2023-Q3,Price index,111.9828,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,15,2023-Q4,Price index,110.8419,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,16,2024-Q1,Price index,113.8351,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,17,2024-Q2,Price index,117.9021,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,18,2024-Q3,Price index,121.2308,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,19,2024-Q4,Price index,123.4187,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,20,2025-Q1,Price index,127.8346,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,21,2025-Q2,Price index,132.9486,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,22,2025-Q3,Price index,136.8008,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,23,2025-Q4,Price index,139.3108,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,24,2026-Q1,Price index,144.2233,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Spain,25,2026-Q2,Price index,149.0957,Index 2010=100,BIS,Historical observation,Q.ES.N.628
+Netherlands,1,2020-Q2,Price index,127.9152,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,2,2020-Q3,Price index,130.887,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,3,2020-Q4,Price index,133.0835,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,4,2021-Q1,Price index,137.8642,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,5,2021-Q2,Price index,143.9369,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,6,2021-Q3,Price index,152.077,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,7,2021-Q4,Price index,157.7621,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,8,2022-Q1,Price index,164.0933,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,9,2022-Q2,Price index,169.1324,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,10,2022-Q3,Price index,170.4244,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,11,2022-Q4,Price index,166.6774,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,12,2023-Q1,Price index,164.2225,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,13,2023-Q2,Price index,162.2844,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,14,2023-Q3,Price index,164.0933,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,15,2023-Q4,Price index,166.9358,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,16,2024-Q1,Price index,170.2952,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,17,2024-Q2,Price index,174.6883,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,18,2024-Q3,Price index,181.1487,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,19,2024-Q4,Price index,185.0249,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,20,2025-Q1,Price index,188.6427,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,21,2025-Q2,Price index,191.356,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,22,2025-Q3,Price index,195.4907,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,23,2025-Q4,Price index,196.3951,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,24,2026-Q1,Price index,198.5916,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Netherlands,25,2026-Q2,Price index,199.6253,Index 2010=100,BIS,Historical observation,Q.NL.N.628
+Ireland,1,2020-Q3,Price index,126.9996,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,2,2020-Q4,Price index,128.604,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,3,2021-Q1,Price index,130.5859,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,4,2021-Q2,Price index,133.6689,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,5,2021-Q3,Price index,140.4326,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,6,2021-Q4,Price index,146.3783,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,7,2022-Q1,Price index,150.0904,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,8,2022-Q2,Price index,152.7645,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,9,2022-Q3,Price index,157.1058,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,10,2022-Q4,Price index,158.9619,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,11,2023-Q1,Price index,157.7664,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,12,2023-Q2,Price index,156.9485,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,13,2023-Q3,Price index,159.2764,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,14,2023-Q4,Price index,163.9324,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,15,2024-Q1,Price index,167.7389,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,16,2024-Q2,Price index,170.1927,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,17,2024-Q3,Price index,175.0688,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,18,2024-Q4,Price index,179.2843,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,19,2025-Q1,Price index,181.046,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,20,2025-Q2,Price index,183.4054,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,21,2025-Q3,Price index,188.1557,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,22,2025-Q4,Price index,191.805,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,23,2026-Q1,Price index,193.4094,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,24,2026-Q2,Price index,194.3846,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Ireland,25,2026-Q3,Price index,197.6249,Index 2010=100,BIS,Historical observation,Q.IE.N.628
+Switzerland,1,2020-Q3,Price index,137.1256,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,2,2020-Q4,Price index,140.2729,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,3,2021-Q1,Price index,140.199,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,4,2021-Q2,Price index,143.2772,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,5,2021-Q3,Price index,146.6497,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,6,2021-Q4,Price index,150.5325,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,7,2022-Q1,Price index,149.9769,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,8,2022-Q2,Price index,153.9967,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,9,2022-Q3,Price index,155.9098,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,10,2022-Q4,Price index,157.7695,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,11,2023-Q1,Price index,155.8619,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,12,2023-Q2,Price index,157.6822,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,13,2023-Q3,Price index,157.9503,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,14,2023-Q4,Price index,159.7388,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,15,2024-Q1,Price index,158.1655,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,16,2024-Q2,Price index,159.8522,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,17,2024-Q3,Price index,160.7092,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,18,2024-Q4,Price index,163.5223,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,19,2025-Q1,Price index,164.697,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,20,2025-Q2,Price index,167.7727,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,21,2025-Q3,Price index,169.102,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,22,2025-Q4,Price index,169.9661,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,23,2026-Q1,Price index,172.4741,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,24,2026-Q2,Price index,173.6874,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Switzerland,25,2026-Q3,Price index,176.5803,Index 2010=100,BIS,Historical observation,Q.CH.N.628
+Singapore,1,2020-Q2,Price index,114.8448,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,2,2020-Q3,Price index,115.7479,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,3,2020-Q4,Price index,118.1562,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,4,2021-Q1,Price index,122.0696,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,5,2021-Q2,Price index,123.048,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,6,2021-Q3,Price index,124.4026,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,7,2021-Q4,Price index,130.6491,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,8,2022-Q1,Price index,131.5522,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,9,2022-Q2,Price index,136.143,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,10,2022-Q3,Price index,141.3358,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,11,2022-Q4,Price index,141.9379,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,12,2023-Q1,Price index,146.604,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,13,2023-Q2,Price index,146.3029,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,14,2023-Q3,Price index,147.5071,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,15,2023-Q4,Price index,151.6463,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,16,2024-Q1,Price index,153.7535,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,17,2024-Q2,Price index,155.1082,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,18,2024-Q3,Price index,154.0546,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,19,2024-Q4,Price index,157.5917,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,20,2025-Q1,Price index,158.8711,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,21,2025-Q2,Price index,160.4516,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,22,2025-Q3,Price index,161.8815,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,23,2025-Q4,Price index,162.8598,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,24,2026-Q1,Price index,164.2897,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Singapore,25,2026-Q2,Price index,165.1176,Index 2010=100,BIS,Historical observation,Q.SG.N.628
+Hong Kong SAR,1,2020-Q3,Price index,254.1278,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,2,2020-Q4,Price index,252.2061,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,3,2021-Q1,Price index,255.431,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,4,2021-Q2,Price index,260.4009,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,5,2021-Q3,Price index,263.6479,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,6,2021-Q4,Price index,261.417,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,7,2022-Q1,Price index,255.2985,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,8,2022-Q2,Price index,254.5254,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,9,2022-Q3,Price index,244.0775,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,10,2022-Q4,Price index,225.9871,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,11,2023-Q1,Price index,229.1457,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,12,2023-Q2,Price index,232.3486,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,13,2023-Q3,Price index,223.1156,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,14,2023-Q4,Price index,209.5974,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,15,2024-Q1,Price index,202.7279,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,16,2024-Q2,Price index,202.6837,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,17,2024-Q3,Price index,193.8263,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,18,2024-Q4,Price index,192.5451,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,19,2025-Q1,Price index,189.4528,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,20,2025-Q2,Price index,189.8945,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,21,2025-Q3,Price index,192.2359,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,22,2025-Q4,Price index,197.2942,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,23,2026-Q1,Price index,204.3625,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,24,2026-Q2,Price index,212.9107,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Hong Kong SAR,25,2026-Q3,Price index,212.2701,Index 2010=100,BIS,Historical observation,Q.HK.N.628
+Japan,1,2020-Q2,Price index,113.3761,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,2,2020-Q3,Price index,113.3761,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,3,2020-Q4,Price index,114.3095,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,4,2021-Q1,Price index,118.4765,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,5,2021-Q2,Price index,119.5766,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,6,2021-Q3,Price index,122.6102,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,7,2021-Q4,Price index,122.1102,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,8,2022-Q1,Price index,129.2108,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,9,2022-Q2,Price index,130.5775,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,10,2022-Q3,Price index,132.2444,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,11,2022-Q4,Price index,131.3109,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,12,2023-Q1,Price index,135.3446,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,13,2023-Q2,Price index,134.8112,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,14,2023-Q3,Price index,135.0779,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,15,2023-Q4,Price index,133.9778,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,16,2024-Q1,Price index,138.7116,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,17,2024-Q2,Price index,138.5449,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,18,2024-Q3,Price index,139.445,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,19,2024-Q4,Price index,137.7115,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,20,2025-Q1,Price index,145.2121,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,21,2025-Q2,Price index,143.612,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,22,2025-Q3,Price index,145.4788,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,23,2025-Q4,Price index,144.212,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,24,2026-Q1,Price index,148.9791,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+Japan,25,2026-Q2,Price index,149.9458,Index 2010=100,BIS,Historical observation,Q.JP.N.628
+India,1,2020-Q2,Price index,294.37,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,2,2020-Q3,Price index,291.2529,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,3,2020-Q4,Price index,297.9786,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,4,2021-Q1,Price index,298.5957,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,5,2021-Q2,Price index,300.1751,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,6,2021-Q3,Price index,298.1878,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,7,2021-Q4,Price index,307.2983,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,8,2022-Q1,Price index,303.9616,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,9,2022-Q2,Price index,310.2479,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,10,2022-Q3,Price index,318.0087,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,11,2022-Q4,Price index,321.1362,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,12,2023-Q1,Price index,317.1532,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,13,2023-Q2,Price index,321.7837,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,14,2023-Q3,Price index,326.3467,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,15,2023-Q4,Price index,330.6213,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,16,2024-Q1,Price index,339.004,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,17,2024-Q2,Price index,346.3043,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,18,2024-Q3,Price index,349.1487,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,19,2024-Q4,Price index,353.3577,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,20,2025-Q1,Price index,352.0003,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,21,2025-Q2,Price index,358.9226,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,22,2025-Q3,Price index,361.4927,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,23,2025-Q4,Price index,365.9931,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,24,2026-Q1,Price index,367.916,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+India,25,2026-Q2,Price index,372.0124,Index 2010=100,BIS,Historical observation,Q.IN.N.628
+China,1,2020-Q3,Price index,141.5698,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,2,2020-Q4,Price index,142.4458,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,3,2021-Q1,Price index,143.7231,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,4,2021-Q2,Price index,145.402,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,5,2021-Q3,Price index,145.9129,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,6,2021-Q4,Price index,144.745,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,7,2022-Q1,Price index,143.5042,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,8,2022-Q2,Price index,142.2268,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,9,2022-Q3,Price index,141.1319,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,10,2022-Q4,Price index,139.3801,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,11,2023-Q1,Price index,138.6866,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,12,2023-Q2,Price index,138.4311,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,13,2023-Q3,Price index,136.6428,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,14,2023-Q4,Price index,134.1976,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,15,2024-Q1,Price index,131.5333,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,16,2024-Q2,Price index,128.2121,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,17,2024-Q3,Price index,124.9274,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,18,2024-Q4,Price index,122.7012,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,19,2025-Q1,Price index,121.6428,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,20,2025-Q2,Price index,120.0004,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,21,2025-Q3,Price index,118.0296,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,22,2025-Q4,Price index,115.6573,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,23,2026-Q1,Price index,113.9785,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,24,2026-Q2,Price index,112.9201,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+China,25,2026-Q3,Price index,112.0077,Index 2010=100,BIS,Historical observation,Q.CN.N.628
+Korea,1,2020-Q3,Price index,127.2227,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,2,2020-Q4,Price index,130.9111,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,3,2021-Q1,Price index,136.1153,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,4,2021-Q2,Price index,140.8894,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,5,2021-Q3,Price index,146.4089,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,6,2021-Q4,Price index,151.529,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,7,2022-Q1,Price index,153.2779,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,8,2022-Q2,Price index,154.1145,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,9,2022-Q3,Price index,154.12,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,10,2022-Q4,Price index,151.3923,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,11,2023-Q1,Price index,146.6481,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,12,2023-Q2,Price index,143.6407,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,13,2023-Q3,Price index,142.8322,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,14,2023-Q4,Price index,142.9153,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,15,2024-Q1,Price index,142.5474,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,16,2024-Q2,Price index,142.2513,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,17,2024-Q3,Price index,142.3633,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,18,2024-Q4,Price index,142.6825,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,19,2025-Q1,Price index,142.3289,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,20,2025-Q2,Price index,142.4055,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,21,2025-Q3,Price index,142.8669,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,22,2025-Q4,Price index,143.6856,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,23,2026-Q1,Price index,144.8397,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,24,2026-Q2,Price index,145.9224,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Korea,25,2026-Q3,Price index,147.0877,Index 2010=100,BIS,Historical observation,Q.KR.N.628
+Malaysia,1,2020-Q3,Price index,197.9698,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,2,2020-Q4,Price index,199.2572,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,3,2021-Q1,Price index,199.1582,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,4,2021-Q2,Price index,200.5447,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,5,2021-Q3,Price index,200.0495,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,6,2021-Q4,Price index,203.0205,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,7,2022-Q1,Price index,203.9119,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,8,2022-Q2,Price index,205.7935,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,9,2022-Q3,Price index,210.3491,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,10,2022-Q4,Price index,210.9433,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,11,2023-Q1,Price index,213.7163,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,12,2023-Q2,Price index,214.7066,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,13,2023-Q3,Price index,217.2815,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,14,2023-Q4,Price index,219.0641,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,15,2024-Q1,Price index,221.2429,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,16,2024-Q2,Price index,223.5207,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,17,2024-Q3,Price index,226.6898,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,18,2024-Q4,Price index,228.7695,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,19,2025-Q1,Price index,229.0666,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,20,2025-Q2,Price index,230.255,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,21,2025-Q3,Price index,231.9386,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,22,2025-Q4,Price index,234.4145,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,23,2026-Q1,Price index,233.6222,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,24,2026-Q2,Price index,234.4145,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Malaysia,25,2026-Q3,Price index,233.127,Index 2010=100,BIS,Historical observation,Q.MY.N.628
+Türkiye,1,2020-Q3,Price index,320.4259,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,2,2020-Q4,Price index,339.7338,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,3,2021-Q1,Price index,360.5324,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,4,2021-Q2,Price index,389.6362,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,5,2021-Q3,Price index,427.1162,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,6,2021-Q4,Price index,506.9033,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,7,2022-Q1,Price index,693.0967,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,8,2022-Q2,Price index,947.8616,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,9,2022-Q3,Price index,1198.0834,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,10,2022-Q4,Price index,1371.0027,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,11,2023-Q1,Price index,1682.0586,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,12,2023-Q2,Price index,1947.3292,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,13,2023-Q3,Price index,2321.3487,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,14,2023-Q4,Price index,2567.3824,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,15,2024-Q1,Price index,2747.6131,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,16,2024-Q2,Price index,2914.8536,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,17,2024-Q3,Price index,3093.8066,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,18,2024-Q4,Price index,3300.2307,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,19,2025-Q1,Price index,3622.4312,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,20,2025-Q2,Price index,3866.5484,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,21,2025-Q3,Price index,4087.8793,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,22,2025-Q4,Price index,4310.701,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,23,2026-Q1,Price index,4590.2396,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,24,2026-Q2,Price index,4838.6868,Index 2010=100,BIS,Historical observation,Q.TR.N.628
+Türkiye,25,2026-Q3,Price index,5041.5617,Index 2010=100,BIS,Historical observation,Q.TR.N.628

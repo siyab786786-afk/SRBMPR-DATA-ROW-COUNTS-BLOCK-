@@ -1,0 +1,52 @@
+# SRBMPR Deloitte Batch 001
+
+- [ANSYS Inc.](articles/001-ANSYS-Inc.md) — 2 original filings
+- [Allstate](articles/002-Allstate.md) — 2 original filings
+- [American Coastal Insurance](articles/003-American-Coastal-Insurance.md) — 2 original filings
+- [Automatic Data Processing Inc.](articles/004-Automatic-Data-Processing-Inc.md) — 2 original filings
+- [Broadridge Financial Solutions](articles/005-Broadridge-Financial-Solutions.md) — 2 original filings
+- [Chart Industries](articles/006-Chart-Industries.md) — 2 original filings
+- [Church & Dwight](articles/007-Church-Dwight.md) — 2 original filings
+- [Citi Trends](articles/008-Citi-Trends.md) — 2 original filings
+- [Cornerstone Building Brands](articles/009-Cornerstone-Building-Brands.md) — 2 original filings
+- [Cousins Properties](articles/010-Cousins-Properties.md) — 2 original filings
+- [Cytek Biosciences](articles/011-Cytek-Biosciences.md) — 2 original filings
+- [DXC Technology Company](articles/012-DXC-Technology-Company.md) — 2 original filings
+- [Deere & Company](articles/013-Deere-Company.md) — 2 original filings
+- [Definitive Healthcare](articles/014-Definitive-Healthcare.md) — 2 original filings
+- [Duke Energy Corporation](articles/015-Duke-Energy-Corporation.md) — 2 original filings
+- [Everpure Inc. (formerly Pure Storage)](articles/016-Everpure-Inc-formerly-Pure-Storage.md) — 2 original filings
+- [Eversource Energy](articles/017-Eversource-Energy.md) — 2 original filings
+- [First Advantage Corporation](articles/018-First-Advantage-Corporation.md) — 2 original filings
+- [Fortinet Inc.](articles/019-Fortinet-Inc.md) — 2 original filings
+- [ICU Medical](articles/020-ICU-Medical.md) — 2 original filings
+- [KKR Real Estate Finance Trust](articles/021-KKR-Real-Estate-Finance-Trust.md) — 2 original filings
+- [Kennedy Lewis Capital Company](articles/022-Kennedy-Lewis-Capital-Company.md) — 2 original filings
+- [Lowe's](articles/023-Lowe-s.md) — 2 original filings
+- [ManpowerGroup](articles/024-ManpowerGroup.md) — 2 original filings
+- [Microsoft Corporation](articles/025-Microsoft-Corporation.md) — 2 original filings
+- [Moelis & Company](articles/026-Moelis-Company.md) — 2 original filings
+- [Morgan Stanley](articles/027-Morgan-Stanley.md) — 2 original filings
+- [NetApp Inc.](articles/028-NetApp-Inc.md) — 2 original filings
+- [Opendoor Technologies](articles/029-Opendoor-Technologies.md) — 2 original filings
+- [Otter Tail Corporation](articles/030-Otter-Tail-Corporation.md) — 2 original filings
+- [Parker-Hannifin](articles/031-Parker-Hannifin.md) — 2 original filings
+- [Performance Food Group](articles/032-Performance-Food-Group.md) — 2 original filings
+- [Portillo's](articles/033-Portillo-s.md) — 2 original filings
+- [Portland General Electric Company](articles/034-Portland-General-Electric-Company.md) — 2 original filings
+- [Precision Biosciences](articles/035-Precision-Biosciences.md) — 2 original filings
+- [Public Service Enterprise Group Incorporated](articles/036-Public-Service-Enterprise-Group-Incorporated.md) — 2 original filings
+- [Rockwell Automation Inc.](articles/037-Rockwell-Automation-Inc.md) — 2 original filings
+- [SCYNEXIS](articles/038-SCYNEXIS.md) — 2 original filings
+- [Seer Inc](articles/039-Seer-Inc.md) — 2 original filings
+- [Seneca Foods](articles/040-Seneca-Foods.md) — 2 original filings
+- [Sensei Biotherapeutics](articles/041-Sensei-Biotherapeutics.md) — 2 original filings
+- [T-Mobile US](articles/042-T-Mobile-US.md) — 2 original filings
+- [Tenet Healthcare](articles/043-Tenet-Healthcare.md) — 2 original filings
+- [The Marzetti Company](articles/044-The-Marzetti-Company.md) — 2 original filings
+- [UPS](articles/045-UPS.md) — 2 original filings
+- [Union Pacific](articles/046-Union-Pacific.md) — 2 original filings
+- [Unitil Corporation](articles/047-Unitil-Corporation.md) — 2 original filings
+- [Vulcan Materials](articles/048-Vulcan-Materials.md) — 2 original filings
+- [WEC Energy Group](articles/049-WEC-Energy-Group.md) — 2 original filings
+- [Wendy's](articles/050-Wendy-s.md) — 2 original filings

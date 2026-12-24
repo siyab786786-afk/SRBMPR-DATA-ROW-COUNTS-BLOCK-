@@ -1,4 +1,0 @@
-setup_id,market,venue,classification,outcome,witness,event_time_utc_as_reported,venue_aggregate_trade_id,source,status
-ORD-FP-BTCUSDT-48H-B01-R12,BTCUSDT,Binance Spot,historical modeled replay,SL_HIT,modeled entry witness,2026-12-10T01:00:00.382535Z,,SRBMPR Evidence Note 01,transcribed from published note
-ORD-FP-BTCUSDT-48H-B01-R12,BTCUSDT,Binance Spot,historical modeled replay,SL_HIT,stop boundary first,2026-12-10T01:00:07.975387Z,4161223916,SRBMPR Evidence Note 01,transcribed from published note
-ORD-FP-BTCUSDT-48H-B01-R12,BTCUSDT,Binance Spot,historical modeled replay,SL_HIT,target boundary after stop,2026-12-10T01:00:35.950040Z,4161224943,SRBMPR Evidence Note 01,transcribed from published note

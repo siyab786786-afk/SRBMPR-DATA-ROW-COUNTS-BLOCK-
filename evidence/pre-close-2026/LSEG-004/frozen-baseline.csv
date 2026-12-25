@@ -1,0 +1,463 @@
+basis,period,metric,value,source_file,source_locator,unit
+APM,FY2023,adjda,915,FY2023.pdf,Financial review and non-underlying bridge: adjda,GBP million
+APM,FY2023,adjebitda,3777,FY2023.pdf,Financial review and non-underlying bridge: adjebitda,GBP million
+APM,FY2023,adjoperating,2862,FY2023.pdf,Financial review and non-underlying bridge: adjoperating,GBP million
+APM,FY2023,exrecoveries,8009,FY2023.pdf,Financial review and non-underlying bridge: exrecoveries,GBP million
+APM,FY2023,margin,47.2,FY2023.pdf,Financial review: adjusted EBITDA margin,percent
+APM,FY2023,nonunderbefore,263,FY2023.pdf,Financial review and non-underlying bridge: nonunderbefore,GBP million
+APM,FY2023,nonunderda,1228,FY2023.pdf,Financial review and non-underlying bridge: nonunderda,GBP million
+APM,FY2023,recoveries,370,FY2023.pdf,Financial review and non-underlying bridge: recoveries,GBP million
+APM,FY2024,adjda,983,FY2024.pdf,Financial review and non-underlying bridge: adjda,GBP million
+APM,FY2024,adjebitda,4148,FY2024.pdf,Financial review and non-underlying bridge: adjebitda,GBP million
+APM,FY2024,adjoperating,3165,FY2024.pdf,Financial review and non-underlying bridge: adjoperating,GBP million
+APM,FY2024,exrecoveries,8494,FY2024.pdf,Financial review and non-underlying bridge: exrecoveries,GBP million
+APM,FY2024,margin,48.8,FY2024.pdf,Financial review: adjusted EBITDA margin,percent
+APM,FY2024,nonunderbefore,203,FY2024.pdf,Financial review and non-underlying bridge: nonunderbefore,GBP million
+APM,FY2024,nonunderda,1499,FY2024.pdf,Financial review and non-underlying bridge: nonunderda,GBP million
+APM,FY2024,recoveries,364,FY2024.pdf,Financial review and non-underlying bridge: recoveries,GBP million
+APM,FY2025,adjda,1017,FY2025.pdf,Financial review and non-underlying bridge: adjda,GBP million
+APM,FY2025,adjebitda,4523,FY2025.pdf,Financial review and non-underlying bridge: adjebitda,GBP million
+APM,FY2025,adjoperating,3506,FY2025.pdf,Financial review and non-underlying bridge: adjoperating,GBP million
+APM,FY2025,exrecoveries,8986,FY2025.pdf,Financial review and non-underlying bridge: exrecoveries,GBP million
+APM,FY2025,margin,50.3,FY2025.pdf,Financial review: adjusted EBITDA margin,percent
+APM,FY2025,nonunderbefore,158,FY2025.pdf,Financial review and non-underlying bridge: nonunderbefore,GBP million
+APM,FY2025,nonunderda,1221,FY2025.pdf,Financial review and non-underlying bridge: nonunderda,GBP million
+APM,FY2025,recoveries,360,FY2025.pdf,Financial review and non-underlying bridge: recoveries,GBP million
+APM,H12025,adjda,497,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: adjda,GBP million
+APM,H12025,adjebitda,2223,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: adjebitda,GBP million
+APM,H12025,adjoperating,1726,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: adjoperating,GBP million
+APM,H12025,exrecoveries,4489,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: exrecoveries,GBP million
+APM,H12025,margin,49.5,H1-2026.pdf,p1 headline adjusted EBITDA margin,percent
+APM,H12025,nonunderbefore,68,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: nonunderbefore,GBP million
+APM,H12025,nonunderda,597,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: nonunderda,GBP million
+APM,H12025,recoveries,183,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: recoveries,GBP million
+APM,H12026,adjda,519,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: adjda,GBP million
+APM,H12026,adjebitda,2527,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: adjebitda,GBP million
+APM,H12026,adjoperating,2008,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: adjoperating,GBP million
+APM,H12026,exrecoveries,4799,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: exrecoveries,GBP million
+APM,H12026,margin,52.7,H1-2026.pdf,p1 headline adjusted EBITDA margin,percent
+APM,H12026,nonunderbefore,12,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: nonunderbefore,GBP million
+APM,H12026,nonunderda,568,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: nonunderda,GBP million
+APM,H12026,recoveries,186,H1-2026.pdf,p1 summary / Note 2.2 adjusted EBITDA bridge: recoveries,GBP million
+IFRS,FY2023,assets,805010,FY2023.pdf,printed p173: assets,GBP million
+IFRS,FY2023,associate,0,FY2023.pdf,printed p171: associate,GBP million
+IFRS,FY2023,attributable,761,FY2023.pdf,printed p171: attributable,GBP million
+IFRS,FY2023,cashchange,487,FY2023.pdf,printed p175: cashchange,GBP million
+IFRS,FY2023,cashend,3580,FY2023.pdf,printed p175: cashend,GBP million
+IFRS,FY2023,cashgenerated,3223,FY2023.pdf,printed p175: cashgenerated,GBP million
+IFRS,FY2023,cashstart,3209,FY2023.pdf,printed p175: cashstart,GBP million
+IFRS,FY2023,cff,-1086,FY2023.pdf,printed p175: cff,GBP million
+IFRS,FY2023,cfi,-1369,FY2023.pdf,printed p175: cfi,GBP million
+IFRS,FY2023,cfo,2942,FY2023.pdf,printed p175: cfo,GBP million
+IFRS,FY2023,cost,-1143,FY2023.pdf,printed p171: cost,GBP million
+IFRS,FY2023,currentassets,769639,FY2023.pdf,printed p173: currentassets,GBP million
+IFRS,FY2023,currentliab,768578,FY2023.pdf,printed p173: currentliab,GBP million
+IFRS,FY2023,da,-2143,FY2023.pdf,printed p171: da,GBP million
+IFRS,FY2023,digital,0,FY2023.pdf,printed p171: digital,GBP million
+IFRS,FY2023,disposal,0,FY2023.pdf,printed p171: disposal,GBP million
+IFRS,FY2023,ebitda,3514,FY2023.pdf,printed p171: ebitda,GBP million
+IFRS,FY2023,equity,25944,FY2023.pdf,printed p173: equity,GBP million
+IFRS,FY2023,equityholders,23807,FY2023.pdf,printed p173: equityholders,GBP million
+IFRS,FY2023,financecost,-335,FY2023.pdf,printed p171: financecost,GBP million
+IFRS,FY2023,financeincome,159,FY2023.pdf,printed p171: financeincome,GBP million
+IFRS,FY2023,fx,-116,FY2023.pdf,printed p175: fx,GBP million
+IFRS,FY2023,gross,7236,FY2023.pdf,printed p171: gross,GBP million
+IFRS,FY2023,income,8379,FY2023.pdf,printed p171: income,GBP million
+IFRS,FY2023,interestpaid,-212,FY2023.pdf,printed p175: interestpaid,GBP million
+IFRS,FY2023,interestreceived,148,FY2023.pdf,printed p175: interestreceived,GBP million
+IFRS,FY2023,investments,15,FY2023.pdf,printed p171: investments,GBP million
+IFRS,FY2023,liab,779066,FY2023.pdf,printed p173: liab,GBP million
+IFRS,FY2023,nci,187,FY2023.pdf,printed p171: nci,GBP million
+IFRS,FY2023,ncinterest,2137,FY2023.pdf,printed p173: ncinterest,GBP million
+IFRS,FY2023,netassets,25944,FY2023.pdf,printed p173: netassets,GBP million
+IFRS,FY2023,noncurrentassets,35371,FY2023.pdf,printed p173: noncurrentassets,GBP million
+IFRS,FY2023,noncurrentliab,10488,FY2023.pdf,printed p173: noncurrentliab,GBP million
+IFRS,FY2023,operating,1371,FY2023.pdf,printed p171: operating,GBP million
+IFRS,FY2023,opex,-3806,FY2023.pdf,printed p171: opex,GBP million
+IFRS,FY2023,other,29,FY2023.pdf,printed p171: other,GBP million
+IFRS,FY2023,pretax,1195,FY2023.pdf,printed p171: pretax,GBP million
+IFRS,FY2023,profit,948,FY2023.pdf,printed p171: profit,GBP million
+IFRS,FY2023,remeasure,69,FY2023.pdf,printed p171: remeasure,GBP million
+IFRS,FY2023,revenue,8061,FY2023.pdf,printed p171: revenue,GBP million
+IFRS,FY2023,tax,-247,FY2023.pdf,printed p171: tax,GBP million
+IFRS,FY2023,taxespaid,-217,FY2023.pdf,printed p175: taxespaid,GBP million
+IFRS,FY2023,treasury,289,FY2023.pdf,printed p171: treasury,GBP million
+IFRS,FY2024,assets,732819,FY2024.pdf,printed p166: assets,GBP million
+IFRS,FY2024,associate,-4,FY2024.pdf,printed p164: associate,GBP million
+IFRS,FY2024,attributable,685,FY2024.pdf,printed p164: attributable,GBP million
+IFRS,FY2024,cashchange,-47,FY2024.pdf,printed p168: cashchange,GBP million
+IFRS,FY2024,cashend,3475,FY2024.pdf,printed p168: cashend,GBP million
+IFRS,FY2024,cashgenerated,3971,FY2024.pdf,printed p168: cashgenerated,GBP million
+IFRS,FY2024,cashstart,3580,FY2024.pdf,printed p168: cashstart,GBP million
+IFRS,FY2024,cff,-2164,FY2024.pdf,printed p168: cff,GBP million
+IFRS,FY2024,cfi,-1279,FY2024.pdf,printed p168: cfi,GBP million
+IFRS,FY2024,cfo,3396,FY2024.pdf,printed p168: cfo,GBP million
+IFRS,FY2024,cost,-1173,FY2024.pdf,printed p164: cost,GBP million
+IFRS,FY2024,currentassets,698042,FY2024.pdf,printed p166: currentassets,GBP million
+IFRS,FY2024,currentliab,696535,FY2024.pdf,printed p166: currentliab,GBP million
+IFRS,FY2024,da,-2482,FY2024.pdf,printed p164: da,GBP million
+IFRS,FY2024,digital,0,FY2024.pdf,printed p164: digital,GBP million
+IFRS,FY2024,disposal,8,FY2024.pdf,printed p164: disposal,GBP million
+IFRS,FY2024,ebitda,3945,FY2024.pdf,printed p164: ebitda,GBP million
+IFRS,FY2024,equity,25153,FY2024.pdf,printed p166: equity,GBP million
+IFRS,FY2024,equityholders,23013,FY2024.pdf,printed p166: equityholders,GBP million
+IFRS,FY2024,financecost,-380,FY2024.pdf,printed p164: financecost,GBP million
+IFRS,FY2024,financeincome,175,FY2024.pdf,printed p164: financeincome,GBP million
+IFRS,FY2024,fx,-58,FY2024.pdf,printed p168: fx,GBP million
+IFRS,FY2024,gross,7685,FY2024.pdf,printed p164: gross,GBP million
+IFRS,FY2024,income,8858,FY2024.pdf,printed p164: income,GBP million
+IFRS,FY2024,interestpaid,-325,FY2024.pdf,printed p168: interestpaid,GBP million
+IFRS,FY2024,interestreceived,145,FY2024.pdf,printed p168: interestreceived,GBP million
+IFRS,FY2024,investments,27,FY2024.pdf,printed p164: investments,GBP million
+IFRS,FY2024,liab,707666,FY2024.pdf,printed p166: liab,GBP million
+IFRS,FY2024,nci,236,FY2024.pdf,printed p164: nci,GBP million
+IFRS,FY2024,ncinterest,2140,FY2024.pdf,printed p166: ncinterest,GBP million
+IFRS,FY2024,netassets,25153,FY2024.pdf,printed p166: netassets,GBP million
+IFRS,FY2024,noncurrentassets,34777,FY2024.pdf,printed p166: noncurrentassets,GBP million
+IFRS,FY2024,noncurrentliab,11131,FY2024.pdf,printed p166: noncurrentliab,GBP million
+IFRS,FY2024,operating,1463,FY2024.pdf,printed p164: operating,GBP million
+IFRS,FY2024,opex,-3771,FY2024.pdf,printed p164: opex,GBP million
+IFRS,FY2024,other,13,FY2024.pdf,printed p164: other,GBP million
+IFRS,FY2024,pretax,1258,FY2024.pdf,printed p164: pretax,GBP million
+IFRS,FY2024,profit,921,FY2024.pdf,printed p164: profit,GBP million
+IFRS,FY2024,remeasure,0,FY2024.pdf,printed p164: remeasure,GBP million
+IFRS,FY2024,revenue,8579,FY2024.pdf,printed p164: revenue,GBP million
+IFRS,FY2024,tax,-337,FY2024.pdf,printed p164: tax,GBP million
+IFRS,FY2024,taxespaid,-395,FY2024.pdf,printed p168: taxespaid,GBP million
+IFRS,FY2024,treasury,266,FY2024.pdf,printed p164: treasury,GBP million
+IFRS,FY2025,assets,796704,FY2025.pdf,printed p120: assets,GBP million
+IFRS,FY2025,associate,1,FY2025.pdf,printed p118: associate,GBP million
+IFRS,FY2025,attributable,1249,FY2025.pdf,printed p118: attributable,GBP million
+IFRS,FY2025,cashchange,515,FY2025.pdf,printed p122: cashchange,GBP million
+IFRS,FY2025,cashend,3949,FY2025.pdf,printed p122: cashend,GBP million
+IFRS,FY2025,cashgenerated,4205,FY2025.pdf,printed p122: cashgenerated,GBP million
+IFRS,FY2025,cashstart,3475,FY2025.pdf,printed p122: cashstart,GBP million
+IFRS,FY2025,cff,-1061,FY2025.pdf,printed p122: cff,GBP million
+IFRS,FY2025,cfi,-2046,FY2025.pdf,printed p122: cfi,GBP million
+IFRS,FY2025,cfo,3622,FY2025.pdf,printed p122: cfo,GBP million
+IFRS,FY2025,cost,-1113,FY2025.pdf,printed p118: cost,GBP million
+IFRS,FY2025,currentassets,763570,FY2025.pdf,printed p120: currentassets,GBP million
+IFRS,FY2025,currentliab,763515,FY2025.pdf,printed p120: currentliab,GBP million
+IFRS,FY2025,da,-2238,FY2025.pdf,printed p118: da,GBP million
+IFRS,FY2025,digital,29,FY2025.pdf,printed p118: digital,GBP million
+IFRS,FY2025,disposal,0,FY2025.pdf,printed p118: disposal,GBP million
+IFRS,FY2025,ebitda,4365,FY2025.pdf,printed p118: ebitda,GBP million
+IFRS,FY2025,equity,22168,FY2025.pdf,printed p120: equity,GBP million
+IFRS,FY2025,equityholders,19779,FY2025.pdf,printed p120: equityholders,GBP million
+IFRS,FY2025,financecost,-340,FY2025.pdf,printed p118: financecost,GBP million
+IFRS,FY2025,financeincome,153,FY2025.pdf,printed p118: financeincome,GBP million
+IFRS,FY2025,fx,-41,FY2025.pdf,printed p122: fx,GBP million
+IFRS,FY2025,gross,8233,FY2025.pdf,printed p118: gross,GBP million
+IFRS,FY2025,income,9346,FY2025.pdf,printed p118: income,GBP million
+IFRS,FY2025,interestpaid,-304,FY2025.pdf,printed p122: interestpaid,GBP million
+IFRS,FY2025,interestreceived,117,FY2025.pdf,printed p122: interestreceived,GBP million
+IFRS,FY2025,investments,0,FY2025.pdf,printed p118: investments,GBP million
+IFRS,FY2025,liab,774536,FY2025.pdf,printed p120: liab,GBP million
+IFRS,FY2025,nci,257,FY2025.pdf,printed p118: nci,GBP million
+IFRS,FY2025,ncinterest,2389,FY2025.pdf,printed p120: ncinterest,GBP million
+IFRS,FY2025,netassets,22168,FY2025.pdf,printed p120: netassets,GBP million
+IFRS,FY2025,noncurrentassets,33134,FY2025.pdf,printed p120: noncurrentassets,GBP million
+IFRS,FY2025,noncurrentliab,11021,FY2025.pdf,printed p120: noncurrentliab,GBP million
+IFRS,FY2025,operating,2127,FY2025.pdf,printed p118: operating,GBP million
+IFRS,FY2025,opex,-3869,FY2025.pdf,printed p118: opex,GBP million
+IFRS,FY2025,other,8,FY2025.pdf,printed p118: other,GBP million
+IFRS,FY2025,pretax,1969,FY2025.pdf,printed p118: pretax,GBP million
+IFRS,FY2025,profit,1506,FY2025.pdf,printed p118: profit,GBP million
+IFRS,FY2025,remeasure,0,FY2025.pdf,printed p118: remeasure,GBP million
+IFRS,FY2025,revenue,9081,FY2025.pdf,printed p118: revenue,GBP million
+IFRS,FY2025,tax,-463,FY2025.pdf,printed p118: tax,GBP million
+IFRS,FY2025,taxespaid,-396,FY2025.pdf,printed p122: taxespaid,GBP million
+IFRS,FY2025,treasury,257,FY2025.pdf,printed p118: treasury,GBP million
+IFRS,H12025,associate,0,H1-2026.pdf,printed p31: associate,GBP million
+IFRS,H12025,attributable,649,H1-2026.pdf,printed p31: attributable,GBP million
+IFRS,H12025,cashchange,51,H1-2026.pdf,printed p35: cashchange,GBP million
+IFRS,H12025,cashend,3452,H1-2026.pdf,printed p35: cashend,GBP million
+IFRS,H12025,cashgenerated,1782,H1-2026.pdf,printed p35: cashgenerated,GBP million
+IFRS,H12025,cashstart,3475,H1-2026.pdf,printed p35: cashstart,GBP million
+IFRS,H12025,cff,-757,H1-2026.pdf,printed p35: cff,GBP million
+IFRS,H12025,cfi,-674,H1-2026.pdf,printed p35: cfi,GBP million
+IFRS,H12025,cfo,1482,H1-2026.pdf,printed p35: cfo,GBP million
+IFRS,H12025,cost,-602,H1-2026.pdf,printed p31: cost,GBP million
+IFRS,H12025,da,-1094,H1-2026.pdf,printed p31: da,GBP million
+IFRS,H12025,digital,0,H1-2026.pdf,printed p31: digital,GBP million
+IFRS,H12025,disposal,0,H1-2026.pdf,printed p31: disposal,GBP million
+IFRS,H12025,ebitda,2155,H1-2026.pdf,printed p31: ebitda,GBP million
+IFRS,H12025,financecost,-161,H1-2026.pdf,printed p31: financecost,GBP million
+IFRS,H12025,financeincome,91,H1-2026.pdf,printed p31: financeincome,GBP million
+IFRS,H12025,fx,-74,H1-2026.pdf,printed p35: fx,GBP million
+IFRS,H12025,gross,4070,H1-2026.pdf,printed p31: gross,GBP million
+IFRS,H12025,income,4672,H1-2026.pdf,printed p31: income,GBP million
+IFRS,H12025,interestpaid,-141,H1-2026.pdf,printed p35: interestpaid,GBP million
+IFRS,H12025,interestreceived,54,H1-2026.pdf,printed p35: interestreceived,GBP million
+IFRS,H12025,investments,0,H1-2026.pdf,printed p31: investments,GBP million
+IFRS,H12025,nci,112,H1-2026.pdf,printed p31: nci,GBP million
+IFRS,H12025,operating,1061,H1-2026.pdf,printed p31: operating,GBP million
+IFRS,H12025,opex,-1915,H1-2026.pdf,printed p31: opex,GBP million
+IFRS,H12025,other,4,H1-2026.pdf,printed p31: other,GBP million
+IFRS,H12025,pretax,991,H1-2026.pdf,printed p31: pretax,GBP million
+IFRS,H12025,profit,761,H1-2026.pdf,printed p31: profit,GBP million
+IFRS,H12025,remeasure,0,H1-2026.pdf,printed p31: remeasure,GBP million
+IFRS,H12025,revenue,4540,H1-2026.pdf,printed p31: revenue,GBP million
+IFRS,H12025,tax,-230,H1-2026.pdf,printed p31: tax,GBP million
+IFRS,H12025,taxespaid,-213,H1-2026.pdf,printed p35: taxespaid,GBP million
+IFRS,H12025,treasury,128,H1-2026.pdf,printed p31: treasury,GBP million
+IFRS,H12026,assets,896329,H1-2026.pdf,printed p33: assets,GBP million
+IFRS,H12026,associate,0,H1-2026.pdf,printed p31: associate,GBP million
+IFRS,H12026,attributable,814,H1-2026.pdf,printed p31: attributable,GBP million
+IFRS,H12026,cashchange,98,H1-2026.pdf,printed p35: cashchange,GBP million
+IFRS,H12026,cashend,4056,H1-2026.pdf,printed p35: cashend,GBP million
+IFRS,H12026,cashgenerated,2135,H1-2026.pdf,printed p35: cashgenerated,GBP million
+IFRS,H12026,cashstart,3949,H1-2026.pdf,printed p35: cashstart,GBP million
+IFRS,H12026,cff,-1159,H1-2026.pdf,printed p35: cff,GBP million
+IFRS,H12026,cfi,-528,H1-2026.pdf,printed p35: cfi,GBP million
+IFRS,H12026,cfo,1785,H1-2026.pdf,printed p35: cfo,GBP million
+IFRS,H12026,cost,-576,H1-2026.pdf,printed p31: cost,GBP million
+IFRS,H12026,currentassets,863438,H1-2026.pdf,printed p33: currentassets,GBP million
+IFRS,H12026,currentliab,862367,H1-2026.pdf,printed p33: currentliab,GBP million
+IFRS,H12026,da,-1087,H1-2026.pdf,printed p31: da,GBP million
+IFRS,H12026,digital,0,H1-2026.pdf,printed p31: digital,GBP million
+IFRS,H12026,disposal,0,H1-2026.pdf,printed p31: disposal,GBP million
+IFRS,H12026,ebitda,2515,H1-2026.pdf,printed p31: ebitda,GBP million
+IFRS,H12026,equity,21071,H1-2026.pdf,printed p33: equity,GBP million
+IFRS,H12026,equityholders,18701,H1-2026.pdf,printed p33: equityholders,GBP million
+IFRS,H12026,financecost,-215,H1-2026.pdf,printed p31: financecost,GBP million
+IFRS,H12026,financeincome,65,H1-2026.pdf,printed p31: financeincome,GBP million
+IFRS,H12026,fx,9,H1-2026.pdf,printed p35: fx,GBP million
+IFRS,H12026,gross,4409,H1-2026.pdf,printed p31: gross,GBP million
+IFRS,H12026,income,4985,H1-2026.pdf,printed p31: income,GBP million
+IFRS,H12026,interestpaid,-164,H1-2026.pdf,printed p35: interestpaid,GBP million
+IFRS,H12026,interestreceived,58,H1-2026.pdf,printed p35: interestreceived,GBP million
+IFRS,H12026,investments,0,H1-2026.pdf,printed p31: investments,GBP million
+IFRS,H12026,liab,875258,H1-2026.pdf,printed p33: liab,GBP million
+IFRS,H12026,nci,145,H1-2026.pdf,printed p31: nci,GBP million
+IFRS,H12026,ncinterest,2370,H1-2026.pdf,printed p33: ncinterest,GBP million
+IFRS,H12026,netassets,21071,H1-2026.pdf,printed p33: netassets,GBP million
+IFRS,H12026,noncurrentassets,32891,H1-2026.pdf,printed p33: noncurrentassets,GBP million
+IFRS,H12026,noncurrentliab,12891,H1-2026.pdf,printed p33: noncurrentliab,GBP million
+IFRS,H12026,operating,1428,H1-2026.pdf,printed p31: operating,GBP million
+IFRS,H12026,opex,-1894,H1-2026.pdf,printed p31: opex,GBP million
+IFRS,H12026,other,4,H1-2026.pdf,printed p31: other,GBP million
+IFRS,H12026,pretax,1278,H1-2026.pdf,printed p31: pretax,GBP million
+IFRS,H12026,profit,959,H1-2026.pdf,printed p31: profit,GBP million
+IFRS,H12026,remeasure,0,H1-2026.pdf,printed p31: remeasure,GBP million
+IFRS,H12026,revenue,4838,H1-2026.pdf,printed p31: revenue,GBP million
+IFRS,H12026,tax,-319,H1-2026.pdf,printed p31: tax,GBP million
+IFRS,H12026,taxespaid,-244,H1-2026.pdf,printed p35: taxespaid,GBP million
+IFRS,H12026,treasury,143,H1-2026.pdf,printed p31: treasury,GBP million
+Q1_ORIGINAL,Q12025,cost,-308,Q1-2026.html,original trading table: Cost of sales,GBP million
+Q1_ORIGINAL,Q12025,exrecoveries,2261,Q1-2026.html,original trading table: Total income (excl. recoveries),GBP million
+Q1_ORIGINAL,Q12025,gross,2046,Q1-2026.html,original trading table: Gross profit,GBP million
+Q1_ORIGINAL,Q12025,income,2354,Q1-2026.html,original trading table: Total income (incl. recoveries),GBP million
+Q1_ORIGINAL,Q12025,recoveries,93,Q1-2026.html,original trading table: Recoveries,GBP million
+Q1_ORIGINAL,Q12026,cost,-289,Q1-2026.html,original trading table: Cost of sales,GBP million
+Q1_ORIGINAL,Q12026,exrecoveries,2415,Q1-2026.html,original trading table: Total income (excl. recoveries),GBP million
+Q1_ORIGINAL,Q12026,gross,2219,Q1-2026.html,original trading table: Gross profit,GBP million
+Q1_ORIGINAL,Q12026,income,2508,Q1-2026.html,original trading table: Total income (incl. recoveries),GBP million
+Q1_ORIGINAL,Q12026,recoveries,93,Q1-2026.html,original trading table: Recoveries,GBP million
+TRADING,9M2026,analytics,182,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,9M2026,asset,275,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,9M2026,cost,-870,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,9M2026,da,3084,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,9M2026,datafeeds,1451,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,9M2026,equities,342,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,9M2026,exrecoveries,7206,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,9M2026,fixed,1292,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,9M2026,ftse,769,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,9M2026,fx,215,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,9M2026,gross,6616,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,9M2026,income,7486,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,9M2026,markets,2877,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,9M2026,noncash,86,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,9M2026,otc,541,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,9M2026,other,6,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,9M2026,recoveries,280,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,9M2026,risk,470,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,9M2026,securities,185,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,9M2026,sub,494,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,9M2026,subbusinesses,4323,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,9M2026,treasury,216,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,9M2026,workflows,1451,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,FY2025,analytics,234,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,FY2025,asset,324,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,FY2025,cost,-1113,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,FY2025,da,3978,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,FY2025,datafeeds,1840,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,FY2025,equities,412,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,FY2025,exrecoveries,8986,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,FY2025,fixed,1539,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,FY2025,ftse,954,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,FY2025,fx,272,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,FY2025,gross,8233,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,FY2025,income,9346,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,FY2025,markets,3467,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,FY2025,noncash,117,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,FY2025,otc,641,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,FY2025,other,8,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,FY2025,recoveries,360,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,FY2025,risk,579,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,FY2025,securities,229,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,FY2025,sub,630,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,FY2025,subbusinesses,5511,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,FY2025,treasury,257,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,FY2025,workflows,1904,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q12025,analytics,60,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q12025,asset,83,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q12025,cost,-308,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q12025,da,1004,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q12025,datafeeds,458,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q12025,equities,102,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q12025,exrecoveries,2261,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q12025,fixed,394,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q12025,ftse,238,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q12025,fx,69,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q12025,gross,2046,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q12025,income,2354,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q12025,markets,874,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q12025,noncash,27,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q12025,otc,161,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q12025,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q12025,recoveries,93,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q12025,risk,143,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q12025,securities,56,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q12025,sub,155,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q12025,subbusinesses,1385,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q12025,treasury,65,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q12025,workflows,486,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q12026,analytics,60,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q12026,asset,88,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q12026,cost,-289,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q12026,da,1025,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q12026,datafeeds,478,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q12026,equities,114,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q12026,exrecoveries,2415,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q12026,fixed,452,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q12026,ftse,248,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q12026,fx,74,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q12026,gross,2219,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q12026,income,2508,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q12026,markets,987,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q12026,noncash,29,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q12026,otc,183,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q12026,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q12026,recoveries,93,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q12026,risk,153,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q12026,securities,61,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q12026,sub,160,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q12026,subbusinesses,1426,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q12026,treasury,74,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q12026,workflows,487,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q22025,analytics,57,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q22025,asset,75,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q22025,cost,-294,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q22025,da,987,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q22025,datafeeds,457,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q22025,equities,103,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q22025,exrecoveries,2228,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q22025,fixed,383,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q22025,ftse,234,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q22025,fx,70,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q22025,gross,2024,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q22025,income,2318,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q22025,markets,861,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q22025,noncash,30,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q22025,otc,153,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q22025,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q22025,recoveries,90,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q22025,risk,144,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q22025,securities,59,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q22025,sub,159,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q22025,subbusinesses,1365,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q22025,treasury,63,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q22025,workflows,473,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q22026,analytics,61,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q22026,asset,91,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q22026,cost,-287,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q22026,da,1036,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q22026,datafeeds,490,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q22026,equities,116,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q22026,exrecoveries,2384,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q22026,fixed,412,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q22026,ftse,256,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q22026,fx,71,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q22026,gross,2190,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q22026,income,2477,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q22026,markets,933,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q22026,noncash,30,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q22026,otc,172,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q22026,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q22026,recoveries,93,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q22026,risk,157,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q22026,securities,63,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q22026,sub,165,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q22026,subbusinesses,1449,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q22026,treasury,69,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q22026,workflows,485,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q32025,analytics,58,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q32025,asset,84,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q32025,cost,-292,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q32025,da,982,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q32025,datafeeds,453,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q32025,equities,102,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q32025,exrecoveries,2219,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q32025,fixed,375,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q32025,ftse,241,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q32025,fx,67,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q32025,gross,2016,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q32025,income,2308,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q32025,markets,850,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q32025,noncash,30,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q32025,otc,160,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q32025,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q32025,recoveries,89,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q32025,risk,144,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q32025,securities,55,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q32025,sub,157,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q32025,subbusinesses,1367,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q32025,treasury,61,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q32025,workflows,471,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q32026,analytics,61,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q32026,asset,96,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q32026,cost,-294,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q32026,da,1023,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q32026,datafeeds,483,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q32026,equities,112,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q32026,exrecoveries,2407,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q32026,fixed,428,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q32026,ftse,265,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q32026,fx,70,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q32026,gross,2207,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q32026,income,2501,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q32026,markets,957,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q32026,noncash,27,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q32026,otc,186,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q32026,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q32026,recoveries,94,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q32026,risk,160,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q32026,securities,61,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q32026,sub,169,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q32026,subbusinesses,1448,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q32026,treasury,73,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q32026,workflows,479,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million
+TRADING,Q42025,analytics,59,Q3-2026.pdf,p10 re-presented table: Analytics,GBP million
+TRADING,Q42025,asset,82,Q3-2026.pdf,p10 re-presented table: Asset-based,GBP million
+TRADING,Q42025,cost,-219,Q3-2026.pdf,p10 re-presented table: Cost of sales,GBP million
+TRADING,Q42025,da,1005,Q3-2026.pdf,p10 re-presented table: Data & Analytics1,GBP million
+TRADING,Q42025,datafeeds,472,Q3-2026.pdf,p10 re-presented table: Data & Feeds,GBP million
+TRADING,Q42025,equities,105,Q3-2026.pdf,p10 re-presented table: Equities,GBP million
+TRADING,Q42025,exrecoveries,2278,Q3-2026.pdf,p10 re-presented table: Total income (excl. recoveries),GBP million
+TRADING,Q42025,fixed,387,Q3-2026.pdf,"p10 re-presented table: Fixed Income, Derivatives & Other",GBP million
+TRADING,Q42025,ftse,241,Q3-2026.pdf,p10 re-presented table: FTSE Russell,GBP million
+TRADING,Q42025,fx,66,Q3-2026.pdf,p10 re-presented table: FX,GBP million
+TRADING,Q42025,gross,2147,Q3-2026.pdf,p10 re-presented table: Gross profit,GBP million
+TRADING,Q42025,income,2366,Q3-2026.pdf,p10 re-presented table: Total income (incl. recoveries),GBP million
+TRADING,Q42025,markets,882,Q3-2026.pdf,p10 re-presented table: Markets,GBP million
+TRADING,Q42025,noncash,30,Q3-2026.pdf,p10 re-presented table: Non-cash collateral,GBP million
+TRADING,Q42025,otc,167,Q3-2026.pdf,p10 re-presented table: OTC Derivatives,GBP million
+TRADING,Q42025,other,2,Q3-2026.pdf,p10 re-presented table: Other,GBP million
+TRADING,Q42025,recoveries,88,Q3-2026.pdf,p10 re-presented table: Recoveries,GBP million
+TRADING,Q42025,risk,148,Q3-2026.pdf,p10 re-presented table: Risk Intelligence,GBP million
+TRADING,Q42025,securities,59,Q3-2026.pdf,p10 re-presented table: Securities & Reporting,GBP million
+TRADING,Q42025,sub,159,Q3-2026.pdf,p10 re-presented table: Subscription,GBP million
+TRADING,Q42025,subbusinesses,1394,Q3-2026.pdf,p10 re-presented table: Subscription Businesses2,GBP million
+TRADING,Q42025,treasury,68,Q3-2026.pdf,p10 re-presented table: Net treasury income,GBP million
+TRADING,Q42025,workflows,474,Q3-2026.pdf,p10 re-presented table: Workflows,GBP million

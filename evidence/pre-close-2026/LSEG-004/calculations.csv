@@ -1,0 +1,234 @@
+basis,period,test,formula,calculated,reported,signed_delta,rounding_bound,unit,result
+APM,FY2023,income bridge,exrecoveries + recoveries,8379,8379,0,1.5,GBP million,EXACT
+APM,FY2023,adjusted operating bridge,reported operating + nonunderbefore + nonunderda,2862,2862,0,2.0,GBP million,EXACT
+APM,FY2023,adjebitda,adjoperating + adjda,3777,3777,0,1.5,GBP million,EXACT
+APM,FY2023,adjusted EBITDA bridge,reported EBITDA + nonunderlying items,3777,3777,0,1.5,GBP million,EXACT
+APM,FY2023,adjusted margin at displayed precision,100 * adjebitda / exrecoveries; one decimal,47.2,47.2,0.0,0.05,percent,EXACT
+APM,FY2024,income bridge,exrecoveries + recoveries,8858,8858,0,1.5,GBP million,EXACT
+APM,FY2024,adjusted operating bridge,reported operating + nonunderbefore + nonunderda,3165,3165,0,2.0,GBP million,EXACT
+APM,FY2024,adjebitda,adjoperating + adjda,4148,4148,0,1.5,GBP million,EXACT
+APM,FY2024,adjusted EBITDA bridge,reported EBITDA + nonunderlying items,4148,4148,0,1.5,GBP million,EXACT
+APM,FY2024,adjusted margin at displayed precision,100 * adjebitda / exrecoveries; one decimal,48.8,48.8,0.0,0.05,percent,EXACT
+APM,FY2025,income bridge,exrecoveries + recoveries,9346,9346,0,1.5,GBP million,EXACT
+APM,FY2025,adjusted operating bridge,reported operating + nonunderbefore + nonunderda,3506,3506,0,2.0,GBP million,EXACT
+APM,FY2025,adjebitda,adjoperating + adjda,4523,4523,0,1.5,GBP million,EXACT
+APM,FY2025,adjusted EBITDA bridge,reported EBITDA + nonunderlying items,4523,4523,0,1.5,GBP million,EXACT
+APM,FY2025,adjusted margin at displayed precision,100 * adjebitda / exrecoveries; one decimal,50.3,50.3,0.0,0.05,percent,EXACT
+APM,H12025,income bridge,exrecoveries + recoveries,4672,4672,0,1.5,GBP million,EXACT
+APM,H12025,adjusted operating bridge,reported operating + nonunderbefore + nonunderda,1726,1726,0,2.0,GBP million,EXACT
+APM,H12025,adjebitda,adjoperating + adjda,2223,2223,0,1.5,GBP million,EXACT
+APM,H12025,adjusted EBITDA bridge,reported EBITDA + nonunderlying items,2223,2223,0,1.5,GBP million,EXACT
+APM,H12025,adjusted margin at displayed precision,100 * adjebitda / exrecoveries; one decimal,49.5,49.5,0.0,0.05,percent,EXACT
+APM,H12026,income bridge,exrecoveries + recoveries,4985,4985,0,1.5,GBP million,EXACT
+APM,H12026,adjusted operating bridge,reported operating + nonunderbefore + nonunderda,2008,2008,0,2.0,GBP million,EXACT
+APM,H12026,adjebitda,adjoperating + adjda,2527,2527,0,1.5,GBP million,EXACT
+APM,H12026,adjusted EBITDA bridge,reported EBITDA + nonunderlying items,2527,2527,0,1.5,GBP million,EXACT
+APM,H12026,adjusted margin at displayed precision,100 * adjebitda / exrecoveries; one decimal,52.7,52.7,0.0,0.05,percent,EXACT
+IFRS,FY2023,income,revenue + treasury + other,8379,8379,0,2.0,GBP million,EXACT
+IFRS,FY2023,gross,income + cost,7236,7236,0,1.5,GBP million,EXACT
+IFRS,FY2023,ebitda,gross + opex + disposal + remeasure + investments + associate,3514,3514,0,3.5,GBP million,EXACT
+IFRS,FY2023,operating,ebitda + da,1371,1371,0,1.5,GBP million,EXACT
+IFRS,FY2023,pretax,operating + financeincome + financecost + digital,1195,1195,0,2.5,GBP million,EXACT
+IFRS,FY2023,profit,pretax + tax,948,948,0,1.5,GBP million,EXACT
+IFRS,FY2023,profit,attributable + nci,948,948,0,1.5,GBP million,EXACT
+IFRS,FY2023,assets,noncurrentassets + currentassets,805010,805010,0,1.5,GBP million,EXACT
+IFRS,FY2023,liab,currentliab + noncurrentliab,779066,779066,0,1.5,GBP million,EXACT
+IFRS,FY2023,equity,equityholders + ncinterest,25944,25944,0,1.5,GBP million,EXACT
+IFRS,FY2023,netassets,assets - liab,25944,25944,0,1.5,GBP million,EXACT
+IFRS,FY2023,netassets,equity,25944,25944,0,1.0,GBP million,EXACT
+IFRS,FY2023,cfo,cashgenerated + interestreceived + interestpaid + taxespaid,2942,2942,0,2.5,GBP million,EXACT
+IFRS,FY2023,cashchange,cfo + cfi + cff,487,487,0,2.0,GBP million,EXACT
+IFRS,FY2023,cashend,cashstart + cashchange + fx,3580,3580,0,2.0,GBP million,EXACT
+IFRS,FY2024,income,revenue + treasury + other,8858,8858,0,2.0,GBP million,EXACT
+IFRS,FY2024,gross,income + cost,7685,7685,0,1.5,GBP million,EXACT
+IFRS,FY2024,ebitda,gross + opex + disposal + remeasure + investments + associate,3945,3945,0,3.5,GBP million,EXACT
+IFRS,FY2024,operating,ebitda + da,1463,1463,0,1.5,GBP million,EXACT
+IFRS,FY2024,pretax,operating + financeincome + financecost + digital,1258,1258,0,2.5,GBP million,EXACT
+IFRS,FY2024,profit,pretax + tax,921,921,0,1.5,GBP million,EXACT
+IFRS,FY2024,profit,attributable + nci,921,921,0,1.5,GBP million,EXACT
+IFRS,FY2024,assets,noncurrentassets + currentassets,732819,732819,0,1.5,GBP million,EXACT
+IFRS,FY2024,liab,currentliab + noncurrentliab,707666,707666,0,1.5,GBP million,EXACT
+IFRS,FY2024,equity,equityholders + ncinterest,25153,25153,0,1.5,GBP million,EXACT
+IFRS,FY2024,netassets,assets - liab,25153,25153,0,1.5,GBP million,EXACT
+IFRS,FY2024,netassets,equity,25153,25153,0,1.0,GBP million,EXACT
+IFRS,FY2024,cfo,cashgenerated + interestreceived + interestpaid + taxespaid,3396,3396,0,2.5,GBP million,EXACT
+IFRS,FY2024,cashchange,cfo + cfi + cff,-47,-47,0,2.0,GBP million,EXACT
+IFRS,FY2024,cashend,cashstart + cashchange + fx,3475,3475,0,2.0,GBP million,EXACT
+IFRS,FY2025,income,revenue + treasury + other,9346,9346,0,2.0,GBP million,EXACT
+IFRS,FY2025,gross,income + cost,8233,8233,0,1.5,GBP million,EXACT
+IFRS,FY2025,ebitda,gross + opex + disposal + remeasure + investments + associate,4365,4365,0,3.5,GBP million,EXACT
+IFRS,FY2025,operating,ebitda + da,2127,2127,0,1.5,GBP million,EXACT
+IFRS,FY2025,pretax,operating + financeincome + financecost + digital,1969,1969,0,2.5,GBP million,EXACT
+IFRS,FY2025,profit,pretax + tax,1506,1506,0,1.5,GBP million,EXACT
+IFRS,FY2025,profit,attributable + nci,1506,1506,0,1.5,GBP million,EXACT
+IFRS,FY2025,assets,noncurrentassets + currentassets,796704,796704,0,1.5,GBP million,EXACT
+IFRS,FY2025,liab,currentliab + noncurrentliab,774536,774536,0,1.5,GBP million,EXACT
+IFRS,FY2025,equity,equityholders + ncinterest,22168,22168,0,1.5,GBP million,EXACT
+IFRS,FY2025,netassets,assets - liab,22168,22168,0,1.5,GBP million,EXACT
+IFRS,FY2025,netassets,equity,22168,22168,0,1.0,GBP million,EXACT
+IFRS,FY2025,cfo,cashgenerated + interestreceived + interestpaid + taxespaid,3622,3622,0,2.5,GBP million,EXACT
+IFRS,FY2025,cashchange,cfo + cfi + cff,515,515,0,2.0,GBP million,EXACT
+IFRS,FY2025,cashend,cashstart + cashchange + fx,3949,3949,0,2.0,GBP million,EXACT
+IFRS,H12025,income,revenue + treasury + other,4672,4672,0,2.0,GBP million,EXACT
+IFRS,H12025,gross,income + cost,4070,4070,0,1.5,GBP million,EXACT
+IFRS,H12025,ebitda,gross + opex + disposal + remeasure + investments + associate,2155,2155,0,3.5,GBP million,EXACT
+IFRS,H12025,operating,ebitda + da,1061,1061,0,1.5,GBP million,EXACT
+IFRS,H12025,pretax,operating + financeincome + financecost + digital,991,991,0,2.5,GBP million,EXACT
+IFRS,H12025,profit,pretax + tax,761,761,0,1.5,GBP million,EXACT
+IFRS,H12025,profit,attributable + nci,761,761,0,1.5,GBP million,EXACT
+IFRS,H12025,cfo,cashgenerated + interestreceived + interestpaid + taxespaid,1482,1482,0,2.5,GBP million,EXACT
+IFRS,H12025,cashchange,cfo + cfi + cff,51,51,0,2.0,GBP million,EXACT
+IFRS,H12025,cashend,cashstart + cashchange + fx,3452,3452,0,2.0,GBP million,EXACT
+IFRS,H12026,income,revenue + treasury + other,4985,4985,0,2.0,GBP million,EXACT
+IFRS,H12026,gross,income + cost,4409,4409,0,1.5,GBP million,EXACT
+IFRS,H12026,ebitda,gross + opex + disposal + remeasure + investments + associate,2515,2515,0,3.5,GBP million,EXACT
+IFRS,H12026,operating,ebitda + da,1428,1428,0,1.5,GBP million,EXACT
+IFRS,H12026,pretax,operating + financeincome + financecost + digital,1278,1278,0,2.5,GBP million,EXACT
+IFRS,H12026,profit,pretax + tax,959,959,0,1.5,GBP million,EXACT
+IFRS,H12026,profit,attributable + nci,959,959,0,1.5,GBP million,EXACT
+IFRS,H12026,assets,noncurrentassets + currentassets,896329,896329,0,1.5,GBP million,EXACT
+IFRS,H12026,liab,currentliab + noncurrentliab,875258,875258,0,1.5,GBP million,EXACT
+IFRS,H12026,equity,equityholders + ncinterest,21071,21071,0,1.5,GBP million,EXACT
+IFRS,H12026,netassets,assets - liab,21071,21071,0,1.5,GBP million,EXACT
+IFRS,H12026,netassets,equity,21071,21071,0,1.0,GBP million,EXACT
+IFRS,H12026,cfo,cashgenerated + interestreceived + interestpaid + taxespaid,1785,1785,0,2.5,GBP million,EXACT
+IFRS,H12026,cashchange,cfo + cfi + cff,98,98,0,2.0,GBP million,EXACT
+IFRS,H12026,cashend,cashstart + cashchange + fx,4056,4056,0,2.0,GBP million,EXACT
+Q1_ORIGINAL,Q12025,income,exrecoveries + recoveries,2354,2354,0,1.5,GBP million,EXACT
+Q1_ORIGINAL,Q12025,gross,income + cost,2046,2046,0,1.5,GBP million,EXACT
+CROSS-SOURCE,Q12025,cost,Q1 original vs Q3 re-presented group total,-308,-308,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12025,exrecoveries,Q1 original vs Q3 re-presented group total,2261,2261,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12025,gross,Q1 original vs Q3 re-presented group total,2046,2046,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12025,income,Q1 original vs Q3 re-presented group total,2354,2354,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12025,recoveries,Q1 original vs Q3 re-presented group total,93,93,0,1.0,GBP million,EXACT
+Q1_ORIGINAL,Q12026,income,exrecoveries + recoveries,2508,2508,0,1.5,GBP million,EXACT
+Q1_ORIGINAL,Q12026,gross,income + cost,2219,2219,0,1.5,GBP million,EXACT
+CROSS-SOURCE,Q12026,cost,Q1 original vs Q3 re-presented group total,-289,-289,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12026,exrecoveries,Q1 original vs Q3 re-presented group total,2415,2415,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12026,gross,Q1 original vs Q3 re-presented group total,2219,2219,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12026,income,Q1 original vs Q3 re-presented group total,2508,2508,0,1.0,GBP million,EXACT
+CROSS-SOURCE,Q12026,recoveries,Q1 original vs Q3 re-presented group total,93,93,0,1.0,GBP million,EXACT
+TRADING,9M2026,da,workflows + datafeeds + analytics,3084,3084,0,2.0,GBP million,EXACT
+TRADING,9M2026,ftse,sub + asset,769,769,0,1.5,GBP million,EXACT
+TRADING,9M2026,subbusinesses,da + ftse + risk,4323,4323,0,2.0,GBP million,EXACT
+TRADING,9M2026,markets,equities + fixed + fx + otc + securities + noncash + treasury,2877,2877,0,4.0,GBP million,EXACT
+TRADING,9M2026,exrecoveries,subbusinesses + markets + other,7206,7206,0,2.0,GBP million,EXACT
+TRADING,9M2026,income,exrecoveries + recoveries,7486,7486,0,1.5,GBP million,EXACT
+TRADING,9M2026,gross,income + cost,6616,6616,0,1.5,GBP million,EXACT
+TRADING,FY2025,da,workflows + datafeeds + analytics,3978,3978,0,2.0,GBP million,EXACT
+TRADING,FY2025,ftse,sub + asset,954,954,0,1.5,GBP million,EXACT
+TRADING,FY2025,subbusinesses,da + ftse + risk,5511,5511,0,2.0,GBP million,EXACT
+TRADING,FY2025,markets,equities + fixed + fx + otc + securities + noncash + treasury,3467,3467,0,4.0,GBP million,EXACT
+TRADING,FY2025,exrecoveries,subbusinesses + markets + other,8986,8986,0,2.0,GBP million,EXACT
+TRADING,FY2025,income,exrecoveries + recoveries,9346,9346,0,1.5,GBP million,EXACT
+TRADING,FY2025,gross,income + cost,8233,8233,0,1.5,GBP million,EXACT
+TRADING,Q12025,da,workflows + datafeeds + analytics,1004,1004,0,2.0,GBP million,EXACT
+TRADING,Q12025,ftse,sub + asset,238,238,0,1.5,GBP million,EXACT
+TRADING,Q12025,subbusinesses,da + ftse + risk,1385,1385,0,2.0,GBP million,EXACT
+TRADING,Q12025,markets,equities + fixed + fx + otc + securities + noncash + treasury,874,874,0,4.0,GBP million,EXACT
+TRADING,Q12025,exrecoveries,subbusinesses + markets + other,2261,2261,0,2.0,GBP million,EXACT
+TRADING,Q12025,income,exrecoveries + recoveries,2354,2354,0,1.5,GBP million,EXACT
+TRADING,Q12025,gross,income + cost,2046,2046,0,1.5,GBP million,EXACT
+TRADING,Q12026,da,workflows + datafeeds + analytics,1025,1025,0,2.0,GBP million,EXACT
+TRADING,Q12026,ftse,sub + asset,248,248,0,1.5,GBP million,EXACT
+TRADING,Q12026,subbusinesses,da + ftse + risk,1426,1426,0,2.0,GBP million,EXACT
+TRADING,Q12026,markets,equities + fixed + fx + otc + securities + noncash + treasury,987,987,0,4.0,GBP million,EXACT
+TRADING,Q12026,exrecoveries,subbusinesses + markets + other,2415,2415,0,2.0,GBP million,EXACT
+TRADING,Q12026,income,exrecoveries + recoveries,2508,2508,0,1.5,GBP million,EXACT
+TRADING,Q12026,gross,income + cost,2219,2219,0,1.5,GBP million,EXACT
+TRADING,Q22025,da,workflows + datafeeds + analytics,987,987,0,2.0,GBP million,EXACT
+TRADING,Q22025,ftse,sub + asset,234,234,0,1.5,GBP million,EXACT
+TRADING,Q22025,subbusinesses,da + ftse + risk,1365,1365,0,2.0,GBP million,EXACT
+TRADING,Q22025,markets,equities + fixed + fx + otc + securities + noncash + treasury,861,861,0,4.0,GBP million,EXACT
+TRADING,Q22025,exrecoveries,subbusinesses + markets + other,2228,2228,0,2.0,GBP million,EXACT
+TRADING,Q22025,income,exrecoveries + recoveries,2318,2318,0,1.5,GBP million,EXACT
+TRADING,Q22025,gross,income + cost,2024,2024,0,1.5,GBP million,EXACT
+TRADING,Q22026,da,workflows + datafeeds + analytics,1036,1036,0,2.0,GBP million,EXACT
+TRADING,Q22026,ftse,sub + asset,256,256,0,1.5,GBP million,EXACT
+TRADING,Q22026,subbusinesses,da + ftse + risk,1449,1449,0,2.0,GBP million,EXACT
+TRADING,Q22026,markets,equities + fixed + fx + otc + securities + noncash + treasury,933,933,0,4.0,GBP million,EXACT
+TRADING,Q22026,exrecoveries,subbusinesses + markets + other,2384,2384,0,2.0,GBP million,EXACT
+TRADING,Q22026,income,exrecoveries + recoveries,2477,2477,0,1.5,GBP million,EXACT
+TRADING,Q22026,gross,income + cost,2190,2190,0,1.5,GBP million,EXACT
+TRADING,Q32025,da,workflows + datafeeds + analytics,982,982,0,2.0,GBP million,EXACT
+TRADING,Q32025,ftse,sub + asset,241,241,0,1.5,GBP million,EXACT
+TRADING,Q32025,subbusinesses,da + ftse + risk,1367,1367,0,2.0,GBP million,EXACT
+TRADING,Q32025,markets,equities + fixed + fx + otc + securities + noncash + treasury,850,850,0,4.0,GBP million,EXACT
+TRADING,Q32025,exrecoveries,subbusinesses + markets + other,2219,2219,0,2.0,GBP million,EXACT
+TRADING,Q32025,income,exrecoveries + recoveries,2308,2308,0,1.5,GBP million,EXACT
+TRADING,Q32025,gross,income + cost,2016,2016,0,1.5,GBP million,EXACT
+TRADING,Q32026,da,workflows + datafeeds + analytics,1023,1023,0,2.0,GBP million,EXACT
+TRADING,Q32026,ftse,sub + asset,265,265,0,1.5,GBP million,EXACT
+TRADING,Q32026,subbusinesses,da + ftse + risk,1448,1448,0,2.0,GBP million,EXACT
+TRADING,Q32026,markets,equities + fixed + fx + otc + securities + noncash + treasury,957,957,0,4.0,GBP million,EXACT
+TRADING,Q32026,exrecoveries,subbusinesses + markets + other,2407,2407,0,2.0,GBP million,EXACT
+TRADING,Q32026,income,exrecoveries + recoveries,2501,2501,0,1.5,GBP million,EXACT
+TRADING,Q32026,gross,income + cost,2207,2207,0,1.5,GBP million,EXACT
+TRADING,Q42025,da,workflows + datafeeds + analytics,1005,1005,0,2.0,GBP million,EXACT
+TRADING,Q42025,ftse,sub + asset,241,241,0,1.5,GBP million,EXACT
+TRADING,Q42025,subbusinesses,da + ftse + risk,1394,1394,0,2.0,GBP million,EXACT
+TRADING,Q42025,markets,equities + fixed + fx + otc + securities + noncash + treasury,882,882,0,4.0,GBP million,EXACT
+TRADING,Q42025,exrecoveries,subbusinesses + markets + other,2278,2278,0,2.0,GBP million,EXACT
+TRADING,Q42025,income,exrecoveries + recoveries,2366,2366,0,1.5,GBP million,EXACT
+TRADING,Q42025,gross,income + cost,2147,2147,0,1.5,GBP million,EXACT
+TRADING,FY2025,analytics period sum,Q12025.analytics + Q22025.analytics + Q32025.analytics + Q42025.analytics,234,234,0,2.5,GBP million,EXACT
+TRADING,FY2025,asset period sum,Q12025.asset + Q22025.asset + Q32025.asset + Q42025.asset,324,324,0,2.5,GBP million,EXACT
+TRADING,FY2025,cost period sum,Q12025.cost + Q22025.cost + Q32025.cost + Q42025.cost,-1113,-1113,0,2.5,GBP million,EXACT
+TRADING,FY2025,da period sum,Q12025.da + Q22025.da + Q32025.da + Q42025.da,3978,3978,0,2.5,GBP million,EXACT
+TRADING,FY2025,datafeeds period sum,Q12025.datafeeds + Q22025.datafeeds + Q32025.datafeeds + Q42025.datafeeds,1840,1840,0,2.5,GBP million,EXACT
+TRADING,FY2025,equities period sum,Q12025.equities + Q22025.equities + Q32025.equities + Q42025.equities,412,412,0,2.5,GBP million,EXACT
+TRADING,FY2025,exrecoveries period sum,Q12025.exrecoveries + Q22025.exrecoveries + Q32025.exrecoveries + Q42025.exrecoveries,8986,8986,0,2.5,GBP million,EXACT
+TRADING,FY2025,fixed period sum,Q12025.fixed + Q22025.fixed + Q32025.fixed + Q42025.fixed,1539,1539,0,2.5,GBP million,EXACT
+TRADING,FY2025,ftse period sum,Q12025.ftse + Q22025.ftse + Q32025.ftse + Q42025.ftse,954,954,0,2.5,GBP million,EXACT
+TRADING,FY2025,fx period sum,Q12025.fx + Q22025.fx + Q32025.fx + Q42025.fx,272,272,0,2.5,GBP million,EXACT
+TRADING,FY2025,gross period sum,Q12025.gross + Q22025.gross + Q32025.gross + Q42025.gross,8233,8233,0,2.5,GBP million,EXACT
+TRADING,FY2025,income period sum,Q12025.income + Q22025.income + Q32025.income + Q42025.income,9346,9346,0,2.5,GBP million,EXACT
+TRADING,FY2025,markets period sum,Q12025.markets + Q22025.markets + Q32025.markets + Q42025.markets,3467,3467,0,2.5,GBP million,EXACT
+TRADING,FY2025,noncash period sum,Q12025.noncash + Q22025.noncash + Q32025.noncash + Q42025.noncash,117,117,0,2.5,GBP million,EXACT
+TRADING,FY2025,otc period sum,Q12025.otc + Q22025.otc + Q32025.otc + Q42025.otc,641,641,0,2.5,GBP million,EXACT
+TRADING,FY2025,other period sum,Q12025.other + Q22025.other + Q32025.other + Q42025.other,8,8,0,2.5,GBP million,EXACT
+TRADING,FY2025,recoveries period sum,Q12025.recoveries + Q22025.recoveries + Q32025.recoveries + Q42025.recoveries,360,360,0,2.5,GBP million,EXACT
+TRADING,FY2025,risk period sum,Q12025.risk + Q22025.risk + Q32025.risk + Q42025.risk,579,579,0,2.5,GBP million,EXACT
+TRADING,FY2025,securities period sum,Q12025.securities + Q22025.securities + Q32025.securities + Q42025.securities,229,229,0,2.5,GBP million,EXACT
+TRADING,FY2025,sub period sum,Q12025.sub + Q22025.sub + Q32025.sub + Q42025.sub,630,630,0,2.5,GBP million,EXACT
+TRADING,FY2025,subbusinesses period sum,Q12025.subbusinesses + Q22025.subbusinesses + Q32025.subbusinesses + Q42025.subbusinesses,5511,5511,0,2.5,GBP million,EXACT
+TRADING,FY2025,treasury period sum,Q12025.treasury + Q22025.treasury + Q32025.treasury + Q42025.treasury,257,257,0,2.5,GBP million,EXACT
+TRADING,FY2025,workflows period sum,Q12025.workflows + Q22025.workflows + Q32025.workflows + Q42025.workflows,1904,1904,0,2.5,GBP million,EXACT
+TRADING,9M2026,analytics period sum,Q12026.analytics + Q22026.analytics + Q32026.analytics,182,182,0,2.0,GBP million,EXACT
+TRADING,9M2026,asset period sum,Q12026.asset + Q22026.asset + Q32026.asset,275,275,0,2.0,GBP million,EXACT
+TRADING,9M2026,cost period sum,Q12026.cost + Q22026.cost + Q32026.cost,-870,-870,0,2.0,GBP million,EXACT
+TRADING,9M2026,da period sum,Q12026.da + Q22026.da + Q32026.da,3084,3084,0,2.0,GBP million,EXACT
+TRADING,9M2026,datafeeds period sum,Q12026.datafeeds + Q22026.datafeeds + Q32026.datafeeds,1451,1451,0,2.0,GBP million,EXACT
+TRADING,9M2026,equities period sum,Q12026.equities + Q22026.equities + Q32026.equities,342,342,0,2.0,GBP million,EXACT
+TRADING,9M2026,exrecoveries period sum,Q12026.exrecoveries + Q22026.exrecoveries + Q32026.exrecoveries,7206,7206,0,2.0,GBP million,EXACT
+TRADING,9M2026,fixed period sum,Q12026.fixed + Q22026.fixed + Q32026.fixed,1292,1292,0,2.0,GBP million,EXACT
+TRADING,9M2026,ftse period sum,Q12026.ftse + Q22026.ftse + Q32026.ftse,769,769,0,2.0,GBP million,EXACT
+TRADING,9M2026,fx period sum,Q12026.fx + Q22026.fx + Q32026.fx,215,215,0,2.0,GBP million,EXACT
+TRADING,9M2026,gross period sum,Q12026.gross + Q22026.gross + Q32026.gross,6616,6616,0,2.0,GBP million,EXACT
+TRADING,9M2026,income period sum,Q12026.income + Q22026.income + Q32026.income,7486,7486,0,2.0,GBP million,EXACT
+TRADING,9M2026,markets period sum,Q12026.markets + Q22026.markets + Q32026.markets,2877,2877,0,2.0,GBP million,EXACT
+TRADING,9M2026,noncash period sum,Q12026.noncash + Q22026.noncash + Q32026.noncash,86,86,0,2.0,GBP million,EXACT
+TRADING,9M2026,otc period sum,Q12026.otc + Q22026.otc + Q32026.otc,541,541,0,2.0,GBP million,EXACT
+TRADING,9M2026,other period sum,Q12026.other + Q22026.other + Q32026.other,6,6,0,2.0,GBP million,EXACT
+TRADING,9M2026,recoveries period sum,Q12026.recoveries + Q22026.recoveries + Q32026.recoveries,280,280,0,2.0,GBP million,EXACT
+TRADING,9M2026,risk period sum,Q12026.risk + Q22026.risk + Q32026.risk,470,470,0,2.0,GBP million,EXACT
+TRADING,9M2026,securities period sum,Q12026.securities + Q22026.securities + Q32026.securities,185,185,0,2.0,GBP million,EXACT
+TRADING,9M2026,sub period sum,Q12026.sub + Q22026.sub + Q32026.sub,494,494,0,2.0,GBP million,EXACT
+TRADING,9M2026,subbusinesses period sum,Q12026.subbusinesses + Q22026.subbusinesses + Q32026.subbusinesses,4323,4323,0,2.0,GBP million,EXACT
+TRADING,9M2026,treasury period sum,Q12026.treasury + Q22026.treasury + Q32026.treasury,216,216,0,2.0,GBP million,EXACT
+TRADING,9M2026,workflows period sum,Q12026.workflows + Q22026.workflows + Q32026.workflows,1451,1451,0,2.0,GBP million,EXACT
+CROSS-SOURCE,H12025,income,Q1 + Q2 vs original H1,4672,4672,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12025,cost,Q1 + Q2 vs original H1,-602,-602,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12025,gross,Q1 + Q2 vs original H1,4070,4070,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12025,exrecoveries,Q1 + Q2 vs original H1,4489,4489,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12025,recoveries,Q1 + Q2 vs original H1,183,183,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12026,income,Q1 + Q2 vs original H1,4985,4985,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12026,cost,Q1 + Q2 vs original H1,-576,-576,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12026,gross,Q1 + Q2 vs original H1,4409,4409,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12026,exrecoveries,Q1 + Q2 vs original H1,4799,4799,0,1.5,GBP million,EXACT
+CROSS-SOURCE,H12026,recoveries,Q1 + Q2 vs original H1,186,186,0,1.5,GBP million,EXACT
+CROSS-SOURCE,FY2025,income,Q3 trading FY comparator vs annual FY2025,9346,9346,0,1.0,GBP million,EXACT
+CROSS-SOURCE,FY2025,cost,Q3 trading FY comparator vs annual FY2025,-1113,-1113,0,1.0,GBP million,EXACT
+CROSS-SOURCE,FY2025,gross,Q3 trading FY comparator vs annual FY2025,8233,8233,0,1.0,GBP million,EXACT
+CROSS-SOURCE,FY2025,exrecoveries,Q3 trading FY comparator vs annual FY2025,8986,8986,0,1.0,GBP million,EXACT
+CROSS-SOURCE,FY2025,recoveries,Q3 trading FY comparator vs annual FY2025,360,360,0,1.0,GBP million,EXACT

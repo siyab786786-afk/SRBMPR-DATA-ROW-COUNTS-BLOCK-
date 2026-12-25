@@ -1,0 +1,1 @@
+https://query1.finance.yahoo.com/v8/finance/chart/MSFT?period1=1640390400&period2=1767484800&interval=1d&events=history

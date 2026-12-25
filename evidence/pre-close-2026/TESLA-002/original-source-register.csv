@@ -1,0 +1,16 @@
+filename,url,http_status,bytes,sha256,captured_utc,status
+FY2023.htm,https://www.sec.gov/Archives/edgar/data/1318605/000162828024002390/tsla-20231231.htm,200,2672858,dfbbe85e6b4cdd681c658521fb818faed120837deb250e8365b1de12e2668ff9,2026-12-25T07:53:51.357836+00:00,FETCHED
+FY2024.htm,https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm,200,2596571,39333e13f207ade72173c575e8ba53d9dc7f5a589838dff89ab94a572438f96a,2026-12-25T07:53:50.375915+00:00,FETCHED
+FY2025.htm,https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm,200,2391641,c792f35593754d852f1de74b9e617ccfccd25de703a6346d56ab8c0118a2122a,2026-12-25T07:53:51.156845+00:00,FETCHED
+FY2025-amendment.htm,https://www.sec.gov/Archives/edgar/data/1318605/000110465926053166/tm2611837d1_10ka.htm,200,691583,2386fe62e095a0058b77e05205932a9cfc5dfbe4bffc9fdf2d1abfe7f6ee8513,2026-12-25T07:53:50.573066+00:00,FETCHED
+Q1-2026.htm,https://www.sec.gov/Archives/edgar/data/1318605/000162828026026673/tsla-20260331.htm,200,1240871,875db18c61acb733ea690c5745cecea2e3934ae32f1f234b5d37785e4df21b93,2026-12-25T07:54:10.845450+00:00,FETCHED
+Q2-2026.htm,https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm,200,1573435,ab6653b27cc0ba4218fc32778ce58a6094492d1cd8209a4012eea0d965c14423,2026-12-25T07:54:10.511852+00:00,FETCHED
+Q3-2026.htm,https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm,200,1605251,6533e87f83d73504feb06c4cd1642fd191f8d30f0aa72a8d7be241965b9f120e,2026-12-25T07:54:11.028145+00:00,FETCHED
+Q3-2026-deck.pdf,https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf,200,6497200,aa54399a30a20b7685f9a5369cf4b601d5b2919c45f5d524eb7528b21be097af,2026-12-25T07:54:12.256614+00:00,FETCHED
+Q2-2026-deck.pdf,https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf,200,6672892,849aefed726f91e562ebb2eb2ee1774c7f09ecd591e2d1cd07d2a407ab64b76d,2026-12-25T07:54:31.148048+00:00,FETCHED
+Q3-2026-10Q.pdf,https://ir.tesla.com/_flysystem/s3/sec/000162828026066775/tsla-20260930-gen.pdf,200,2789080,8f7a0f1cfddc612ed565b986973e3b3bea17fcc96e6d0c0c375f20535727f751,2026-12-25T07:54:37.105636+00:00,FETCHED
+FY2025-ARS.pdf,https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf,200,3061426,8a21c068d00bf9ccfa0b21f7d8a54922b9bb6112bff9f7c57122d124c0713f22,2026-12-25T07:54:50.674269+00:00,FETCHED
+FirmFilings.zip,https://assets.pcaobus.org/firm-filings/FirmFilings.zip,200,13440189,535bd156e18627fc9acede2777c65f9282339610b725f1c81219ad0aa3048325,2026-12-24T23:31:46+00:00 (existing frozen snapshot),FETCHED
+Q3-production.html,https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments,,0,,2026-12-25T07:54:35.851433+00:00,Official page browser-viewed on Dec 25; direct original HTML download returned HTTP 403; no byte hash
+Q3-results.html,https://ir.tesla.com/press-release/tesla-releases-third-quarter-2026-financial-results,,0,,2026-12-25T07:54:36.262395+00:00,Official page browser-viewed on Dec 25; direct original HTML download returned HTTP 403; no byte hash
+IR-calendar.html,https://ir.tesla.com/,,0,,2026-12-25T07:54:36.082208+00:00,Official page browser-viewed on Dec 25; direct original HTML download returned HTTP 403; no byte hash

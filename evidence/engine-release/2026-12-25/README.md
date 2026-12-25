@@ -5,6 +5,10 @@ Release date: 25 December 2026.
 
 I present the recovered original SRBMPR chronological replay core and its independently verified historical-data boundary, together with source evidence and reproducible tests. The original replay code is preserved byte-for-byte; the read-only validation adapter is separate. This is a research release, not a fully recovered trading system.
 
+![SRBMPR — This is my engine landmark poster](SRBMPR-THIS-IS-MY-ENGINE-LANDMARK.png)
+
+[Download full-resolution poster](SRBMPR-THIS-IS-MY-ENGINE-LANDMARK.png). SHA-256: `fe310f365a0f4a9ea1244e46247635edb4bd2202771936f8cf9971ecd0b0f39a`.
+
 ## Verified historical data
 On the closed UTC day 24 December 2026, nine Binance Spot assets reconciled with original exchange source files. **2,799,386** aggregate trades; **12,942/12,942** active-minute and **375,003/375,003** active-second OHLCV and underlying trade-count matches. All 27 official archive checksums matched. Seven uninterrupted one-minute replays passed (10,080 closed candles, 10,073 next-candle transitions); ADA (15) and LINK (3) had genuine zero-trade minutes, so their uninterrupted replay tests were withheld. No artificial candles. Zero real strategy entries, no orders, no profit result.
 

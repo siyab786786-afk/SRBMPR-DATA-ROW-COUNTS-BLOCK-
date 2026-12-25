@@ -1,0 +1,13 @@
+filename,official_source_url,status,bytes,sha256
+CJEU-2024-judgment.pdf,https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62020CJ0465,Response is not a PDF,,
+European-Commission-2016-decision.pdf,https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32017D1283,Response is not a PDF,,
+General-Court-2020-judgment.pdf,https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A62016TJ0778,Response is not a PDF,,
+CJEU-2024-press-release.pdf,https://curia.europa.eu/site/upload/docs/application/pdf/2024-09/cp240133en.pdf,200,125650,571f919b607aa4bc8f988fe162d99d8d4a8025eb09e81ab823c93c225eea6591
+Ireland-escrow-audit.pdf,https://www.audit.gov.ie/media/g2dov2fj/26-winding-up-of-the-ireland-apple-escrow-fund.pdf,200,166230,33d38d98237e0a566ae5968d0cd42ba711d567cf0dd36706b038436dbc44db8e
+Apple-2024-8K.html,https://www.sec.gov/Archives/edgar/data/320193/000114036124040659/ef20035718_8k.htm,200,48845,ab576fb752216c92a6cf93a6a77e23280f08e45244e7d2714bf1e1f8bdad9abf
+Apple-2025-Q1-10Q.html,https://www.sec.gov/Archives/edgar/data/320193/000032019325000008/aapl-20241228.htm,200,732701,2b6d8326a6488bd791ec0a2636d8eae8a6a551a4da6ccecc0d4faed7c3a14b24
+Apple-logo-source.pdf,https://images.apple.com/certificateauthority/pdf/Apple_WWDR_CPS_v3.0.pdf,HTTP Error 403: Forbidden,,
+EY-logo-source.pdf,https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/technical/accountinglink/documents/cl-ntia-ai-06-12-2023.pdf,200,121438,9f11c671901c7f221abc1fa55bfbd2cc2f603a10feb628e899fd5e7bf20bfc00
+General-Court-2020-press-release.pdf,https://curia.europa.eu/jcms/upload/docs/application/pdf/2020-07/cp200090en.pdf,200,326520,9962f2ba641824cb8af1c40ad6163aab85a4623c64bcda4774857156053ccb55
+apple-logo-source.pdf,https://www.apple.com/newsroom/pdfs/Health-Report-July-2022.pdf,200,3183491,52bfccfb253c6ee451a3b1ddf4f0344512a576a0c0271008e8de2f9a1b172051
+apple-home.html,https://www.apple.com/,200,252026,4772e8bc7155f32c977ce4d788291a409925b74e08be4eee0d409192e723241d

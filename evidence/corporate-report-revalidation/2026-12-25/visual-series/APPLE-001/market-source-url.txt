@@ -1,0 +1,1 @@
+https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1725580800&period2=1726272000&interval=1d&events=history

@@ -1,0 +1,8 @@
+currency_unit,check,signed_formula,recomputed,reported,difference,status
+EURm,Escrow original deposit,13131+1154,14285,14285,0,MATCHED
+EURm,Remaining after third-country adjustments,14285-455,13830,13830,0,MATCHED
+EURm,Net investment fair value change,-172-253+881,456,456,0,MATCHED
+EURm,Available for treasury,13830-12677-42+456,1567,1567,0,MATCHED
+EURm,Final zero fund balance,1567-1567,0,0,0,MATCHED
+USDm,FY2024 net income,123485-29749,93736,93736,0,MATCHED
+USDm,Rounded US-charge bridge,15800-4800-823,10177,10200,-23,ROUNDING-CONSISTENT

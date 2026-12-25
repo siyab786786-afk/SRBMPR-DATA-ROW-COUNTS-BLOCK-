@@ -68,6 +68,7 @@ I will not present a simulated result as a real execution, a fabricated candle a
 - [Original exchange source manifest](evidence/2026-12-24/nine-replay/manifest-portable.json)
 - [Original historical replay source](src/app/research/ReplayEngine.ts)
 - [Verification boundary](src/app/research/VerifiedHistoricalReplay.ts)
+- [Android static-review receipt, exact APK hashes and signature-check scope](evidence/android-review-static-receipt.json). Original review APKs and raw tool logs are retained privately: the public receipt records the checks, but does not by itself permit independent reproduction. Private storage totals describe the 09:06 UTC archive snapshot, not a public dataset.
 - [Public reproducibility challenge and comments](https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/issues/5)
 
 Original internal replay integration and nine-asset review are recorded as PR #8 and PR #9 in the owner's private development repository. The recovered SRBMPR120 mining source is preserved separately (Git blob `f0ff4570f2e5b56142997aa977fa184133d1bacf`, SHA-256 `0e095b839dc329e5255e0774c366b244923dce6c0dd9302b601abd2fe5354980`); the original contains account configuration and is not republished publicly. Mining execution and accepted shares have not been established by this release. Private archive contents remain private.

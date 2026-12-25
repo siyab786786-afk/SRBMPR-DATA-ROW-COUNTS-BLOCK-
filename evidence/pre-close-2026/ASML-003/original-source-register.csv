@@ -1,0 +1,34 @@
+filename,url,http_status,bytes,sha256,captured_utc,status
+FY2023.xlsx,https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/Financial_Report.xlsx,200,256677,58e205fc49f8ccb1a8f979554ba11336dff3e31a247ef8bfe4ae13bb9a6ec1d9,2026-12-25T08:00:18.308101+00:00,FETCHED
+FY2024.xlsx,https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/Financial_Report.xlsx,200,265076,727b7e8f3ef5289e895f54236a9934d95ce41ef2220ee7196d282b1a2cafecd7,2026-12-25T08:00:18.478607+00:00,FETCHED
+FY2025.xlsx,https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/Financial_Report.xlsx,,0,,2026-12-25T08:00:27.727271+00:00,HTTP Error 404: Not Found
+Q1-2026-6K.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/form6-kquarterlyfilings.htm,200,11295,eef72989a964148a6cd9ee69bbf9d4a2f8d10c372c74f053bc7fe641b963e4e5,2026-12-25T08:00:17.864755+00:00,FETCHED
+Q2-2026-6K.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm,200,11524,591393cbca459cd220c7fed148944a660ce5bece395c5bce69213d66fc26d80c,2026-12-25T08:00:27.753544+00:00,FETCHED
+Q3-2026-6K.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm,200,11273,89984b0826961fe78d3fd2d9918b7863ec59b055c396715d8e459b8b5fc8b0ec,2026-12-25T08:00:27.810042+00:00,FETCHED
+Q3-statements.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/financial_statementsxusx.htm,200,28222,6e1f90e92613673602d0b03f1fde94a5bc707d2d677e161deddca1261d6b6eb3,2026-12-25T08:00:27.840158+00:00,FETCHED
+IR-quarterly.html,https://investor.asml.com/quarterly-results,,0,,2026-12-25T08:00:52.246699+00:00,HTTP Error 403: Forbidden
+IR-annual.html,https://investor.asml.com/annual-reports,,0,,2026-12-25T08:00:52.250262+00:00,HTTP Error 403: Forbidden
+IR-2025-downloads.html,https://investor.asml.com/annual-reports/2025/downloads,,0,,2026-12-25T08:00:52.253211+00:00,HTTP Error 403: Forbidden
+IR-calendar.html,https://investor.asml.com/events/event-details/q4-and-full-year-2026-financial-results,,0,,2026-12-25T08:00:52.466176+00:00,HTTP Error 403: Forbidden
+Q3-release.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/pressreleasefinancialresul.htm,200,41665,0bfccec4a7d2b8e08cecaad69af95e70f1c8177be762bae089e1f36474cc2fc8,2026-12-25T08:01:07.212131+00:00,FETCHED
+Q3-deck.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/a2026_10x14xpresentation.htm,200,20788,489da3fef897a96438ce369148b9ffcbbb507da9175ac70052f7f00e280d3cc7,2026-12-25T08:01:07.309720+00:00,FETCHED
+Q1-statements.pdf,https://ourbrand.asml.com/asset/3f4235e1-ad38-4af8-a39b-de0d39cb71d1/Financial-statements-US-GAAP-Q1-2026.pdf,200,11548785,2ae13ad34e9044295a2b766d0985f00981f0766fe7e55f5120ffbf3cdd483e2a,2026-12-25T08:01:38.915647+00:00,FETCHED
+IFRS-2026-interim.pdf,https://ourbrand.asml.com/asset/468514ab-2a25-42be-a284-1560ebebcb6a/Statutory-Interim-Report-2026.pd,200,8436241,614ec1d1397ff11dab7b2618af8e4e485f140d75ae27f947e4dd118b3ff23ccb,2026-12-25T08:01:56.697200+00:00,FETCHED
+FY2025-annual-USGAAP.pdf,https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-us-gaap.pdf,200,23928741,add58be9d9822ca12584b63c55c089b36e1ae5bf7a1825ebf1d1572628f2c52c,2026-12-25T08:01:47.665150+00:00,FETCHED
+Q1-statements.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026025147/financialstatementsusgaa.htm,200,26320,fc59cb3c347cf22e1ec47c245e8f5c057b334b7733a0d25e33e00a899a05e594,2026-12-25T08:01:56.926106+00:00,FETCHED
+Q2-statements.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/financialstatementsusgaa.htm,200,27618,60b17754dab9bde472e1501d057eaaf475dea01b57b7bb65ec078baaf55eac9e,2026-12-25T08:01:57.012599+00:00,FETCHED
+FY2025-USGAAP.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm,200,24864727,06f573253ec48e62361b131639e0df1d0db8ba21e48d30e3809a3e0f3dba8f25,2026-12-25T08:02:16.814303+00:00,FETCHED
+FY2025-IFRS.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm,200,1547405,5ab7885465500a60e2e2724d96c289e1bd3d995e2c4414fddc5eb0a505ac9c1b,2026-12-25T08:01:57.862589+00:00,FETCHED
+IFRS-2026-interim.htm,https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/statutoryinterimreport20.htm,200,76249,b281fd1a462bf135372e1eb0f8167bc5d6dab470eef3f01d5e588c6f8fbc425b,2026-12-25T08:02:12.545699+00:00,FETCHED
+FY2025-performance.pdf,https://ourbrand.asml.com/m/419103cb23dfeaa4/original/asml-2025-annual-report-financial-performance-section.pdf,200,1419607,d7fc13057b07fb2b0288f6e26e0ca6814cf1f5681895e6405eb17cac8d82486c,2026-12-25T08:02:17.087333+00:00,FETCHED
+Q2-statements.pdf,https://ourbrand.asml.com/asset/ffeb8813-403b-49df-83c0-01aae7533dd6/Financial-statements-US-GAAP-Q2-2026.pdf,200,1364488,71717aab1e6c76eaac0eb64d2c54f02954d0e162429d4f3b7fca4e188375cf3f,2026-12-25T08:02:17.107064+00:00,FETCHED
+Q3-statements.pdf,https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/14/cpr01_notified_Financial%20statements%20US%20GAAP%20Q3%202026.pdf,200,1369295,562ba8423b4cdb74f48c0d033f9c1571c314f525f252cffce245ad532b03e2a9,2026-12-25T08:02:26.771457+00:00,FETCHED
+Q1-2026.xlsx,https://investor.asml.com/static-files/bef145c2-f33b-4e2a-828d-4d38bb920826,,0,,2026-12-25T08:00:55.774089+00:00,HTTP Error 403: Forbidden
+Q2-2026.xlsx,https://investor.asml.com/static-files/f7ce70d5-2b1d-489d-86e4-91db577e5ef9,,0,,2026-12-25T08:00:55.973567+00:00,HTTP Error 403: Forbidden
+Q3-2026.xlsx,https://investor.asml.com/static-files/78b1af6f-9c6e-4e5c-b229-a418251687ff,,0,,2026-12-25T08:00:55.748489+00:00,HTTP Error 403: Forbidden
+FY2025-company-USGAAP.xlsx,https://investor.asml.com/static-files/44be5624-ef6d-4d81-8086-f47d9c4e2e2f,,0,,2026-12-25T08:00:55.684578+00:00,HTTP Error 403: Forbidden
+FY2025-IFRS.xlsx,https://investor.asml.com/static-files/974a1693-a889-4fe6-8d79-f645f061cad6,,0,,2026-12-25T08:01:40.283911+00:00,HTTP Error 403: Forbidden
+asml-logo.jpg,https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/logo6k.jpg,200,5609,681c4370064d77bb20e1c3b9701416c74dfc4ab53c2d1aac9b04f50cd23a68ad,2026-12-25T08:01:11.301010+00:00,FETCHED
+FY2023-USGAAP.htm,https://www.sec.gov/Archives/edgar/data/937966/000093796624000008/asml-20231231.htm,200,26442818,f1102dce43cf1d4890a5786ab800893ed1036fa71c28f5f87abbe37f76c4d03b,2026-12-25T08:04:10.674373+00:00,FETCHED
+FY2024-USGAAP.htm,https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm,200,33866013,170040b1384171e1638260e26d1a6603f1971550e2045a6c2ba93d7bd1a09f58,2026-12-25T08:04:11.418439+00:00,FETCHED
+PCAOB-FirmFilings.zip,https://assets.pcaobus.org/firm-filings/FirmFilings.zip,200,13440189,535bd156e18627fc9acede2777c65f9282339610b725f1c81219ad0aa3048325,2026-12-24T23:31:46Z,FETCHED from previously captured official source

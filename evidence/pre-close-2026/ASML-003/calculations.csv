@@ -1,0 +1,268 @@
+basis,period,test,formula,calculated_EURm,reported_EURm,delta_EURm,rounding_bound_EURm,result
+IFRS,6M2025,sales,system + service,15433.2,15433.2,0.0,0.15,EXACT
+IFRS,6M2025,gross,sales + cost,8223.4,8223.4,0.0,0.15,EXACT
+IFRS,6M2025,operating,gross + rd + sga,5875.8,5875.8,0.0,0.20,EXACT
+IFRS,6M2025,pretax,operating + financeincome + financecost,5949.8,5949.8,0.0,0.20,EXACT
+IFRS,6M2025,aftertax,pretax + tax,4909.4,4909.4,0.0,0.15,EXACT
+IFRS,6M2025,net,aftertax + equityprofit,5031.2,5031.2,0.0,0.15,EXACT
+IFRS,6M2026,sales,system + service,18093.4,18093.4,0.0,0.15,EXACT
+IFRS,6M2026,gross,sales + cost,9205.4,9205.4,0.0,0.15,EXACT
+IFRS,6M2026,operating,gross + rd + sga,6124.5,6124.5,0.0,0.20,EXACT
+IFRS,6M2026,pretax,operating + financeincome + financecost,6195.4,6195.4,0.0,0.20,EXACT
+IFRS,6M2026,aftertax,pretax + tax,5090.0,5090,0.0,0.15,EXACT
+IFRS,6M2026,net,aftertax + equityprofit,5235.7,5235.7,0.0,0.15,EXACT
+IFRS,FY2023,sales,system + service,27558.5,27558.5,0.0,0.15,EXACT
+IFRS,FY2023,gross,sales + cost,13774.4,13774.4,0.0,0.15,EXACT
+IFRS,FY2023,operating,gross + rd + sga,9511.9,9511.9,0.0,0.20,EXACT
+IFRS,FY2023,pretax,operating + financeincome + financecost,9553.1,9553.1,0.0,0.20,EXACT
+IFRS,FY2023,aftertax,pretax + tax,7923.9,7923.9,0.0,0.15,EXACT
+IFRS,FY2023,net,aftertax + equityprofit,8115.2,8115.2,0.0,0.15,EXACT
+IFRS,FY2024,sales,system + service,28262.9,28262.9,0.0,0.15,EXACT
+IFRS,FY2024,gross,sales + cost,14283.8,14283.8,0.0,0.15,EXACT
+IFRS,FY2024,operating,gross + rd + sga,9937.1,9937.1,0.0,0.20,EXACT
+IFRS,FY2024,pretax,operating + financeincome + financecost,9956.9,9956.9,0.0,0.20,EXACT
+IFRS,FY2024,aftertax,pretax + tax,8139.2,8139.2,0.0,0.15,EXACT
+IFRS,FY2024,net,aftertax + equityprofit,8349.0,8349.0,0.0,0.15,EXACT
+IFRS,FY2025,sales,system + service,32667.3,32667.3,0.0,0.15,EXACT
+IFRS,FY2025,gross,sales + cost,16931.4,16931.4,0.0,0.15,EXACT
+IFRS,FY2025,operating,gross + rd + sga,12054.0,12054,0.0,0.20,EXACT
+IFRS,FY2025,pretax,operating + financeincome + financecost,12158.7,12158.7,0.0,0.20,EXACT
+IFRS,FY2025,aftertax,pretax + tax,9996.3,9996.3,0.0,0.15,EXACT
+IFRS,FY2025,net,aftertax + equityprofit,10213.0,10213,0.0,0.15,EXACT
+US GAAP,6M2025,sales,system + service,15433.2,15433.2,0.0,0.15,EXACT
+US GAAP,6M2025,gross,sales + cost,8309.2,8309.2,0.0,0.15,EXACT
+US GAAP,6M2025,operating,gross + rd + sga,5402.0,5402.0,0.0,0.20,EXACT
+US GAAP,6M2025,pretax,operating + interest,5476.0,5476.0,0.0,0.15,EXACT
+US GAAP,6M2025,aftertax,pretax + tax,4523.5,4523.5,0.0,0.15,EXACT
+US GAAP,6M2025,net,aftertax + equityprofit,4645.3,4645.3,0.0,0.15,EXACT
+US GAAP,6M2025,flow,cfo + cfi + cff,-5469.8,-5469.8,0.0,0.20,EXACT
+US GAAP,6M2025,cashchange,flow + fx,-5492.4,-5492.4,0.0,0.15,EXACT
+US GAAP,6M2025,cashend,cashstart + cashchange,7243.5,7243.5,0.0,0.15,EXACT
+US GAAP,6M2026,sales,system + service,18093.4,18093.4,0.0,0.15,EXACT
+US GAAP,6M2026,gross,sales + cost,9680.4,9680.4,0.0,0.15,EXACT
+US GAAP,6M2026,operating,gross + rd + sga,6613.9,6613.9,0.0,0.20,EXACT
+US GAAP,6M2026,pretax,operating + interest,6684.8,6684.8,0.0,0.15,EXACT
+US GAAP,6M2026,aftertax,pretax + tax,5528.6,5528.6,0.0,0.15,EXACT
+US GAAP,6M2026,net,aftertax + equityprofit,5674.3,5674.3,0.0,0.15,EXACT
+US GAAP,6M2026,flow,cfo + cfi + cff,-6251.0,-6251.0,0.0,0.20,EXACT
+US GAAP,6M2026,cashchange,flow + fx,-6244.1,-6244.1,0.0,0.15,EXACT
+US GAAP,6M2026,cashend,cashstart + cashchange,6671.9,6671.9,0.0,0.15,EXACT
+US GAAP,9M2025,sales,system + service,22949.2,22949.2,0.0,0.15,EXACT
+US GAAP,9M2025,gross,sales + cost,12189.5,12189.5,0.0,0.15,EXACT
+US GAAP,9M2025,operating,gross + rd + sga,7870.5,7870.5,0.0,0.20,EXACT
+US GAAP,9M2025,pretax,operating + interest + gain,7963.8,7963.8,0.0,0.20,EXACT
+US GAAP,9M2025,aftertax,pretax + tax,6569.1,6569.1,0.0,0.15,EXACT
+US GAAP,9M2025,net,aftertax + equityprofit,6769.8,6769.8,0.0,0.15,EXACT
+US GAAP,9M2025,flow,cfo + cfi + cff,-7580.5,-7580.5,0.0,0.20,EXACT
+US GAAP,9M2025,cashchange,flow + fx,-7609.4,-7609.4,0.0,0.15,EXACT
+US GAAP,9M2025,cashend,cashstart + cashchange,5126.5,5126.5,0.0,0.15,EXACT
+US GAAP,9M2026,sales,system + service,29755.4,29755.4,0.0,0.15,EXACT
+US GAAP,9M2026,gross,sales + cost,16380.3,16380.3,0.0,0.15,EXACT
+US GAAP,9M2026,operating,gross + rd + sga,11786.8,11786.8,0.0,0.20,EXACT
+US GAAP,9M2026,pretax,operating + interest + gain,12435.5,12435.5,0.0,0.20,EXACT
+US GAAP,9M2026,aftertax,pretax + tax,10354.3,10354.3,0.0,0.15,EXACT
+US GAAP,9M2026,net,aftertax + equityprofit,10634.7,10634.7,0.0,0.15,EXACT
+US GAAP,9M2026,flow,cfo + cfi + cff,-4895.8,-4895.8,0.0,0.20,EXACT
+US GAAP,9M2026,cashchange,flow + fx,-4885.1,-4885.1,0.0,0.15,EXACT
+US GAAP,9M2026,cashend,cashstart + cashchange,8030.9,8030.9,0.0,0.15,EXACT
+US GAAP,FY2023,sales,system + service,27558.5,27558.5,0.0,0.15,EXACT
+US GAAP,FY2023,gross,sales + cost,14136.1,14136.1,0.0,0.15,EXACT
+US GAAP,FY2023,operating,gross + rd + sga,9042.3,9042.3,0.0,0.20,EXACT
+US GAAP,FY2023,pretax,operating + interest,9083.5,9083.5,0.0,0.15,EXACT
+US GAAP,FY2023,aftertax,pretax + tax,7647.7,7647.7,0.0,0.15,EXACT
+US GAAP,FY2023,net,aftertax + equityprofit,7839.0,7839,0.0,0.15,EXACT
+US GAAP,FY2023,assets,currentassets + noncurrentassets,39957.5,39957.5,0.0,0.15,EXACT
+US GAAP,FY2023,liab,currentliab + noncurrentliab,26505.1,26505.1,0.0,0.15,EXACT
+US GAAP,FY2023,liabequity,liab + equity,39957.5,39957.5,0.0,0.15,EXACT
+US GAAP,FY2023,assets,liabequity,39957.5,39957.5,0.0,0.10,EXACT
+US GAAP,FY2023,flow,cfo + cfi + cff,-249.8,-249.8,0.0,0.20,EXACT
+US GAAP,FY2023,cashchange,flow + fx,-263.6,-263.6,0.0,0.15,EXACT
+US GAAP,FY2023,cashend,cashstart + cashchange,7004.7,7004.7,0.0,0.15,EXACT
+US GAAP,FY2024,sales,system + service,28262.9,28262.9,0.0,0.15,EXACT
+US GAAP,FY2024,gross,sales + cost,14492.0,14492,0.0,0.15,EXACT
+US GAAP,FY2024,operating,gross + rd + sga,9022.6,9022.6,0.0,0.20,EXACT
+US GAAP,FY2024,pretax,operating + interest,9042.4,9042.4,0.0,0.15,EXACT
+US GAAP,FY2024,aftertax,pretax + tax,7361.8,7361.8,0.0,0.15,EXACT
+US GAAP,FY2024,net,aftertax + equityprofit,7571.6,7571.6,0.0,0.15,EXACT
+US GAAP,FY2024,assets,currentassets + noncurrentassets,48589.6,48589.6,0.0,0.15,EXACT
+US GAAP,FY2024,liab,currentliab + noncurrentliab,30112.8,30112.8,0.0,0.15,EXACT
+US GAAP,FY2024,liabequity,liab + equity,48589.6,48589.6,0.0,0.15,EXACT
+US GAAP,FY2024,assets,liabequity,48589.6,48589.6,0.0,0.10,EXACT
+US GAAP,FY2024,flow,cfo + cfi + cff,5724.8,5724.8,0.0,0.20,EXACT
+US GAAP,FY2024,cashchange,flow + fx,5731.2,5731.2,0.0,0.15,EXACT
+US GAAP,FY2024,cashend,cashstart + cashchange,12735.9,12735.9,0.0,0.15,EXACT
+US GAAP,FY2025,sales,system + service,32667.3,32667.3,0.0,0.15,EXACT
+US GAAP,FY2025,gross,sales + cost,17258.0,17258.0,0.0,0.15,EXACT
+US GAAP,FY2025,operating,gross + rd + sga,11301.4,11301.4,0.0,0.20,EXACT
+US GAAP,FY2025,pretax,operating + interest,11406.1,11406.1,0.0,0.15,EXACT
+US GAAP,FY2025,aftertax,pretax + tax,9392.7,9392.7,0.0,0.15,EXACT
+US GAAP,FY2025,net,aftertax + equityprofit,9609.4,9609.4,0.0,0.15,EXACT
+US GAAP,FY2025,assets,currentassets + noncurrentassets,50566.6,50566.6,0.0,0.15,EXACT
+US GAAP,FY2025,liab,currentliab + noncurrentliab,30954.4,30954.4,0.0,0.15,EXACT
+US GAAP,FY2025,liabequity,liab + equity,50566.6,50566.6,0.0,0.15,EXACT
+US GAAP,FY2025,assets,liabequity,50566.6,50566.6,0.0,0.10,EXACT
+US GAAP,FY2025,flow,cfo + cfi + cff,210.2,210.2,0.0,0.20,EXACT
+US GAAP,FY2025,cashchange,flow + fx,180.1,180.1,0.0,0.15,EXACT
+US GAAP,FY2025,cashend,cashstart + cashchange,12916.0,12916,0.0,0.15,EXACT
+US GAAP,Q12025,sales,system + service,7741.5,7741.5,0.0,0.15,EXACT
+US GAAP,Q12025,gross,sales + cost,4179.7,4179.7,0.0,0.15,EXACT
+US GAAP,Q12025,operating,gross + rd + sga,2737.9,2737.9,0.0,0.20,EXACT
+US GAAP,Q12025,pretax,operating + interest,2787.1,2787.1,0.0,0.15,EXACT
+US GAAP,Q12025,aftertax,pretax + tax,2322.0,2322.0,0.0,0.15,EXACT
+US GAAP,Q12025,net,aftertax + equityprofit,2355.0,2355.0,0.0,0.15,EXACT
+US GAAP,Q12025,flow,cfo + cfi + cff,-3625.7,-3625.7,0.0,0.20,EXACT
+US GAAP,Q12025,cashchange,flow + fx,-3637.5,-3637.5,0.0,0.15,EXACT
+US GAAP,Q12025,cashend,cashstart + cashchange,9098.4,9098.4,0.0,0.15,EXACT
+US GAAP,Q12026,sales,system + service,8766.9,8766.9,0.0,0.15,EXACT
+US GAAP,Q12026,gross,sales + cost,4645.0,4645.0,0.0,0.15,EXACT
+US GAAP,Q12026,operating,gross + rd + sga,3157.8,3157.8,0.0,0.20,EXACT
+US GAAP,Q12026,pretax,operating + interest,3198.7,3198.7,0.0,0.15,EXACT
+US GAAP,Q12026,aftertax,pretax + tax,2652.1,2652.1,0.0,0.15,EXACT
+US GAAP,Q12026,net,aftertax + equityprofit,2756.7,2756.7,0.0,0.15,EXACT
+US GAAP,Q12026,assets,currentassets + noncurrentassets,48060.5,48060.5,0.0,0.15,EXACT
+US GAAP,Q12026,liab,currentliab + noncurrentliab,27231.0,27231.0,0.0,0.15,EXACT
+US GAAP,Q12026,liabequity,liab + equity,48060.5,48060.5,0.0,0.15,EXACT
+US GAAP,Q12026,assets,liabequity,48060.5,48060.5,0.0,0.10,EXACT
+US GAAP,Q12026,flow,cfo + cfi + cff,-4948.1,-4948.1,0.0,0.20,EXACT
+US GAAP,Q12026,cashchange,flow + fx,-4945.6,-4945.6,0.0,0.15,EXACT
+US GAAP,Q12026,cashend,cashstart + cashchange,7970.4,7970.4,0.0,0.15,EXACT
+US GAAP,Q22025,sales,system + service,7691.7,7691.7,0.0,0.15,EXACT
+US GAAP,Q22025,gross,sales + cost,4129.5,4129.5,0.0,0.15,EXACT
+US GAAP,Q22025,operating,gross + rd + sga,2664.1,2664.1,0.0,0.20,EXACT
+US GAAP,Q22025,pretax,operating + interest,2688.9,2688.9,0.0,0.15,EXACT
+US GAAP,Q22025,aftertax,pretax + tax,2201.5,2201.5,0.0,0.15,EXACT
+US GAAP,Q22025,net,aftertax + equityprofit,2290.3,2290.3,0.0,0.15,EXACT
+US GAAP,Q22025,flow,cfo + cfi + cff,-1844.1,-1844.1,0.0,0.20,EXACT
+US GAAP,Q22025,cashchange,flow + fx,-1854.9,-1854.9,0.0,0.15,EXACT
+US GAAP,Q22025,cashend,cashstart + cashchange,7243.5,7243.5,0.0,0.15,EXACT
+US GAAP,Q22026,sales,system + service,9326.5,9326.5,0.0,0.15,EXACT
+US GAAP,Q22026,gross,sales + cost,5035.4,5035.4,0.0,0.15,EXACT
+US GAAP,Q22026,operating,gross + rd + sga,3456.1,3456.1,0.0,0.20,EXACT
+US GAAP,Q22026,pretax,operating + interest,3486.1,3486.1,0.0,0.15,EXACT
+US GAAP,Q22026,aftertax,pretax + tax,2876.5,2876.5,0.0,0.15,EXACT
+US GAAP,Q22026,net,aftertax + equityprofit,2917.6,2917.6,0.0,0.15,EXACT
+US GAAP,Q22026,assets,currentassets + noncurrentassets,50214.8,50214.8,0.0,0.15,EXACT
+US GAAP,Q22026,liab,currentliab + noncurrentliab,28389.4,28389.4,0.0,0.15,EXACT
+US GAAP,Q22026,liabequity,liab + equity,50214.8,50214.8,0.0,0.15,EXACT
+US GAAP,Q22026,assets,liabequity,50214.8,50214.8,0.0,0.10,EXACT
+US GAAP,Q22026,flow,cfo + cfi + cff,-1302.9,-1302.9,0.0,0.20,EXACT
+US GAAP,Q22026,cashchange,flow + fx,-1298.5,-1298.5,0.0,0.15,EXACT
+US GAAP,Q22026,cashend,cashstart + cashchange,6671.9,6671.9,0.0,0.15,EXACT
+US GAAP,Q32025,sales,system + service,7516.0,7516.0,0.0,0.15,EXACT
+US GAAP,Q32025,gross,sales + cost,3880.3,3880.3,0.0,0.15,EXACT
+US GAAP,Q32025,operating,gross + rd + sga,2468.4,2468.4,0.0,0.20,EXACT
+US GAAP,Q32025,pretax,operating + interest + gain,2487.8,2487.8,0.0,0.20,EXACT
+US GAAP,Q32025,aftertax,pretax + tax,2045.6,2045.6,0.0,0.15,EXACT
+US GAAP,Q32025,net,aftertax + equityprofit,2124.5,2124.5,0.0,0.15,EXACT
+US GAAP,Q32025,flow,cfo + cfi + cff,-2110.7,-2110.7,0.0,0.20,EXACT
+US GAAP,Q32025,cashchange,flow + fx,-2117.0,-2117.0,0.0,0.15,EXACT
+US GAAP,Q32025,cashend,cashstart + cashchange,5126.5,5126.5,0.0,0.15,EXACT
+US GAAP,Q32026,sales,system + service,11662.0,11662.0,0.0,0.15,EXACT
+US GAAP,Q32026,gross,sales + cost,6699.8,6699.8,0.0,0.15,EXACT
+US GAAP,Q32026,operating,gross + rd + sga,5172.8,5172.8,0.0,0.20,EXACT
+US GAAP,Q32026,pretax,operating + interest + gain,5750.7,5750.7,0.0,0.20,EXACT
+US GAAP,Q32026,aftertax,pretax + tax,4825.7,4825.7,0.0,0.15,EXACT
+US GAAP,Q32026,net,aftertax + equityprofit,4960.4,4960.4,0.0,0.15,EXACT
+US GAAP,Q32026,assets,currentassets + noncurrentassets,58981.2,58981.2,0.0,0.15,EXACT
+US GAAP,Q32026,liab,currentliab + noncurrentliab,36917.3,36917.3,0.0,0.15,EXACT
+US GAAP,Q32026,liabequity,liab + equity,58981.2,58981.2,0.0,0.15,EXACT
+US GAAP,Q32026,assets,liabequity,58981.2,58981.2,0.0,0.10,EXACT
+US GAAP,Q32026,flow,cfo + cfi + cff,1355.2,1355.2,0.0,0.20,EXACT
+US GAAP,Q32026,cashchange,flow + fx,1359.0,1359.0,0.0,0.15,EXACT
+US GAAP,Q32026,cashend,cashstart + cashchange,8030.9,8030.9,0.0,0.15,EXACT
+US GAAP,6M2025,aftertax quarter sum,Q12025.aftertax + Q22025.aftertax,4523.5,4523.5,0.0,0.15,EXACT
+US GAAP,6M2025,cashchange quarter sum,Q12025.cashchange + Q22025.cashchange,-5492.4,-5492.4,0.0,0.15,EXACT
+US GAAP,6M2025,cff quarter sum,Q12025.cff + Q22025.cff,-5315.2,-5315.2,0.0,0.15,EXACT
+US GAAP,6M2025,cfi quarter sum,Q12025.cfi + Q22025.cfi,-843.7,-843.7,0.0,0.15,EXACT
+US GAAP,6M2025,cfo quarter sum,Q12025.cfo + Q22025.cfo,689.1,689.1,0.0,0.15,EXACT
+US GAAP,6M2025,cost quarter sum,Q12025.cost + Q22025.cost,-7124.0,-7124.0,0.0,0.15,EXACT
+US GAAP,6M2025,dividend quarter sum,Q12025.dividend + Q22025.dividend,-1311.6,-1311.6,0.0,0.15,EXACT
+US GAAP,6M2025,equityprofit quarter sum,Q12025.equityprofit + Q22025.equityprofit,121.8,121.8,0.0,0.15,EXACT
+US GAAP,6M2025,flow quarter sum,Q12025.flow + Q22025.flow,-5469.8,-5469.8,0.0,0.15,EXACT
+US GAAP,6M2025,fx quarter sum,Q12025.fx + Q22025.fx,-22.6,-22.6,0.0,0.15,EXACT
+US GAAP,6M2025,gross quarter sum,Q12025.gross + Q22025.gross,8309.2,8309.2,0.0,0.15,EXACT
+US GAAP,6M2025,intangible quarter sum,Q12025.intangible + Q22025.intangible,-15.6,-15.6,0.0,0.15,EXACT
+US GAAP,6M2025,interest quarter sum,Q12025.interest + Q22025.interest,74.0,74.0,0.0,0.15,EXACT
+US GAAP,6M2025,net quarter sum,Q12025.net + Q22025.net,4645.3,4645.3,0.0,0.15,EXACT
+US GAAP,6M2025,operating quarter sum,Q12025.operating + Q22025.operating,5402.0,5402.0,0.0,0.15,EXACT
+US GAAP,6M2025,ppe quarter sum,Q12025.ppe + Q22025.ppe,-829.8,-829.8,0.0,0.15,EXACT
+US GAAP,6M2025,pretax quarter sum,Q12025.pretax + Q22025.pretax,5476.0,5476.0,0.0,0.15,EXACT
+US GAAP,6M2025,rd quarter sum,Q12025.rd + Q22025.rd,-2327.8,-2327.8,0.0,0.15,EXACT
+US GAAP,6M2025,repurchase quarter sum,Q12025.repurchase + Q22025.repurchase,-4077.8,-4077.8,0.0,0.15,EXACT
+US GAAP,6M2025,sales quarter sum,Q12025.sales + Q22025.sales,15433.2,15433.2,0.0,0.15,EXACT
+US GAAP,6M2025,service quarter sum,Q12025.service + Q22025.service,4096.7,4096.7,0.0,0.15,EXACT
+US GAAP,6M2025,sga quarter sum,Q12025.sga + Q22025.sga,-579.4,-579.4,0.0,0.15,EXACT
+US GAAP,6M2025,system quarter sum,Q12025.system + Q22025.system,11336.5,11336.5,0.0,0.15,EXACT
+US GAAP,6M2025,tax quarter sum,Q12025.tax + Q22025.tax,-952.5,-952.5,0.0,0.15,EXACT
+US GAAP,9M2025,aftertax quarter sum,Q12025.aftertax + Q22025.aftertax + Q32025.aftertax,6569.1,6569.1,0.0,0.20,EXACT
+US GAAP,9M2025,cashchange quarter sum,Q12025.cashchange + Q22025.cashchange + Q32025.cashchange,-7609.4,-7609.4,0.0,0.20,EXACT
+US GAAP,9M2025,cff quarter sum,Q12025.cff + Q22025.cff + Q32025.cff,-6057.2,-6057.2,0.0,0.20,EXACT
+US GAAP,9M2025,cfi quarter sum,Q12025.cfi + Q22025.cfi + Q32025.cfi,-2771.5,-2771.5,0.0,0.20,EXACT
+US GAAP,9M2025,cfo quarter sum,Q12025.cfo + Q22025.cfo + Q32025.cfo,1248.2,1248.2,0.0,0.20,EXACT
+US GAAP,9M2025,cost quarter sum,Q12025.cost + Q22025.cost + Q32025.cost,-10759.7,-10759.7,0.0,0.20,EXACT
+US GAAP,9M2025,dividend quarter sum,Q12025.dividend + Q22025.dividend + Q32025.dividend,-1931.2,-1931.2,0.0,0.20,EXACT
+US GAAP,9M2025,equityprofit quarter sum,Q12025.equityprofit + Q22025.equityprofit + Q32025.equityprofit,200.7,200.7,0.0,0.20,EXACT
+US GAAP,9M2025,flow quarter sum,Q12025.flow + Q22025.flow + Q32025.flow,-7580.5,-7580.5,0.0,0.20,EXACT
+US GAAP,9M2025,fx quarter sum,Q12025.fx + Q22025.fx + Q32025.fx,-28.9,-28.9,0.0,0.20,EXACT
+US GAAP,9M2025,gross quarter sum,Q12025.gross + Q22025.gross + Q32025.gross,12189.5,12189.5,0.0,0.20,EXACT
+US GAAP,9M2025,intangible quarter sum,Q12025.intangible + Q22025.intangible + Q32025.intangible,-35.1,-35.1,0.0,0.20,EXACT
+US GAAP,9M2025,interest quarter sum,Q12025.interest + Q22025.interest + Q32025.interest,93.4,93.3,0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2025,net quarter sum,Q12025.net + Q22025.net + Q32025.net,6769.8,6769.8,0.0,0.20,EXACT
+US GAAP,9M2025,operating quarter sum,Q12025.operating + Q22025.operating + Q32025.operating,7870.4,7870.5,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2025,ppe quarter sum,Q12025.ppe + Q22025.ppe + Q32025.ppe,-1125.7,-1125.7,0.0,0.20,EXACT
+US GAAP,9M2025,pretax quarter sum,Q12025.pretax + Q22025.pretax + Q32025.pretax,7963.8,7963.8,0.0,0.20,EXACT
+US GAAP,9M2025,rd quarter sum,Q12025.rd + Q22025.rd + Q32025.rd,-3436.5,-3436.5,0.0,0.20,EXACT
+US GAAP,9M2025,repurchase quarter sum,Q12025.repurchase + Q22025.repurchase + Q32025.repurchase,-4250.0,-4250.0,0.0,0.20,EXACT
+US GAAP,9M2025,sales quarter sum,Q12025.sales + Q22025.sales + Q32025.sales,22949.2,22949.2,0.0,0.20,EXACT
+US GAAP,9M2025,service quarter sum,Q12025.service + Q22025.service + Q32025.service,6058.9,6058.9,0.0,0.20,EXACT
+US GAAP,9M2025,sga quarter sum,Q12025.sga + Q22025.sga + Q32025.sga,-882.6,-882.5,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2025,system quarter sum,Q12025.system + Q22025.system + Q32025.system,16890.3,16890.3,0.0,0.20,EXACT
+US GAAP,9M2025,tax quarter sum,Q12025.tax + Q22025.tax + Q32025.tax,-1394.7,-1394.7,0.0,0.20,EXACT
+US GAAP,6M2026,aftertax quarter sum,Q12026.aftertax + Q22026.aftertax,5528.6,5528.6,0.0,0.15,EXACT
+US GAAP,6M2026,cashchange quarter sum,Q12026.cashchange + Q22026.cashchange,-6244.1,-6244.1,0.0,0.15,EXACT
+US GAAP,6M2026,cff quarter sum,Q12026.cff + Q22026.cff,-4354.5,-4354.5,0.0,0.15,EXACT
+US GAAP,6M2026,cfi quarter sum,Q12026.cfi + Q22026.cfi,-1413.9,-1414.0,0.1,0.15,ROUNDING-CONSISTENT
+US GAAP,6M2026,cfo quarter sum,Q12026.cfo + Q22026.cfo,-482.6,-482.5,-0.1,0.15,ROUNDING-CONSISTENT
+US GAAP,6M2026,cost quarter sum,Q12026.cost + Q22026.cost,-8413.0,-8413.0,0.0,0.15,EXACT
+US GAAP,6M2026,dividend quarter sum,Q12026.dividend + Q22026.dividend,-1655.5,-1655.5,0.0,0.15,EXACT
+US GAAP,6M2026,equityprofit quarter sum,Q12026.equityprofit + Q22026.equityprofit,145.7,145.7,0.0,0.15,EXACT
+US GAAP,6M2026,flow quarter sum,Q12026.flow + Q22026.flow,-6251.0,-6251.0,0.0,0.15,EXACT
+US GAAP,6M2026,fx quarter sum,Q12026.fx + Q22026.fx,6.9,6.9,0.0,0.15,EXACT
+US GAAP,6M2026,gross quarter sum,Q12026.gross + Q22026.gross,9680.4,9680.4,0.0,0.15,EXACT
+US GAAP,6M2026,intangible quarter sum,Q12026.intangible + Q22026.intangible,-106.5,-106.6,0.1,0.15,ROUNDING-CONSISTENT
+US GAAP,6M2026,interest quarter sum,Q12026.interest + Q22026.interest,70.9,70.9,0.0,0.15,EXACT
+US GAAP,6M2026,net quarter sum,Q12026.net + Q22026.net,5674.3,5674.3,0.0,0.15,EXACT
+US GAAP,6M2026,operating quarter sum,Q12026.operating + Q22026.operating,6613.9,6613.9,0.0,0.15,EXACT
+US GAAP,6M2026,ppe quarter sum,Q12026.ppe + Q22026.ppe,-701.8,-701.8,0.0,0.15,EXACT
+US GAAP,6M2026,pretax quarter sum,Q12026.pretax + Q22026.pretax,6684.8,6684.8,0.0,0.15,EXACT
+US GAAP,6M2026,rd quarter sum,Q12026.rd + Q22026.rd,-2461.5,-2461.5,0.0,0.15,EXACT
+US GAAP,6M2026,repurchase quarter sum,Q12026.repurchase + Q22026.repurchase,-2077.5,-2077.5,0.0,0.15,EXACT
+US GAAP,6M2026,sales quarter sum,Q12026.sales + Q22026.sales,18093.4,18093.4,0.0,0.15,EXACT
+US GAAP,6M2026,service quarter sum,Q12026.service + Q22026.service,5249.2,5249.2,0.0,0.15,EXACT
+US GAAP,6M2026,sga quarter sum,Q12026.sga + Q22026.sga,-605.0,-605.0,0.0,0.15,EXACT
+US GAAP,6M2026,system quarter sum,Q12026.system + Q22026.system,12844.2,12844.2,0.0,0.15,EXACT
+US GAAP,6M2026,tax quarter sum,Q12026.tax + Q22026.tax,-1156.2,-1156.2,0.0,0.15,EXACT
+US GAAP,9M2026,aftertax quarter sum,Q12026.aftertax + Q22026.aftertax + Q32026.aftertax,10354.3,10354.3,0.0,0.20,EXACT
+US GAAP,9M2026,cashchange quarter sum,Q12026.cashchange + Q22026.cashchange + Q32026.cashchange,-4885.1,-4885.1,0.0,0.20,EXACT
+US GAAP,9M2026,cff quarter sum,Q12026.cff + Q22026.cff + Q32026.cff,-10110.4,-10110.4,0.0,0.20,EXACT
+US GAAP,9M2026,cfi quarter sum,Q12026.cfi + Q22026.cfi + Q32026.cfi,-6100.4,-6100.4,0.0,0.20,EXACT
+US GAAP,9M2026,cfo quarter sum,Q12026.cfo + Q22026.cfo + Q32026.cfo,11315.0,11315.0,0.0,0.20,EXACT
+US GAAP,9M2026,cost quarter sum,Q12026.cost + Q22026.cost + Q32026.cost,-13375.2,-13375.1,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,dividend quarter sum,Q12026.dividend + Q22026.dividend + Q32026.dividend,-2376.8,-2376.8,0.0,0.20,EXACT
+US GAAP,9M2026,equityprofit quarter sum,Q12026.equityprofit + Q22026.equityprofit + Q32026.equityprofit,280.4,280.4,0.0,0.20,EXACT
+US GAAP,9M2026,flow quarter sum,Q12026.flow + Q22026.flow + Q32026.flow,-4895.8,-4895.8,0.0,0.20,EXACT
+US GAAP,9M2026,fx quarter sum,Q12026.fx + Q22026.fx + Q32026.fx,10.7,10.7,0.0,0.20,EXACT
+US GAAP,9M2026,gross quarter sum,Q12026.gross + Q22026.gross + Q32026.gross,16380.2,16380.3,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,intangible quarter sum,Q12026.intangible + Q22026.intangible + Q32026.intangible,-140.4,-140.4,0.0,0.20,EXACT
+US GAAP,9M2026,interest quarter sum,Q12026.interest + Q22026.interest + Q32026.interest,139.1,139.0,0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,net quarter sum,Q12026.net + Q22026.net + Q32026.net,10634.7,10634.7,0.0,0.20,EXACT
+US GAAP,9M2026,operating quarter sum,Q12026.operating + Q22026.operating + Q32026.operating,11786.7,11786.8,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,ppe quarter sum,Q12026.ppe + Q22026.ppe + Q32026.ppe,-1115.1,-1115.1,0.0,0.20,EXACT
+US GAAP,9M2026,pretax quarter sum,Q12026.pretax + Q22026.pretax + Q32026.pretax,12435.5,12435.5,0.0,0.20,EXACT
+US GAAP,9M2026,rd quarter sum,Q12026.rd + Q22026.rd + Q32026.rd,-3635.9,-3635.9,0.0,0.20,EXACT
+US GAAP,9M2026,repurchase quarter sum,Q12026.repurchase + Q22026.repurchase + Q32026.repurchase,-6148.5,-6148.4,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,sales quarter sum,Q12026.sales + Q22026.sales + Q32026.sales,29755.4,29755.4,0.0,0.20,EXACT
+US GAAP,9M2026,service quarter sum,Q12026.service + Q22026.service + Q32026.service,8538.0,8538.1,-0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,sga quarter sum,Q12026.sga + Q22026.sga + Q32026.sga,-957.6,-957.6,0.0,0.20,EXACT
+US GAAP,9M2026,system quarter sum,Q12026.system + Q22026.system + Q32026.system,21217.4,21217.3,0.1,0.20,ROUNDING-CONSISTENT
+US GAAP,9M2026,tax quarter sum,Q12026.tax + Q22026.tax + Q32026.tax,-2081.2,-2081.2,0.0,0.20,EXACT

@@ -1,0 +1,578 @@
+{
+  "manifestSha256": "b3d02e83e14e8c6f51f517795ea0da68b708eb171fb563663ca1724d88faa35b",
+  "assets": [
+    {
+      "symbol": "BTCUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "BTCUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 1437439,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 74542,
+          "emptyNoTradeSeconds": 11858,
+          "secondZipSha256": "2fcc44d02bc6e0b4c102d43cedf6c08ff28fef0c722c3e924ec30a4ba9a794c3",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "ac8bba8c1a90b614215aa604bb5bd49aac3d1900a0ca8464c1ccb0a1cfdb9bf8",
+        "minuteZipSha256": "f425dcfb24d676a961474e307d0b09dd96c0d7db005754a6e7ec147113109fdd",
+        "firstAggregate": [
+          4180161515,
+          1798070400364522
+        ],
+        "lastAggregate": [
+          4181598953,
+          1798156799416569
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "BTCUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "87dcc23c040d80e75f0ea08fd1ca5d5179831e9e82918958d2ef782b688778ed",
+        "sourceZipSha256": "f425dcfb24d676a961474e307d0b09dd96c0d7db005754a6e7ec147113109fdd",
+        "sourceArchiveSha256": "7ddcd193409d2f18d74976e7f8298373ce3e67cab0afcde00076f9fe30c92787",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 47067.7,
+        "high": 47105.11,
+        "low": 47053.08,
+        "close": 47096.85,
+        "volume": 5.54042,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 49273.09,
+        "high": 49273.09,
+        "low": 49204.55,
+        "close": 49212.94,
+        "volume": 16.50217,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "symbol": "ETHUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "ETHUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 758727,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 60558,
+          "emptyNoTradeSeconds": 25842,
+          "secondZipSha256": "62e32b3f7a3a2f87a9ab06811babc13290dce00e33b203faaa84f12e2b0f5fbf",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "f7f34252d65d635a8e2206dbee0514a11c3144ca80639f5658065df2d50a0c75",
+        "minuteZipSha256": "21f0b3b8d901ba2c401869f580bf9fa7a072966fd688ac83cb1b90843609837b",
+        "firstAggregate": [
+          2157121715,
+          1798070400071446
+        ],
+        "lastAggregate": [
+          2157880441,
+          1798156798086010
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "ETHUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "3c5d995a75cbe51b7b20ee0fa968d32733e43d8d7d59c069bebee4be4f9a1c6a",
+        "sourceZipSha256": "21f0b3b8d901ba2c401869f580bf9fa7a072966fd688ac83cb1b90843609837b",
+        "sourceArchiveSha256": "51c5028921ba7f0c371561634dd38ae1ad19d2c198fcd0cab9a6665ec1af3234",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 1526.26,
+        "high": 1527.49,
+        "low": 1526.04,
+        "close": 1526.94,
+        "volume": 174.8655,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 1562.04,
+        "high": 1562.07,
+        "low": 1560.89,
+        "close": 1560.9,
+        "volume": 76.0027,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "symbol": "SOLUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "SOLUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 132449,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 50970,
+          "emptyNoTradeSeconds": 35430,
+          "secondZipSha256": "49487b2216b3d8e1f85c819989695679431d603cb76b93fd57d2c017d8ad35d2",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "474784446f7f73e7e0f44befde5b02dbb36e7fc2dd4114475e6b4467ec1370f1",
+        "minuteZipSha256": "318f1e027d82b4dc14f338a6232c256cd4ca6afb3cba072f4251944e5f6757df",
+        "firstAggregate": [
+          691623204,
+          1798070400027894
+        ],
+        "lastAggregate": [
+          691755652,
+          1798156797832387
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "SOLUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "bc26686b517a804a22054b9543f7354b30de4cbe952d75c782c4ec9999881fc3",
+        "sourceZipSha256": "318f1e027d82b4dc14f338a6232c256cd4ca6afb3cba072f4251944e5f6757df",
+        "sourceArchiveSha256": "e22cf7d5431b0ec6c1a33761bceb09c5b217cf53d0245847f9f29563e733cf09",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 59.23,
+        "high": 59.28,
+        "low": 59.21,
+        "close": 59.24,
+        "volume": 1076.365,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 61.24,
+        "high": 61.24,
+        "low": 61.19,
+        "close": 61.22,
+        "volume": 225.804,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "symbol": "XRPUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "XRPUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 167100,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 55792,
+          "emptyNoTradeSeconds": 30608,
+          "secondZipSha256": "d1f4e954ee512b3738e5ceaa929c7b9e5b71ee1d06432777198b36af3e8941da",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "9fad822f769922f1f2fc8f29866aae3ccca90f11edc001e987160e644fcb26e0",
+        "minuteZipSha256": "25575f2016c96ddd5477d3dfa8a9d62860f479a133ae3a57ff7292f130579eff",
+        "firstAggregate": [
+          740736810,
+          1798070400008751
+        ],
+        "lastAggregate": [
+          740903909,
+          1798156799802126
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "XRPUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "17e3656a118442c6faf50d0c1e8e6ae4a8aa65abfd7a73d85981916912143d24",
+        "sourceZipSha256": "25575f2016c96ddd5477d3dfa8a9d62860f479a133ae3a57ff7292f130579eff",
+        "sourceArchiveSha256": "0f98b75a5191363003c7e3a1ce2823cdbd1548b12f1316105435f7206bfe5315",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 0.7752,
+        "high": 0.7756,
+        "low": 0.775,
+        "close": 0.7755,
+        "volume": 27623.3,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 0.812,
+        "high": 0.812,
+        "low": 0.8109,
+        "close": 0.811,
+        "volume": 44050.1,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "symbol": "BNBUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "BNBUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 119059,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 51570,
+          "emptyNoTradeSeconds": 34830,
+          "secondZipSha256": "c42471d1f94d1be4e92004dacbab70525674af8cb6da3306656d54e315c88a6d",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "2b42bd0632174b55decfdb6d165e3a6ff11be6264646fb407689abff6e934d96",
+        "minuteZipSha256": "79ca658fb73c4ebc20cbf803c7791f3f3147f645cb27cb031de44694cf6ab704",
+        "firstAggregate": [
+          886917640,
+          1798070400312923
+        ],
+        "lastAggregate": [
+          887036698,
+          1798156798449957
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "BNBUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "d785f593dde14ea90bda55fd5fe352ef8a736fd6b2be69f0e03278961a50e38d",
+        "sourceZipSha256": "79ca658fb73c4ebc20cbf803c7791f3f3147f645cb27cb031de44694cf6ab704",
+        "sourceArchiveSha256": "9b461f66ecf7cf6d2324342d1700a3ce95d3eadded619da3f5e86f12be49ce1b",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 454,
+        "high": 454.4,
+        "low": 454,
+        "close": 454.4,
+        "volume": 46.442,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 464,
+        "high": 464,
+        "low": 463.7,
+        "close": 464,
+        "volume": 119.868,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "status": "BLOCKED_NO_TRADE_MINUTES",
+      "evidence": {
+        "symbol": "ADAUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 25607,
+        "verifiedActiveMinutes": 1425,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 15,
+        "noTradeMinuteOpenUs": [
+          1798076340000000,
+          1798076940000000,
+          1798079100000000,
+          1798082280000000,
+          1798083840000000,
+          1798085220000000,
+          1798086300000000,
+          1798086780000000,
+          1798088100000000,
+          1798088940000000,
+          1798089120000000,
+          1798095540000000,
+          1798098240000000,
+          1798116900000000,
+          1798154760000000
+        ],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 14898,
+          "emptyNoTradeSeconds": 71502,
+          "secondZipSha256": "694815308a21d5f2ba23ac28bbd8e8882714b22cbaabf05791d4389b5fe33120",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "f2c668c9b1efd4f1d27485a8a2ca671fb80465d16d398f48f49f38be01cccd13",
+        "minuteZipSha256": "2bd868b33b19869fecfe1ced8e1cf264703c618f0d0bacedde454a73a59db1e4",
+        "firstAggregate": [
+          435689230,
+          1798070406739736
+        ],
+        "lastAggregate": [
+          435714836,
+          1798156798883054
+        ]
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "DOGEUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 75094,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 30385,
+          "emptyNoTradeSeconds": 56015,
+          "secondZipSha256": "e4302dbe9cb2344b127f254da4948a7ead0a6d8a29256e57d7892f85f4a1693f",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "9672dc2f792be067501ea77cbc4022ac7d6545f3c62b051d1d05627a843ab381",
+        "minuteZipSha256": "5d6c039e63b0e83fa07332fbcebd3e28f3a8c0fcd0d76a4d64838469430516d0",
+        "firstAggregate": [
+          726741525,
+          1798070400382150
+        ],
+        "lastAggregate": [
+          726816618,
+          1798156797165058
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "DOGEUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "178e7c4ff9db707f96f9f47a000d9d0c56b1fbda12e8abc1caa5fd1a5aad36bf",
+        "sourceZipSha256": "5d6c039e63b0e83fa07332fbcebd3e28f3a8c0fcd0d76a4d64838469430516d0",
+        "sourceArchiveSha256": "2f9cea77e1060e7dd78f4cc86febac7242d167fa563129fd1eedaa459d7b1dde",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 0.0498,
+        "high": 0.04986,
+        "low": 0.0498,
+        "close": 0.04984,
+        "volume": 68331,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 0.0502,
+        "high": 0.05022,
+        "low": 0.0502,
+        "close": 0.0502,
+        "volume": 251015,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "scope": "HISTORICAL_REPLAY_ONLY",
+      "status": "PASS",
+      "independentEvidence": {
+        "symbol": "AVAXUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 37307,
+        "verifiedActiveMinutes": 1440,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 0,
+        "noTradeMinuteOpenUs": [],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 15768,
+          "emptyNoTradeSeconds": 70632,
+          "secondZipSha256": "fd1b2feceaf4b468b517ecc6b715e8c21775a472d5aba77686b375a25775f217",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "79a485141d0be3a9d94535d0e9604132158521bfdc5051c59006af3c6c23670b",
+        "minuteZipSha256": "2728edf6d826616fb007b716b5a53710a99a09990879c88d3a656a2440a064a6",
+        "firstAggregate": [
+          249538521,
+          1798070402224717
+        ],
+        "lastAggregate": [
+          249575827,
+          1798156787171476
+        ]
+      },
+      "sourceReceipt": {
+        "symbol": "AVAXUSDT",
+        "venue": "Binance Spot",
+        "category": "spot",
+        "timeframe": "1m",
+        "timestampUnit": "us",
+        "startUtc": "2026-12-24T00:00:00.000Z",
+        "endUtcExclusive": "2026-12-25T00:00:00.000Z",
+        "csvSha256": "6454afd7334ae136907dc6333d2cd6abcf743bb3113d36746f6979aaf76e5ae0",
+        "sourceZipSha256": "2728edf6d826616fb007b716b5a53710a99a09990879c88d3a656a2440a064a6",
+        "sourceArchiveSha256": "0108819d8bd09730eecb8c2f9e54f2f3b62e3a210700154b95044eb0dc9ccf8c",
+        "records": 1440
+      },
+      "realCandles": 1440,
+      "sequentialSteps": 1439,
+      "first": {
+        "timestamp": 1798070400000,
+        "open": 5.852,
+        "high": 5.861,
+        "low": 5.851,
+        "close": 5.861,
+        "volume": 3109.39,
+        "isConfirmed": true
+      },
+      "last": {
+        "timestamp": 1798156740000,
+        "open": 5.975,
+        "high": 5.976,
+        "low": 5.974,
+        "close": 5.974,
+        "volume": 270.51,
+        "isConfirmed": true
+      },
+      "strategyEntries": 0,
+      "actualOrders": 0,
+      "profit": null
+    },
+    {
+      "status": "BLOCKED_NO_TRADE_MINUTES",
+      "evidence": {
+        "symbol": "LINKUSDT",
+        "utcDay": "2026-12-24",
+        "aggregateTrades": 46604,
+        "verifiedActiveMinutes": 1437,
+        "sourceMinuteRows": 1440,
+        "emptyMinuteCount": 3,
+        "noTradeMinuteOpenUs": [
+          1798071180000000,
+          1798089120000000,
+          1798112640000000
+        ],
+        "secondEvidence": {
+          "status": "VERIFIED_ACTIVE_SECONDS_ONLY",
+          "sourceRows": 86400,
+          "activeOHLCVTradeCountMatches": 20520,
+          "emptyNoTradeSeconds": 65880,
+          "secondZipSha256": "9d8237d38f9cce9df2913096b2ab45c274f8b42eaf94c26e95c5743f27e6a7d3",
+          "note": "Provider no-trade rows retained as source witnesses, not generated prices or executed trades."
+        },
+        "aggregateZipSha256": "a2992bc82d0241c155a2a2d5ce96ac22292839765c65ca324e15e72c24a78ec2",
+        "minuteZipSha256": "3a3f3e6a71a5c032d4f2aacbc96f7a83a0c42aef3f2b22afb6f2bb64e31d79e7",
+        "firstAggregate": [
+          305168566,
+          1798070408352978
+        ],
+        "lastAggregate": [
+          305215169,
+          1798156793158132
+        ]
+      }
+    }
+  ],
+  "passedAssets": 7,
+  "realCandles": 10080,
+  "sequentialSteps": 10073,
+  "status": "PARTIAL_OR_BLOCKED",
+  "actualOrders": 0,
+  "profit": null,
+  "originalCaptureManifestSha256": "e6b2f1678635b7b9f9ed75aa874e9fc5a37244d7e289c97191f7b259b88d8157",
+  "totals": {
+    "aggregate": 2799386,
+    "activeMinutes": 12942,
+    "emptyMinutes": 18,
+    "activeSeconds": 375003,
+    "emptySeconds": 402597,
+    "secondRows": 777600
+  },
+  "source_validation_status": "PASS_9_OF_9_ACTIVE_SOURCE_RECONCILIATION",
+  "originalReplayCheckpoint": "711e288d550102eff857af848b9b8c5368c17946"
+}

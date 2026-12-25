@@ -1,0 +1,5 @@
+# SRBMPR — Final frozen 1:1 compounding protocol
+Owner-defined research specification, 25 December 2026.
+Initial research capital 10 AED. Exact positive Entry–SL and Entry–Target distances equal on opposite sides; no fixed measurement size, timeframe restriction or artificial entry-count restriction. Preserve original ZERO. Reinvest 100% of net realized research profit after target completion, accounting for fees. Original final target literal 1101 / 10-0; earlier 110-0; exact numerical definition NOT RECOVERED. Do not invent it.
+Any unauthorized non-zero deviation in frozen protocol or sealed evidence: stop new research entries, halt, preserve last valid state and ZERO, log exact difference and UTC time. Normal market movements are not unauthorized deviation. Never silently restart. Real-money execution disabled. Broker cancellation and closure are NOT implemented or tested in this release; closure requests cannot guarantee a fill.
+This is an owner's protocol, not a recovered classifier or proven trading strategy.

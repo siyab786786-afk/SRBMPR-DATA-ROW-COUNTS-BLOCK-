@@ -1,0 +1,275 @@
+{
+  "schema": "srbmpr-binance-replay-batch-v1",
+  "assets": [
+    {
+      "symbol": "BTCUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "BTCUSDT/BTCUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "ac8bba8c1a90b614215aa604bb5bd49aac3d1900a0ca8464c1ccb0a1cfdb9bf8",
+        "checksumPath": "BTCUSDT/BTCUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/BTCUSDT/BTCUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "BTCUSDT/BTCUSDT-1m-2026-12-24.zip",
+        "sha256": "f425dcfb24d676a961474e307d0b09dd96c0d7db005754a6e7ec147113109fdd",
+        "checksumPath": "BTCUSDT/BTCUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1m/BTCUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "BTCUSDT/BTCUSDT-1s-2026-12-24.zip",
+        "sha256": "2fcc44d02bc6e0b4c102d43cedf6c08ff28fef0c722c3e924ec30a4ba9a794c3",
+        "checksumPath": "BTCUSDT/BTCUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/1s/BTCUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "BTCUSDT/SRBMPR-BTCUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "7ddcd193409d2f18d74976e7f8298373ce3e67cab0afcde00076f9fe30c92787"
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "ETHUSDT/ETHUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "f7f34252d65d635a8e2206dbee0514a11c3144ca80639f5658065df2d50a0c75",
+        "checksumPath": "ETHUSDT/ETHUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/ETHUSDT/ETHUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "ETHUSDT/ETHUSDT-1m-2026-12-24.zip",
+        "sha256": "21f0b3b8d901ba2c401869f580bf9fa7a072966fd688ac83cb1b90843609837b",
+        "checksumPath": "ETHUSDT/ETHUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/ETHUSDT/1m/ETHUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "ETHUSDT/ETHUSDT-1s-2026-12-24.zip",
+        "sha256": "62e32b3f7a3a2f87a9ab06811babc13290dce00e33b203faaa84f12e2b0f5fbf",
+        "checksumPath": "ETHUSDT/ETHUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/ETHUSDT/1s/ETHUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "ETHUSDT/SRBMPR-ETHUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "51c5028921ba7f0c371561634dd38ae1ad19d2c198fcd0cab9a6665ec1af3234"
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "SOLUSDT/SOLUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "474784446f7f73e7e0f44befde5b02dbb36e7fc2dd4114475e6b4467ec1370f1",
+        "checksumPath": "SOLUSDT/SOLUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/SOLUSDT/SOLUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "SOLUSDT/SOLUSDT-1m-2026-12-24.zip",
+        "sha256": "318f1e027d82b4dc14f338a6232c256cd4ca6afb3cba072f4251944e5f6757df",
+        "checksumPath": "SOLUSDT/SOLUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/SOLUSDT/1m/SOLUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "SOLUSDT/SOLUSDT-1s-2026-12-24.zip",
+        "sha256": "49487b2216b3d8e1f85c819989695679431d603cb76b93fd57d2c017d8ad35d2",
+        "checksumPath": "SOLUSDT/SOLUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/SOLUSDT/1s/SOLUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "SOLUSDT/SRBMPR-SOLUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "e22cf7d5431b0ec6c1a33761bceb09c5b217cf53d0245847f9f29563e733cf09"
+      }
+    },
+    {
+      "symbol": "XRPUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "XRPUSDT/XRPUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "9fad822f769922f1f2fc8f29866aae3ccca90f11edc001e987160e644fcb26e0",
+        "checksumPath": "XRPUSDT/XRPUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/XRPUSDT/XRPUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "XRPUSDT/XRPUSDT-1m-2026-12-24.zip",
+        "sha256": "25575f2016c96ddd5477d3dfa8a9d62860f479a133ae3a57ff7292f130579eff",
+        "checksumPath": "XRPUSDT/XRPUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/XRPUSDT/1m/XRPUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "XRPUSDT/XRPUSDT-1s-2026-12-24.zip",
+        "sha256": "d1f4e954ee512b3738e5ceaa929c7b9e5b71ee1d06432777198b36af3e8941da",
+        "checksumPath": "XRPUSDT/XRPUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/XRPUSDT/1s/XRPUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "XRPUSDT/SRBMPR-XRPUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "0f98b75a5191363003c7e3a1ce2823cdbd1548b12f1316105435f7206bfe5315"
+      }
+    },
+    {
+      "symbol": "BNBUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "BNBUSDT/BNBUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "2b42bd0632174b55decfdb6d165e3a6ff11be6264646fb407689abff6e934d96",
+        "checksumPath": "BNBUSDT/BNBUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/BNBUSDT/BNBUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "BNBUSDT/BNBUSDT-1m-2026-12-24.zip",
+        "sha256": "79ca658fb73c4ebc20cbf803c7791f3f3147f645cb27cb031de44694cf6ab704",
+        "checksumPath": "BNBUSDT/BNBUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/BNBUSDT/1m/BNBUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "BNBUSDT/BNBUSDT-1s-2026-12-24.zip",
+        "sha256": "c42471d1f94d1be4e92004dacbab70525674af8cb6da3306656d54e315c88a6d",
+        "checksumPath": "BNBUSDT/BNBUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/BNBUSDT/1s/BNBUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "BNBUSDT/SRBMPR-BNBUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "9b461f66ecf7cf6d2324342d1700a3ce95d3eadded619da3f5e86f12be49ce1b"
+      }
+    },
+    {
+      "symbol": "ADAUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "ADAUSDT/ADAUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "f2c668c9b1efd4f1d27485a8a2ca671fb80465d16d398f48f49f38be01cccd13",
+        "checksumPath": "ADAUSDT/ADAUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/ADAUSDT/ADAUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "ADAUSDT/ADAUSDT-1m-2026-12-24.zip",
+        "sha256": "2bd868b33b19869fecfe1ced8e1cf264703c618f0d0bacedde454a73a59db1e4",
+        "checksumPath": "ADAUSDT/ADAUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/ADAUSDT/1m/ADAUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "ADAUSDT/ADAUSDT-1s-2026-12-24.zip",
+        "sha256": "694815308a21d5f2ba23ac28bbd8e8882714b22cbaabf05791d4389b5fe33120",
+        "checksumPath": "ADAUSDT/ADAUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/ADAUSDT/1s/ADAUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "ADAUSDT/SRBMPR-ADAUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "7708ddc84cf1febad94570c1b1eafb2ae7a358981a2808468bc4df0561aeef62"
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "DOGEUSDT/DOGEUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "9672dc2f792be067501ea77cbc4022ac7d6545f3c62b051d1d05627a843ab381",
+        "checksumPath": "DOGEUSDT/DOGEUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/DOGEUSDT/DOGEUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "DOGEUSDT/DOGEUSDT-1m-2026-12-24.zip",
+        "sha256": "5d6c039e63b0e83fa07332fbcebd3e28f3a8c0fcd0d76a4d64838469430516d0",
+        "checksumPath": "DOGEUSDT/DOGEUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/DOGEUSDT/1m/DOGEUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "DOGEUSDT/DOGEUSDT-1s-2026-12-24.zip",
+        "sha256": "e4302dbe9cb2344b127f254da4948a7ead0a6d8a29256e57d7892f85f4a1693f",
+        "checksumPath": "DOGEUSDT/DOGEUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/DOGEUSDT/1s/DOGEUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "DOGEUSDT/SRBMPR-DOGEUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "2f9cea77e1060e7dd78f4cc86febac7242d167fa563129fd1eedaa459d7b1dde"
+      }
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "AVAXUSDT/AVAXUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "79a485141d0be3a9d94535d0e9604132158521bfdc5051c59006af3c6c23670b",
+        "checksumPath": "AVAXUSDT/AVAXUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/AVAXUSDT/AVAXUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "AVAXUSDT/AVAXUSDT-1m-2026-12-24.zip",
+        "sha256": "2728edf6d826616fb007b716b5a53710a99a09990879c88d3a656a2440a064a6",
+        "checksumPath": "AVAXUSDT/AVAXUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/AVAXUSDT/1m/AVAXUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "AVAXUSDT/AVAXUSDT-1s-2026-12-24.zip",
+        "sha256": "fd1b2feceaf4b468b517ecc6b715e8c21775a472d5aba77686b375a25775f217",
+        "checksumPath": "AVAXUSDT/AVAXUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/AVAXUSDT/1s/AVAXUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "AVAXUSDT/SRBMPR-AVAXUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "0108819d8bd09730eecb8c2f9e54f2f3b62e3a210700154b95044eb0dc9ccf8c"
+      }
+    },
+    {
+      "symbol": "LINKUSDT",
+      "category": "spot",
+      "venue": "Binance Spot",
+      "utcDay": "2026-12-24",
+      "timestampUnit": "us",
+      "status": "VERIFIED",
+      "aggregateZip": {
+        "path": "LINKUSDT/LINKUSDT-aggTrades-2026-12-24.zip",
+        "sha256": "a2992bc82d0241c155a2a2d5ce96ac22292839765c65ca324e15e72c24a78ec2",
+        "checksumPath": "LINKUSDT/LINKUSDT-aggTrades-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/aggTrades/LINKUSDT/LINKUSDT-aggTrades-2026-12-24.zip"
+      },
+      "minuteZip": {
+        "path": "LINKUSDT/LINKUSDT-1m-2026-12-24.zip",
+        "sha256": "3a3f3e6a71a5c032d4f2aacbc96f7a83a0c42aef3f2b22afb6f2bb64e31d79e7",
+        "checksumPath": "LINKUSDT/LINKUSDT-1m-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/LINKUSDT/1m/LINKUSDT-1m-2026-12-24.zip"
+      },
+      "secondZip": {
+        "path": "LINKUSDT/LINKUSDT-1s-2026-12-24.zip",
+        "sha256": "9d8237d38f9cce9df2913096b2ab45c274f8b42eaf94c26e95c5743f27e6a7d3",
+        "checksumPath": "LINKUSDT/LINKUSDT-1s-2026-12-24.zip.CHECKSUM",
+        "sourceUrl": "https://data.binance.vision/data/spot/daily/klines/LINKUSDT/1s/LINKUSDT-1s-2026-12-24.zip"
+      },
+      "outerZip": {
+        "path": "LINKUSDT/SRBMPR-LINKUSDT-2026-12-24-Original-Source-Archives.zip",
+        "sha256": "026ebf95449571e3dd2fba975609abb6c97dac8832f4cdd4ed7d9d5ed0cd0e52"
+      }
+    }
+  ]
+}

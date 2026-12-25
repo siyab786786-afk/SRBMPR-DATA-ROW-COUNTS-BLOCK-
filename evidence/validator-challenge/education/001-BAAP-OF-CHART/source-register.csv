@@ -1,0 +1,5 @@
+record,url,http,bytes,pages,sha256,status
+2023-interim-order,https://www.sebi.gov.in/sebi_data/attachdocs/oct-2023/1698236713008.pdf,200,1880700,45,e0b7ee05b48568595cc1a6d1ff33e414d8e09489b66afd47efc726366aec80b0,COLLECTED
+2024-final-order,https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf,200,755157,49,d2fe8ccc6cd48192c4efe0e45e1e8a7d75172948a9be06ea05af7ede80c18676,COLLECTED
+2026-education-circular,https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778242522289.pdf,200,250790,4,1bcc99b2b316f1506c20c9527f0eb2b5dca13db39c32fc328d58b70358aa653d,COLLECTED
+2025-recovery,https://www.sebi.gov.in/sebi_data/attachdocs/dec-2025/1765780579919.pdf,200,290839,4,f89969ffd2ce4f3cf6c640e7c8dfddee18fa0a7d64b5927fd156fe3a273fd900,COLLECTED

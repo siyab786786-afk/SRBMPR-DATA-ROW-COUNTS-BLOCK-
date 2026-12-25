@@ -9,6 +9,29 @@ I present the recovered original SRBMPR chronological replay core and its indepe
 
 [Download full-resolution poster](SRBMPR-THIS-IS-MY-ENGINE-LANDMARK.png). SHA-256: `fe310f365a0f4a9ea1244e46247635edb4bd2202771936f8cf9971ecd0b0f39a`.
 
+
+## A public challenge to the global validation community
+
+If you have a question for me, ask it publicly. If you want to challenge my research, challenge it publicly.
+
+Bring your questions, your calculations, your methodology and your evidence. I welcome technical criticism and reproducible counter-evidence. Please keep public research discussion open and respectful. Intimidation has no place in scientific debate.
+
+If fear could have stopped me, I would have walked away in 2012 or 2013.
+
+I am not angry with anyone who questions my research. I respect questions. But I ask those who validate the world: **What evidence do you possess to validate your own validation?**
+
+The source data and historical replay evidence are presented above. My original research blueprint includes the 18-container architecture, 90-cycle mappings, original ZERO, ONE TO ONE measurement, continuous compounding protocol, frozen integrity and immediate research-engine halt upon unauthorized deviation. Complete original execution-engine recovery and operational validation remain in progress. No real orders have been placed.
+
+I am not asking you to believe me. **I am asking you to examine my data, challenge my methodology and present your evidence.** My research is open to questions. Your validation should be open to questions too.
+
+**SIYAB RAHEMAN GULWADI ABBUSHET**  
+Founder & Independent Market Behavior Researcher  
+**THE EIGHTH-FAIL RESEARCHER**
+
+**BRING YOUR QUESTIONS. BRING YOUR EVIDENCE.**
+
+#SRBMPR #WhoValidatesTheValidator #ResearchLandmark #DataIntegrity #MarketResearch #PublicValidation #ReproducibleResearch
+
 ## Verified historical data
 On the closed UTC day 24 December 2026, nine Binance Spot assets reconciled with original exchange source files. **2,799,386** aggregate trades; **12,942/12,942** active-minute and **375,003/375,003** active-second OHLCV and underlying trade-count matches. All 27 official archive checksums matched. Seven uninterrupted one-minute replays passed (10,080 closed candles, 10,073 next-candle transitions); ADA (15) and LINK (3) had genuine zero-trade minutes, so their uninterrupted replay tests were withheld. No artificial candles. Zero real strategy entries, no orders, no profit result.
 

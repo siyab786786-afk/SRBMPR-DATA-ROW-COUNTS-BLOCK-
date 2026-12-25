@@ -1,0 +1,63 @@
+{
+  "version": "7.1.0",
+  "scope": "authorized review APKs static only",
+  "apks": [
+    {
+      "filename": "SRBMPR-Cycle-1-review.apk",
+      "sha256": "b8cf66f487e5b12829ab0676110035406ed57797622ad25da5fdf03e7e785815",
+      "rea_artifact_evidence_id": "ev_dfbe270c891e14d70be9f894d38a7b5340bebb5db9ef6b21123c756de6a2f09c",
+      "rea_signature_evidence_id": "ev_84f7a5ec9a178a0f8ecd2915ad6bdbd06cddc8fd534db32502307c56721cc532",
+      "artifact_output_sha256": "2f2e1d235c558eefb2f862da67de1dc080dbb5e6d080da5d7db9b7e74b0f5d36",
+      "signature_output_sha256": "db6969dad6f43a1a93c960453ab710044588a9ce2337a956ff2a960538bc5356",
+      "package_id": "com.srbmpr.research.cycle1",
+      "embedded_members": 9,
+      "hash_checks_matched": 10,
+      "offline_record_count": 18,
+      "entry_sl_target_verified": 0,
+      "internet_permission": false,
+      "live_runtime_tested": false
+    },
+    {
+      "filename": "SRBMPR-Cycle-2-review.apk",
+      "sha256": "bac203efa0a4ab2bb4fa364e6f94bb373ac6863638cdd3fc3c5adf64331c17d3",
+      "rea_artifact_evidence_id": "ev_db82d7dc2d4bbe05e55276dad1cb00a9449efd81b5ce262b45be36f651679582",
+      "rea_signature_evidence_id": "ev_c8452f0c34cb4fb7cbd398decd23412305c587276460356953c8f03cacba2641",
+      "artifact_output_sha256": "c423aafcfd2b43eddc0d47d2e4a15d69ea01f6d7867fb3667e6b666283b01d46",
+      "signature_output_sha256": "7b973efc0c8a3faaa66842c525c4b599e32e3934dd88dc2afa2d15e07ca4c415",
+      "package_id": "com.srbmpr.research.cycle2",
+      "embedded_members": 9,
+      "hash_checks_matched": 10,
+      "offline_record_count": 18,
+      "entry_sl_target_verified": 0,
+      "internet_permission": false,
+      "live_runtime_tested": false
+    },
+    {
+      "filename": "SRBMPR-Cycle-3-review.apk",
+      "sha256": "6dd8f73d53de8f8ae749fcfd8bb4d5eb18269545615f1289c5e257466d73dcb7",
+      "rea_artifact_evidence_id": "ev_e86a58b7015582d2718901ce28a3820525e7b6b21cdbcdf0cb170a8bcbfd5ee7",
+      "rea_signature_evidence_id": "ev_71642b345fdf973a6f4b5116781a2635b4667bb7473bb55fa53cacec1128a60f",
+      "artifact_output_sha256": "db9c96f44644f7363614c6d15d9d30201fd9b6c95e8b6c589d932a826206d124",
+      "signature_output_sha256": "745cff13f441b1d912c9a3aa9bab1d357b7271f90b0cfae9684a6187baff6cac",
+      "package_id": "com.srbmpr.research.cycle3",
+      "embedded_members": 9,
+      "hash_checks_matched": 10,
+      "offline_record_count": 18,
+      "entry_sl_target_verified": 0,
+      "internet_permission": false,
+      "live_runtime_tested": false
+    }
+  ],
+  "source": {
+    "java_activity_git_blob": "01fcd92411e87e7e03417fb48e154ab7529edd31",
+    "java_activity_sha256": "bfc00da68969c1d18ce58efb90ad683be965efa23abdf1d15e0dc14ef6e154ee",
+    "common_classes_dex_sha256": "6de6a6ae9862386597f5b671e0af1447cdfa61f95d2f3451eae4eada6703388a"
+  },
+  "independent_apksigner": {
+    "v2_v3_all_three_verified": true,
+    "review_certificate_sha256": "d456823f1f91e1a433fe50557ca91d1c6ce770d45e39d25d5e2fbabc6f08fcf5"
+  },
+  "limits": "JADX provider not configured; source and built-in static inspections used; no live connection, production app or trading engine.",
+  "public_scope": "Published test receipt and hashes; original review APKs and full raw static tool outputs remain private; outside reviewers cannot rerun these checks without approved copies.",
+  "archive_scope": "56 files and 15 new copies refer to the private locker snapshot as of 25 December 2026 09:06 UTC; not independently verifiable from this public receipt."
+}

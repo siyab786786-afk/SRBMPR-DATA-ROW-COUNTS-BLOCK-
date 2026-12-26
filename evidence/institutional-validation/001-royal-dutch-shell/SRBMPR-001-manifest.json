@@ -1,0 +1,45 @@
+{
+  "record_id": "SRBMPR-INSTITUTIONAL-VALIDATION-001-20261226",
+  "date": "2026-12-26",
+  "timezone": "Asia/Dubai",
+  "status": "ARITHMETIC_AND_CONDITIONAL_SENSITIVITY_CHECKED_RAW_REPLICATION_PENDING",
+  "sources": [
+    {
+      "title": "NBER Working Paper 29744, Section 6 / Figure 7",
+      "url": "https://www.nber.org/system/files/working_papers/w29744/w29744.pdf#page=36"
+    },
+    {
+      "title": "NBER Appendix E.1, Table OA-1",
+      "url": "https://www.nber.org/system/files/working_papers/w29744/w29744.pdf#page=67"
+    },
+    {
+      "title": "Journal of Political Economy 2024 article",
+      "url": "https://doi.org/10.1086/728453"
+    },
+    {
+      "title": "Harvard Dataverse author replication archive",
+      "url": "https://doi.org/10.7910/DVN/2KRC00"
+    },
+    {
+      "title": "Frazzini, Israel and Moskowitz (2018), Trading Costs, Table VII / Eq. 7-8",
+      "url": "https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/3/2021/08/Trading-Cost.pdf"
+    },
+    {
+      "title": "AQR research publication page",
+      "url": "https://www.aqr.com/insights/research/working-paper/trading-costs"
+    }
+  ],
+  "article": "https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/blob/5c2a7827ae092fcbe474a66427a25147938db679/evidence/institutional-validation/001-royal-dutch-shell/README.md",
+  "portrait_sha256": "ea3ed7281c984cc92385f51566cba39560014e0626ce10910cef0da466cc8538",
+  "files": {
+    "SRBMPR-001-Royal-Dutch-Shell-Validation.pdf": "815abf5a88aa389b7d604ac986a4b27c32bfaf0fcd2e72a0544b94d4b95ca00d",
+    "SRBMPR-001-sensitivity.csv": "ab151a8e9fbf6728df69c3a455fcbcbb2abd87712160ac54ca636cdda0879563",
+    "SRBMPR-001-CME-counts.csv": "4abacc2f412210181bfd1104b6542ba5dae576332b013ed51dfa73ea97153d80"
+  },
+  "limitations": [
+    "Rounded working-paper baseline; no full raw data reproduced.",
+    "Sensitivity is mathematical, not evidence of estimation error.",
+    "1996-specific price impact not identified.",
+    "CME transaction counts are a separate FX sample."
+  ]
+}

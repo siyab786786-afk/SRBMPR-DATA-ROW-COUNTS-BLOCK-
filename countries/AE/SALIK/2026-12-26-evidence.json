@@ -1,0 +1,333 @@
+{
+  "schema": "SRBMPR-source-evidence-v1",
+  "capture_utc": "2026-12-26T00:15:58+00:00",
+  "symbol": "SALIK",
+  "venue": "DFM",
+  "isin": "AEE01110S227",
+  "issuer_report_rows": [
+    {
+      "period": "2024-01",
+      "high": "3.72",
+      "low": "3.11",
+      "close": "3.47",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "84184991f688c51df28083d077fa4ac953e6bfe6cafde02eef015e76fc121eda",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-02",
+      "high": "3.54",
+      "low": "3.27",
+      "close": "3.49",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "0b3e495c6480e26fb79eca6756b7b281fd290e944462b59276d65b250ceb07ae",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-03",
+      "high": "3.78",
+      "low": "3.40",
+      "close": "3.79",
+      "check": "CHECK_SOURCE_CLOSE_ABOVE_HIGH",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "41092ff5ae3bc3e79fd53f5a38b0a36a97df4f895b3829958e84892a5a85b6ac",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-04",
+      "high": "3.83",
+      "low": "3.42",
+      "close": "3.46",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "88ac9dd96d1b5953a852135faad24818fcc621b6023d4085fd547188d8387594",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-05",
+      "high": "3.54",
+      "low": "3.14",
+      "close": "3.32",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "ebd3d38c9c771193c626b4be344da5c08926db64b0582e7d1bd6921a017ce2d2",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-06",
+      "high": "3.44",
+      "low": "3.25",
+      "close": "3.36",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "43095bfc2ca027b2dfa9443aa475ac47bc2a1d355043331a2302e074ca10473e",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-07",
+      "high": "3.57",
+      "low": "3.36",
+      "close": "3.37",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "fefec64611299cecd146a7b1564301bc1756479d46507a4a77a572f0a61d83b1",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-08",
+      "high": "3.68",
+      "low": "3.26",
+      "close": "3.68",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "1c69c181ca068a7427c938c893696868d1f302857fde726ecb510a5dbdf43319",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-09",
+      "high": "4.22",
+      "low": "3.57",
+      "close": "4.13",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "2d95974dd0244d26d03ba1f2275b6868b2e62f06d95a693059881e9ad90023f0",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-10",
+      "high": "5.27",
+      "low": "4.04",
+      "close": "4.39",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "0307ce4812e805137d9fbcc7691c17941b769a0188ea5276d9fac1083207699c",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-11",
+      "high": "5.89",
+      "low": "4.77",
+      "close": "4.80",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "c5bfac8793264d13a3781955ff04b3a111baf65bb1ecd40acbb840c85ede9e2d",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2024-12",
+      "high": "5.60",
+      "low": "4.81",
+      "close": "5.40",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2024.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "a46733d04460d3ba7500197825a2749f8d93b6533dd20d96a9327f3b989791c1",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-01",
+      "high": "4.98",
+      "low": "4.80",
+      "close": "4.85",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "005ef7bde1d247a06b5ac8e59f9d940168c9d6c344866b5d466e9184e904af81",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-02",
+      "high": "5.15",
+      "low": "5.05",
+      "close": "5.05",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "8f21644cf07042d62936f1aac00ab658504bd618d0463bc24a8f3da9a52afc87",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-03",
+      "high": "5.10",
+      "low": "5.02",
+      "close": "5.03",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "fb41cbe462ee8237ecb89491385dc20650d2e24c5f768a8561e9293736bb1007",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-04",
+      "high": "5.12",
+      "low": "5.06",
+      "close": "5.06",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "7617614c782f619feac00b51db3d2080578491aa9eb42cb2b1965f77c22ad27c",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-05",
+      "high": "5.79",
+      "low": "5.64",
+      "close": "5.72",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "6c523caf9d233c68452f3c214fb76ae89a19d06b8ebddc05fa9ca015c2995cb8",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-06",
+      "high": "6.17",
+      "low": "6.05",
+      "close": "6.05",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "41d98dd424a9cd5fbbdef0b38e3502204c549493ae1fa2a2eb01b7b623724c50",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-07",
+      "high": "6.51",
+      "low": "6.40",
+      "close": "6.40",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "48956e64f805f045d52718f9db7fe48188a565e7067e721fd864ca0d418d9b64",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-08",
+      "high": "6.71",
+      "low": "6.57",
+      "close": "6.60",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "30127e9183eeb3ac2f66f04e74581f57e2f4a5865d2f661286c9f969139ef660",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-09",
+      "high": "6.01",
+      "low": "5.86",
+      "close": "6.01",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "2fd6eca077d0a2c5842170c0c05cc20a9a155da889280d396de180d8de1687d0",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-10",
+      "high": "6.02",
+      "low": "5.91",
+      "close": "5.98",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "5d968a6d949c774174aa7b3cce121d44156930d87de34b2bc29349679c8f29cb",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-11",
+      "high": "5.78",
+      "low": "5.72",
+      "close": "5.74",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "486f468ab4264cbdf535f00c728e56fbd74cec623f5e6205947bd31567b205a2",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    },
+    {
+      "period": "2025-12",
+      "high": "6.38",
+      "low": "6.32",
+      "close": "6.35",
+      "check": "PASS_INTERNAL",
+      "source": "https://ar2025.salik.ae/en/corporate-governance/corporate-governance-report",
+      "sha256": "8b64dc7bfea67c70c27f04fbeeebe573098a64b41f01731cdf84a8d6d200e802",
+      "exact_touch_timestamp": "",
+      "foot_stamp_id": ""
+    }
+  ],
+  "exchange_daily_row": {
+    "symbol": "SALIK",
+    "open": "6.05",
+    "high": "6.07",
+    "low": "6.01",
+    "close": "6.04",
+    "last_date": "25/12/2026",
+    "trade_count": "204",
+    "volume": "170897",
+    "value_aed": "1032669.07",
+    "name": "Salik Company PJSC",
+    "source_date": "2026-12-25",
+    "source_url": "https://service.dfm.ae/Bulletins/",
+    "published_row_sha256": "4b51bf3c17fd1940570821cc92d278d77e189b6df4fe509e894a1d9d677fb9f8",
+    "recomputed_row_sha256": "4b51bf3c17fd1940570821cc92d278d77e189b6df4fe509e894a1d9d677fb9f8",
+    "hash_match": "TRUE"
+  },
+  "forecast_slots": [
+    {
+      "period": "2027-01",
+      "status": "NOT_FROZEN",
+      "high": null,
+      "low": null,
+      "close": null,
+      "foot_stamp_id": null
+    },
+    {
+      "period": "2027-02",
+      "status": "NOT_FROZEN",
+      "high": null,
+      "low": null,
+      "close": null,
+      "foot_stamp_id": null
+    },
+    {
+      "period": "2027-03",
+      "status": "NOT_FROZEN",
+      "high": null,
+      "low": null,
+      "close": null,
+      "foot_stamp_id": null
+    },
+    {
+      "period": "2027-Q1",
+      "status": "NOT_FROZEN",
+      "high": null,
+      "low": null,
+      "close": null,
+      "foot_stamp_id": null
+    },
+    {
+      "period": "2027",
+      "status": "NOT_FROZEN",
+      "high": null,
+      "low": null,
+      "close": null,
+      "foot_stamp_id": null
+    }
+  ],
+  "notes": "Issuer reported figures at month end, not independently reconstructed monthly OHLC from exchange tick data. 2024-03 close above reported high; preserve as printed. 2026-12-25 daily only; calendar-year close and monthly high remain unverified. No exact Touch or FOOT STAMP without raw timestamped trade evidence."
+}

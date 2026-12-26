@@ -1,0 +1,17 @@
+{
+  "block_id": "B03",
+  "published_evidence_sha256": "bb9600b0b22159008e50c8df45098727ad8c330e03bd95b5ada51a60024da09f",
+  "field": "entry_stop_target_status",
+  "correction": "The phrase \u201cExact B02 box ID\u201d in the original B03 JSON is a templating label typo. The actual exact box ID search was B03; the B03 entry ledger and all recorded additional search counts were zero. No original data, source count, cycle, or hash is changed.",
+  "original_json_preserved": true,
+  "authors": [
+    {
+      "name": "Siyab Raheman",
+      "role": "Founder | SRBMPR; Independent Data Time Validator; AI & Market Behaviour Researcher; Eighth-Fail Researcher"
+    },
+    {
+      "name": "Raziya Raheman",
+      "role": "Co-Founder | SRBMPR; Time Researcher"
+    }
+  ]
+}

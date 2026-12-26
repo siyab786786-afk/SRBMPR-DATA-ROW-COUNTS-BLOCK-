@@ -1,0 +1,25 @@
+SRBMPR MARKET BOOK — DAILY EVIDENCE NEWS
+26 December 2026 | Intraday report at 15:15 Dubai
+
+I am a data provider and a Data Time Validator, not a signal seller.
+
+Today I am showing the outcome of both recorded ZEC-USD positions in my funded evaluation account, including losses.
+
+Case A: LONG, 12.24 ZEC. Entry $817.1786, stop reference $808.90, target $833.42. Market exit $817.64. Both protective orders cancelled. Net P&L −$0.36.
+Case B: LONG, 3.67 ZEC. Entry $817.6193, stop $811.40, target $1,226.58. Stop exit $810.6955. Target cancelled. Net P&L −$27.24.
+
+2 positions closed | 1 SL exit | 1 market exit | 0 targets hit | 0 open positions | 0 pending orders.
+Recorded net P&L: −$27.60 after fees and funding.
+The other, passed-phase account displayed no trade today.
+
+These are account records in a funded evaluation environment, not a claim of actual exchange settlement. The original engine block identity and exact micro risk-transfer event still need verification. Time shown in account history is as displayed, not independently timezone-confirmed.
+
+We will not turn a failed case into a success by moving the frozen entry, SL or target after the outcome. The data remains unchanged; the method must be tested and corrected when the evidence warrants it. Tomorrow and the weekly and monthly summaries will follow the same rules. A pending observation is not an executed trade.
+
+My research is about understanding time, quantity, price and market behavior. I welcome independent review.
+Without evidence, never speak.
+
+Siyab Raheman | Founder, SRBMPR | Time Validator
+Raziya Raheman | Time Researcher
+Evidence ID: SRBMPR-DAY-2026-12-26-1515-GST
+SHA-256: e8b80ba2dbece659cd61e341d8af89a9f7f5c592581c894664bbff5524d09a83

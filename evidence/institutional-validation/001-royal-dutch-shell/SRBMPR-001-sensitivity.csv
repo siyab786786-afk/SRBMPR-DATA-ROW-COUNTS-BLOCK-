@@ -1,0 +1,4 @@
+coefficient_factor,alpha,estimated_welfare_USD_billion,estimated_gap_closing_USD_billion,status
+0.5,0.0004445,8,144,conditional model sensitivity
+1,0.000889,2,36,rounded cited baseline
+2,0.001778,0.5,9,conditional model sensitivity

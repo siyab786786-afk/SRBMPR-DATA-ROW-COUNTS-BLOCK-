@@ -61,3 +61,17 @@ The arithmetic total reconciles. The appendix identifies both a time-based exclu
 Siyab Raheman — Founder / Data Time Validator  
 Record: SRBMPR-INSTITUTIONAL-VALIDATION-001-20261226  
 This text stamp identifies the research record; it is not an external certification.
+
+
+## Evidence archive addendum — 26 December 2026
+
+- [Live article and downloads on SRBMPR](https://srbmpr-news.bloomyflora2.chatgpt.site/institutional/challenge-001/)
+- [Download the 3-page stamped PDF](https://srbmpr-news.bloomyflora2.chatgpt.site/institutional/challenge-001/SRBMPR-001-Royal-Dutch-Shell-Validation.pdf)
+- [Download evidence ZIP](https://srbmpr-news.bloomyflora2.chatgpt.site/institutional/challenge-001/SRBMPR-001-Evidence-Archive.zip)
+- [Model sensitivity CSV](SRBMPR-001-sensitivity.csv) · [CME count CSV](SRBMPR-001-CME-counts.csv) · [Source and checksum manifest](SRBMPR-001-manifest.json)
+- [Frazzini, Israel and Moskowitz (2018), Table VII, Trading Costs](https://spinup-000d1a-wp-offload-media.s3.amazonaws.com/faculty/wp-content/uploads/sites/3/2021/08/Trading-Cost.pdf)
+
+The full-sample 8.89 basis-point coefficient is from execution data spanning August 1998–June 2016, after the April 1996 observation. Daily prices and volumes alone do not identify causal historical price impact. The 1/alpha² sensitivity at beta = 0.5 is a property of the assumed model, not proof of an estimation error. The authors' replication archive was identified, but direct metadata access returned HTTP 403; the 1996 inputs remain unverified.
+
+PDF SHA-256: `815abf5a88aa389b7d604ac986a4b27c32bfaf0fcd2e72a0544b94d4b95ca00d`  
+ZIP SHA-256: `caa32f502d784f3babfc8f5f494aff1013bf46a20408d230cf0b36ab133b5e80`

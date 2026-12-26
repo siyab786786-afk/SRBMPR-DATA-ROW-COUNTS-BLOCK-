@@ -1,0 +1,25 @@
+{
+  "edition": "2026-12-26",
+  "book": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/",
+  "book_pdf": "https://srbmpr-evidence-newsroom.bloomyflora2.chatgpt.site/book/historical-results/SRBMPR-Who-Validates-the-Validator.pdf",
+  "batches": [
+    {
+      "name": "LinkedIn public writing",
+      "from": "2026-06-11",
+      "to": "2026-10-03",
+      "records": 54,
+      "format": "JSON",
+      "sha256": "f090da078c100959160a9f839a3db9ac4951a208305f434ed9f939bbbaaca6d0",
+      "url": "https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/blob/04b60a889c5796d70033c4e7b1a8d822f0c79726/linkedin/posts.json"
+    },
+    {
+      "name": "UAE partial evidence register",
+      "from": "2026-07",
+      "to": "2026-12",
+      "records": 150,
+      "format": "Markdown digest register",
+      "sha256": "4696269964cb7c1bc37c8508094e651833580f6f08f19850926ac206a7299b3d",
+      "url": "https://github.com/siyab786786-afk/SRBMPR-DATA-ROW-COUNTS-BLOCK-/blob/ab65b3387fc0a48009eb28b38eca0089fa05a7d6/countries/AE/2026-12-26-market-evidence.md"
+    }
+  ]
+}

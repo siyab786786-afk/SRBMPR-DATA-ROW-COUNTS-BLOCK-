@@ -95,3 +95,5 @@ Global health financial protection: https://www.who.int/teams/health-financing-a
 ![Meet My Father](https://srbmpr-news.bloomyflora2.chatgpt.site/directory/sr-science-2027/Meet-My-Father-Professional.png)
 
 [SHA-256 manifest](https://srbmpr-news.bloomyflora2.chatgpt.site/directory/sr-science-2027/SHA256.txt)
+
+Companion original (personal narrative, not a duplicate research paper): [Meet My Father — The Behaviour of His Son](https://www.linkedin.com/pulse/meet-my-father-behaviour-his-son-siyab-raheman-gulwadi-abbushet-ltcyf/).

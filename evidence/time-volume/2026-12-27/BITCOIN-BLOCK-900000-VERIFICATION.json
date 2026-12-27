@@ -1,0 +1,25 @@
+{
+  "height": 900000,
+  "block_hash": "000000000000000000010538edbfd2d5b809a33dd83f284aeea41c6d0d96968a",
+  "recomputed_hash": "000000000000000000010538edbfd2d5b809a33dd83f284aeea41c6d0d96968a",
+  "previous_block_hash": "0000000000000000000196400396be46d0816dc462df4c3450972f589f4d7d24",
+  "block_time_utc": "2025-06-06T05:41:39+00:00",
+  "network_target_hex": "0000000000000000000237740000000000000000000000000000000000000000",
+  "proof_of_work_valid_for_header": true,
+  "coinbase_txid": "21a71ec52cee51aa32db9cb7c1d2a3f016ce9a182403a7d1892761c397c87c4c",
+  "coinbase_output_sats": 314291835,
+  "protocol_subsidy_sats": 312500000,
+  "outputs_minus_max_subsidy_sats": 1791835,
+  "scope": "historical header proof-of-work independently rehashed; explorer coinbase response inspected, not locally fully validating a node or claiming mining reward",
+  "sources": [
+    "https://mempool.space/api/block-height/900000",
+    "https://mempool.space/api/block/000000000000000000010538edbfd2d5b809a33dd83f284aeea41c6d0d96968a",
+    "https://mempool.space/api/block/000000000000000000010538edbfd2d5b809a33dd83f284aeea41c6d0d96968a/header",
+    "https://mempool.space/api/block/000000000000000000010538edbfd2d5b809a33dd83f284aeea41c6d0d96968a/txids",
+    "https://mempool.space/api/tx/21a71ec52cee51aa32db9cb7c1d2a3f016ce9a182403a7d1892761c397c87c4c"
+  ],
+  "transaction_id_count": 1562,
+  "computed_merkle_root": "0cfb54e522b07bd1a381adc774ec1851590ef4c3add83958135106534569f970",
+  "matches_header_merkle_root": true,
+  "header_hex": "00a0ab20247d4d9f582f9750344cdf62c46d81d046be960340960100000000000000000070f96945530651135839d8adc3f40e595118ec74c7ad81a3d17bb022e554fb0c937f4268743702177ad05f92"
+}

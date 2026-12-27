@@ -1,0 +1,5 @@
+window_utc,start_ms,first_m5_trade_count,strict_match,active_m1_match,active_m5_match,first_active_m1_offset_s,opening_difference_bps,return_difference_bps,fields_differing
+2025-07-26T03:00:00+00:00,1753498800000,0,False,True,True,300,-2.4546,2.4480,open
+2025-08-02T23:00:00+00:00,1754175600000,0,False,True,True,300,25.4309,-25.3879,"open,high"
+2025-08-07T04:00:00+00:00,1754539200000,0,False,True,True,300,11.1173,-11.1142,open
+2025-08-07T19:00:00+00:00,1754593200000,0,False,True,True,360,5.4083,-5.4624,open

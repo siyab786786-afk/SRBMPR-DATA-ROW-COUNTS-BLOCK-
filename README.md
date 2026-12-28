@@ -21,3 +21,7 @@ The original SRBMPR book and its public evidence can be read directly on a phone
 Original source data and timestamps are preserved. Historical observations and demo records are not verified live executions. Future observations are not forecasts or guaranteed results. Private records remain access-controlled.
 
 TIME IS PRICE. PRICE IS TIME.
+
+## Latest declaration
+
+[Global Raw Data Validator — public statement and invitation to examine evidence](articles/2026-12-29-global-raw-data-validator.md)

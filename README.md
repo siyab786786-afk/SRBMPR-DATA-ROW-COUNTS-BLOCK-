@@ -25,3 +25,7 @@ TIME IS PRICE. PRICE IS TIME.
 ## Latest declaration
 
 [Global Raw Data Validator — public statement and invitation to examine evidence](articles/2026-12-29-global-raw-data-validator.md)
+
+## UAE 2026–2027 business-intelligence evidence
+
+[Open the 40-industry research prospectus, 13-company disclosures, 199-series property summary, and downloadable evidence archive](research/2026-2027-uae-business-intelligence/README.md). Reported periods and future scenarios are kept separate.

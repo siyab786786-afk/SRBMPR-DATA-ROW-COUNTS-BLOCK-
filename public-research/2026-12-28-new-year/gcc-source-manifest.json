@@ -1,0 +1,45 @@
+{
+  "dubai-q1.html": {
+    "url": "https://www.mediaoffice.ae/en/news/2026/april/09-04/dubai-real-estate-transactions-surge-31-to-reach-aed252-billion-in-q1-2026",
+    "final_url": "https://www.mediaoffice.ae/en/news/2026/april/09-04/dubai-real-estate-transactions-surge-31-to-reach-aed252-billion-in-q1-2026",
+    "status": 200,
+    "bytes": 33000,
+    "sha256": "164d4fc819859222d669e69a9443a3d0e81dcd73e8a165860fefa75d9cacc033"
+  },
+  "abu-dhabi-h1.html": {
+    "url": "https://adrec.gov.ae/en/news/press-release-27---adrec-h1-2026-transaction-report",
+    "final_url": "https://adrec.gov.ae/en/news/press-release-27---adrec-h1-2026-transaction-report",
+    "status": 200,
+    "bytes": 191146,
+    "sha256": "12b266eabaf3150f37bb1e6cacc0c247b8e0be0b35b2dd0230a4d9d7eed14c52"
+  },
+  "qatar-h1.html": {
+    "url": "https://www.aqarat.gov.qa/en/aqarat-announces-new-identity-for-the-fourth-qatar-real-estate-forum-the-forum-will-kick-off-on-27-october-in-partnership-with-cityscape-qatar-informa/",
+    "final_url": "https://www.aqarat.gov.qa/en/aqarat-announces-new-identity-for-the-fourth-qatar-real-estate-forum-the-forum-will-kick-off-on-27-october-in-partnership-with-cityscape-qatar-informa/",
+    "status": 200,
+    "bytes": 261334,
+    "sha256": "f5eac1631719396fb820d31939afa7dc88351264d190c067ea046c71c4680989"
+  },
+  "bahrain-live.html": {
+    "url": "https://www.slrb.gov.bh/eServ/RegistrationFeedData.aspx",
+    "error": "HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  },
+  "oman-dec.pdf": {
+    "url": "https://api.ncsi.gov.om/uploads/pdfs/monthly_statistical_bulletin__december_2026_1798007908.pdf",
+    "error": "HTTP Error 404: Not Found",
+    "access": "WEB_PDF_TEXT_ONLY; local download returned 404"
+  },
+  "saudi-nov.pdf": {
+    "url": "https://rega.gov.sa/media/aw4bhb3e/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026_1.pdf",
+    "final_url": "https://rega.gov.sa/media/aw4bhb3e/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1-2026_1.pdf",
+    "status": 200,
+    "bytes": 1734424,
+    "sha256": "e9022ab09adf469ba69b77f87b85382040cf4693499f4e373920f16d2126845b"
+  },
+  "bahrain-h1.png": {
+    "url": "https://www.slrb.gov.bh/uploads/media/File_23082026075049887.png",
+    "bytes": 226953,
+    "sha256": "6a8cd5b567bc3203f2b81c4d5070907485a71567d6bfda3b36d386ecdc8e676e",
+    "access": "LOCAL_IMAGE_VISUAL"
+  }
+}

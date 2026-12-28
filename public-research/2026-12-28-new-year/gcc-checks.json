@@ -1,0 +1,28 @@
+{
+  "Bahrain governorate sale counts sum": {
+    "calculated": 4950,
+    "reported": 4950,
+    "result": "MATCH"
+  },
+  "Oman published value components sum (OMR million)": {
+    "calculated": "2880.6",
+    "reported": "2880.6",
+    "result": "MATCH",
+    "source_access": "web PDF text only"
+  },
+  "Saudi two published categories combined (rounded SAR billion)": {
+    "calculated": "25.27",
+    "result": "CALCULATED",
+    "warning": "Sum of rounded figures; not a separately verified total"
+  },
+  "Qatar change from rounded values": {
+    "calculated_percent": "5.84",
+    "reported_percent": "5.84",
+    "result": "APPROXIMATE_MATCH"
+  },
+  "Bahrain H1 sale count year-on-year": {
+    "calculated_percent": "-2.92",
+    "result": "CALCULATED",
+    "prior_count": 5099
+  }
+}

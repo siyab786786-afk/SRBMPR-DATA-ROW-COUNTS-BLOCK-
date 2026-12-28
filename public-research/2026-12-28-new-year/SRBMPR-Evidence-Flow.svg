@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1500 960">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081526"/><stop offset="1" stop-color="#142c43"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L8 3 L0 6" fill="#e5bc68"/></marker></defs>
+<rect width="1500" height="960" fill="url(#bg)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="70" y="74" fill="#e5bc68" font-size="27" font-weight="bold" letter-spacing="4">SRBMPR  /  RESEARCH 2027</text>
+<text x="70" y="143" fill="#ffffff" font-size="49" font-weight="bold">10,000 India reference records</text>
+<text x="70" y="188" fill="#b9cddd" font-size="23">GLEIF snapshot · 28 December 2026 · Identity checks only</text>
+<rect x="70" y="237" width="625" height="416" rx="18" fill="#172e45" stroke="#64849e" stroke-width="2"/>
+<rect x="805" y="237" width="625" height="416" rx="18" fill="#172e45" stroke="#e5bc68" stroke-width="2"/>
+<text x="105" y="292" fill="#e5bc68" font-size="22" font-weight="bold">LEFT  /  SOURCE RECORD</text>
+<text x="840" y="292" fill="#e5bc68" font-size="22" font-weight="bold">RIGHT  /  LOCAL CHECK</text>
+<g fill="#eff5fa" font-size="26">
+<text x="105" y="355">Legal name and LEI</text>
+<text x="105" y="414">CIN as reported</text>
+<text x="105" y="473">Source status and authority code</text>
+<text x="105" y="532">Selected-field SHA-256</text>
+<text x="840" y="355">LEI format and MOD 97</text>
+<text x="840" y="414">CIN format only</text>
+<text x="840" y="473">Unique LEI and CIN in register</text>
+<text x="840" y="532">Recomputed source-field hash</text>
+</g>
+<path d="M706 442 H793" stroke="#e5bc68" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="70" y="704" width="1360" height="111" rx="15" fill="#243447"/>
+<text x="105" y="746" fill="#e5bc68" font-size="23" font-weight="bold">NOT CHECKED</text>
+<text x="105" y="786" fill="#e9f2fa" font-size="23">MCA live status, company valuation, annual prices, trades and dividends</text>
+<text x="70" y="874" fill="#ffffff" font-size="25" font-weight="bold">Siyab Raheman Gulwadi Abbushet</text>
+<text x="70" y="912" fill="#e5bc68" font-size="23">Raziya Raheman  ·  Co-Founder &amp; Time Researcher</text>
+</g></svg>

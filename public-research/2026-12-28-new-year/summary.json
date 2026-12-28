@@ -1,0 +1,24 @@
+{
+  "records": 10000,
+  "distinct_lei": 10000,
+  "distinct_cin": 10000,
+  "input_sha256": "0107f44374ab7abf3061c801ff0eca5ff843257313befafc4e39e7cba27376cd",
+  "output_sha256": "a258ccad6989c770ac3acabc92b0c2313e0cdef9af81c837573c4976087ff9b1",
+  "scope": "First 10000 qualifying records in GLEIF India source order; ACTIVE/ISSUED, RA000394, unique structurally valid CIN and LEI.",
+  "checks": [
+    "LEI format and MOD 97",
+    "CIN format only",
+    "selected source-field SHA-256",
+    "unique LEI and CIN within output"
+  ],
+  "not_checked": [
+    "direct MCA register match or current licence",
+    "2026 company financial statements or valuation",
+    "one-year prices, trades, dividends, options or bonds"
+  ],
+  "source": "GLEIF Golden Copy 2026-12-28, CC0; RA000394 is the GLEIF Companies Register code for India.",
+  "byline": [
+    "Siyab Raheman Gulwadi Abbushet — Founder, SRBMPR",
+    "Raziya Raheman — Co-Founder & Time Researcher"
+  ]
+}

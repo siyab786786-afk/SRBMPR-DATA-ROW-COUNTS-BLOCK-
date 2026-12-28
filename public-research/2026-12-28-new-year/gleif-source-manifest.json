@@ -1,0 +1,9 @@
+{
+  "source_api": "https://goldencopy.gleif.org/api/v2/golden-copies/publishes/latest",
+  "source_url": "https://goldencopy.gleif.org/storage/golden-copy-files/2026/12/28/1318613/20261228-0000-gleif-goldencopy-lei2-golden-copy.csv.zip",
+  "publish_date": "2026-12-28 00:00:00",
+  "declared_records": 3541103,
+  "bytes": 518607458,
+  "sha256": "dfe677f4d5f635de6e5c4a347628a564e53b748907e2af364b96c3adb5d13e54",
+  "retrieved_utc": "2026-12-28T05:35:50.590028+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "extracted_filer_records": 10000,
+  "distinct_ciks": 10000,
+  "fiscal_end_years": {
+    "2012": 276,
+    "2013": 374,
+    "2014": 479,
+    "2015": 440,
+    "2016": 379,
+    "2017": 342,
+    "2018": 401,
+    "2019": 325,
+    "2020": 309,
+    "2021": 372,
+    "2022": 487,
+    "2023": 437,
+    "2024": 521,
+    "2025": 3944,
+    "2026": 914
+  },
+  "balance_check_counts": {
+    "MATCH": 7375,
+    "REVIEW": 966,
+    "ACCESS_REQUIRED": 1659
+  },
+  "candidate_outcomes": {
+    "EXTRACTED": 10000,
+    "ANNUAL_REVENUE_OR_INCOME_UNAVAILABLE_OR_AMBIGUOUS": 4513,
+    "PERIOD_MISMATCH": 2
+  },
+  "source": "SEC Company Facts bulk and local balance-check register",
+  "balance_register_sha256": "1f2ca717ef6b42e2ebd34baf67af5b1789a5125b42d3dfbdc635031162dbb802",
+  "output_sha256": {
+    "annual-filer-records.csv": "5d48286abe93a13f4f2449ca481f88797a4460c2a7175a4b76f84faf1d592370",
+    "annual-source-facts.jsonl.gz": "960586ec8e67071aed19b57fb00caa63c13ef2167016ab17a587d14326eafc33"
+  },
+  "limits": [
+    "Same-filing reported annual facts extracted; no independent audit of the financial statements.",
+    "Balance checks are arithmetic only. Filer CIKs are not globally deduplicated companies.",
+    "Fiscal periods vary. No prices, dividends, options, bonds or market valuations checked."
+  ]
+}

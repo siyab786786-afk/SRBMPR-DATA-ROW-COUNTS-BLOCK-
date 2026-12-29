@@ -13,3 +13,5 @@ Snapshot 29 December 2026 GST. Final 2026 results are pending; 2027 observations
 - [06 — 13 UAE Company Evidence Cards](series/06.md) · [Original PDF](SRBMPR-UAE-Company-Evidence-Supplement.pdf)
 - [07 — UAE Institutional Evidence Atlas](series/07.md) · Private full atlas; public summary available
 - [08 — Full Research Publication: Company Evidence and 2027 Review](series/08.md) · [Original article](README.md)
+
+- [Download the public research presentation archive](SRBMPR-Public-Research-Presentation-2026-2027.zip) · [SHA-256](PUBLIC-ARCHIVE-SHA256.txt)
